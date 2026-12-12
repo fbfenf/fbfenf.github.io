@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — Aprenda idiomas com os roteiros de que você gosta
-description: Ouça, repita e reveja cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender inglês, japonês, chinês, português e coreano com roteiros.
+description: Ouça, repita e reveja cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender coreano, inglês, japonês, chinês e português com roteiros.
 permalink: /index-pt-br/
 locale: pt_BR
 page_id: home
@@ -10,8 +10,8 @@ page_id: home
 <section class="hero">
   <div class="site-shell hero-grid">
     <div class="hero-copy">
-      <h1>As frases que você aprende<br>se tornam o que você diz.</h1>
-      <p class="lead">Ouça um roteiro de que você gosta, repita em voz alta e reveja cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender idiomas com roteiros.</p>
+      <h1>As frases que você aprende <br>se tornam o que você diz.</h1>
+      <p class="lead">Ouça uma conversa em coreano, repita em voz alta e reveja cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender coreano, inglês, japonês ou chinês com roteiros.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/br/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Baixar na App Store</a>
         <a class="text-link" href="/resources-pt-br/">Ver roteiros de exemplo</a>
@@ -20,7 +20,7 @@ page_id: home
         <li>Gratuito</li>
         <li>Sem conta</li>
         <li>iPhone · iPad</li>
-        <li>Inglês · Japonês · Chinês · Português · Coreano</li>
+        <li>Coreano · Inglês · Japonês · Chinês · Português</li>
       </ul>
     </div>
     <figure class="phone">
@@ -45,6 +45,20 @@ page_id: home
       <span class="num">03</span>
       <h3>Reveja</h3>
       <p>Uma frase que você já aprendeu volta mais ou menos quando você a esqueceria. Bastam alguns minutos por dia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature flip">
+  <div class="site-shell feature-grid">
+    <figure class="phone">
+      <img src="/assets/img/shots/pt-br/hangul.webp" alt="Aprendendo hangul no iScript: as vogais com o som em letras romanas" width="640" height="1391" loading="lazy">
+    </figure>
+    <div>
+      <h2>Começando no coreano?<br>Comece pelas letras.</h2>
+      <p>Quatro lições curtas ensinam o hangul pelo som: toque numa letra para ouvir e escolha a que você ouviu. Até você conseguir ler sozinho, a romanização aparece embaixo de cada frase em coreano.</p>
+      <p>Dez roteiros acompanham momentos do dia a dia na Coreia, do churrasco coreano e da loja de conveniência ao karaokê e a um palácio de hanbok. Cada frase já vem com uma explicação pronta para ler.</p>
+      <p><a class="text-link" href="/korean-pt-br/">Experimente ler hangul na web</a></p>
     </div>
   </div>
 </section>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — Learn a language from scripts you love
-description: Listen, repeat, and meet each sentence again just before you forget it. A free iPhone and iPad app for learning English, Japanese, Chinese, Portuguese and Korean from scripts.
+description: Listen, repeat, and meet each sentence again just before you forget it. A free iPhone and iPad app for learning Korean, English, Japanese, Chinese and Portuguese from scripts.
 permalink: /index-en/
 locale: en_US
 page_id: home
@@ -10,8 +10,8 @@ page_id: home
 <section class="hero">
   <div class="site-shell hero-grid">
     <div class="hero-copy">
-      <h1>The lines you learn<br>become the things you say.</h1>
-      <p class="lead">Listen to a script you love, say it out loud, and meet each sentence again just before you forget it. iScript is an iPhone app for learning a language from scripts.</p>
+      <h1>The lines you learn <br>become the things you say.</h1>
+      <p class="lead">Listen to a Korean conversation, say it out loud, and meet each sentence again just before you forget it. iScript is an iPhone app for learning Korean, English, Japanese, Chinese or Portuguese from scripts.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/us/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Download on the App Store</a>
         <a class="text-link" href="/resources-en/">See sample scripts</a>
@@ -20,7 +20,7 @@ page_id: home
         <li>Free</li>
         <li>No account</li>
         <li>iPhone · iPad</li>
-        <li>English · Japanese · Chinese · Portuguese · Korean</li>
+        <li>Korean · English · Japanese · Chinese · Portuguese</li>
       </ul>
     </div>
     <figure class="phone">
@@ -45,6 +45,20 @@ page_id: home
       <span class="num">03</span>
       <h3>Meet it again</h3>
       <p>A sentence you know comes back about when you would forget it. A few minutes a day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature flip">
+  <div class="site-shell feature-grid">
+    <figure class="phone">
+      <img src="/assets/img/shots/en/hangul.webp" alt="Learning Hangul in iScript: each vowel with its sound in roman letters" width="640" height="1391" loading="lazy">
+    </figure>
+    <div>
+      <h2>Starting Korean?<br>Begin with the letters.</h2>
+      <p>Four short lessons teach Hangul by sound: tap a letter to hear it, then pick the one you heard. Until you can read on your own, romanization sits under every Korean sentence.</p>
+      <p>Ten scripts follow everyday moments in Korea, from Korean BBQ and the convenience store to karaoke and a palace in hanbok. Every sentence comes with an explanation ready to read.</p>
+      <p><a class="text-link" href="/korean-en/">Try reading Hangul on the web</a></p>
     </div>
   </div>
 </section>

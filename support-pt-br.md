@@ -25,7 +25,7 @@ faq:
   - q: "Como faço backup ou passo para outro dispositivo?"
     a: "Use “Criar arquivo de backup”, em Ajustes, e guarde o arquivo em um lugar como o iCloud Drive. No novo dispositivo, escolha esse arquivo com “Restaurar de um backup”. Não há sincronização automática entre dispositivos."
   - q: "Meu histórico de estudo sumiu."
-    a: "O iScript não tem servidor e salva tudo no dispositivo; por isso, apagar o app apaga também os roteiros e o histórico. Se você criou um arquivo de backup antes, “Restaurar de um backup”, em Ajustes, traz tudo de volta. Sem um arquivo de backup, não é possível recuperar."
+    a: "O iScript salva os roteiros e o histórico apenas no dispositivo; por isso, apagar o app apaga também os roteiros e o histórico. Se você criou um arquivo de backup antes, “Restaurar de um backup”, em Ajustes, traz tudo de volta. Sem um arquivo de backup, não é possível recuperar."
   - q: "Não sai nenhum som."
     a: "O iScript toca o som mesmo com o modo silencioso ativado. Verifique o volume e se o iPhone não está conectado a fones Bluetooth que estão em outro lugar. Se continuar sem som, feche o app completamente e abra de novo."
   - q: "Funciona no iPad? E sem internet?"

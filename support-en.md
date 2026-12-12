@@ -25,7 +25,7 @@ faq:
   - q: "How do I back up, or move to another device?"
     a: "Use “Create a backup file” in Settings and keep the file somewhere like iCloud Drive. On the new device, choose that file with “Restore from a backup”. There is no automatic sync between devices."
   - q: "My study records are gone."
-    a: "iScript has no server and stores everything on the device, so deleting the app deletes your scripts and records. If you made a backup file earlier, “Restore from a backup” in Settings brings them back. Without a backup file they can't be recovered."
+    a: "iScript stores your scripts and records only on the device, so deleting the app deletes your scripts and records. If you made a backup file earlier, “Restore from a backup” in Settings brings them back. Without a backup file they can't be recovered."
   - q: "I can't hear anything."
     a: "iScript plays sound even with the silent switch on. Check the volume, and that the iPhone isn't connected to Bluetooth earphones somewhere else. If there is still no sound, close the app completely and open it again."
   - q: "Does it work on iPad? Offline?"

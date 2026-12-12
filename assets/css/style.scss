@@ -699,6 +699,89 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
 }
 
+// Learn Korean: letters to tap and sentences to hear, read by the browser's own Korean voice
+
+.prose .voice-note {
+  margin: 0 0 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: 8px;
+  margin: 0 0 8px;
+}
+
+.letter-grid.words { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); }
+
+.letter,
+.say {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 160ms ease;
+}
+
+.letter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 88px;
+  padding: 10px 4px;
+  border-radius: 14px;
+}
+
+.letter b { font-size: 30px; font-weight: 500; line-height: 1.25; }
+.letter-grid.words .letter b { font-size: 24px; }
+.letter span { margin-top: 2px; color: var(--soft); font-size: 14px; line-height: 1.4; }
+
+.letter:hover, .say:hover, .letter.is-speaking, .say.is-speaking { border-color: var(--ink); }
+.letter:disabled, .say:disabled { cursor: default; opacity: 0.5; }
+
+.prose .talk-summary { margin: -4px 0 12px; color: var(--soft); font-size: 15px; }
+
+.prose .talk { margin: 0 0 40px; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+
+.prose .talk-line {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.say {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+}
+
+.prose .talk-line p { margin: 0; }
+.prose .talk-ko { color: var(--ink); font-size: 19px; font-weight: 600; line-height: 1.5; }
+.prose .talk-roman { color: var(--soft); font-size: 15px; font-style: italic; line-height: 1.5; }
+.prose .talk-tr { margin-top: 2px; font-size: 15px; line-height: 1.55; }
+
+@media (max-width: 600px) {
+  .letter-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .letter-grid.words { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .letter { min-height: 76px; }
+  .letter b { font-size: 26px; }
+  .prose .talk-ko { font-size: 18px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }

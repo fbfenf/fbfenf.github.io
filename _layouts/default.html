@@ -23,6 +23,7 @@
   {%- assign nav_resources = "Exemplos" -%}
   {%- assign nav_support = "Suporte" -%}
   {%- assign nav_privacy = "Privacidade" -%}
+  {%- assign nav_why = "Por que o iScript" -%}
   {%- assign language_name = "Português (Brasil)" -%}
   {%- assign language_menu_label = "Idioma" -%}
   {%- assign store_label = "Baixar na App Store" -%}
@@ -42,6 +43,7 @@
   {%- assign nav_resources = "Samples" -%}
   {%- assign nav_support = "Support" -%}
   {%- assign nav_privacy = "Privacy" -%}
+  {%- assign nav_why = "Why iScript" -%}
   {%- assign language_name = "English" -%}
   {%- assign language_menu_label = "Language" -%}
   {%- assign store_label = "Download on the App Store" -%}
@@ -61,6 +63,7 @@
   {%- assign nav_resources = "サンプル" -%}
   {%- assign nav_support = "サポート" -%}
   {%- assign nav_privacy = "プライバシー" -%}
+  {%- assign nav_why = "iScriptを作る理由" -%}
   {%- assign language_name = "日本語" -%}
   {%- assign language_menu_label = "言語" -%}
   {%- assign store_label = "App Storeからダウンロード" -%}
@@ -80,6 +83,7 @@
   {%- assign nav_resources = "示例" -%}
   {%- assign nav_support = "支持" -%}
   {%- assign nav_privacy = "隐私" -%}
+  {%- assign nav_why = "为什么做 iScript" -%}
   {%- assign language_name = "中文" -%}
   {%- assign language_menu_label = "语言" -%}
   {%- assign store_label = "在 App Store 下载" -%}
@@ -97,6 +101,7 @@
   {%- assign nav_resources = "샘플 대본" -%}
   {%- assign nav_support = "지원" -%}
   {%- assign nav_privacy = "개인정보" -%}
+  {%- assign nav_why = "왜 만드나요" -%}
   {%- assign language_name = "한국어" -%}
   {%- assign language_menu_label = "언어" -%}
   {%- assign store_label = "App Store에서 받기" -%}
@@ -193,7 +198,7 @@
     {% else %}
       <section class="doc-hero">
         <div class="site-shell doc-hero-inner">
-          <p class="eyebrow">{{ doc_kicker }}</p>
+          <p class="eyebrow">{{ page.kicker | default: doc_kicker }}</p>
           <h1>{{ page.title }}</h1>
           {% if page.description %}<p>{{ page.description }}</p>{% endif %}
         </div>
@@ -221,6 +226,7 @@
         <a href="{{ '/resources' | append: sfx | append: '/' | relative_url }}">{{ nav_resources }}</a>
         <a href="{{ '/support' | append: sfx | append: '/' | relative_url }}">{{ nav_support }}</a>
         <a href="{{ '/privacy' | append: sfx | append: '/' | relative_url }}">{{ nav_privacy }}</a>
+        <a href="{{ '/why' | append: sfx | append: '/' | relative_url }}">{{ nav_why }}</a>
       </nav>
       <p class="copyright">&copy; 2026 iScript Lab</p>
     </div>

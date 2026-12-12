@@ -16,6 +16,10 @@
     {%- endif -%}
   {%- else -%}
     {%- assign language_href = "/" | append: page.page_id | append: suffix | append: "/" -%}
+  {%- endif -%}
+  {%- comment -%} A page with no Korean version (Learn Korean) sends Korean readers to ko_href. {%- endcomment -%}
+  {%- if key == "ko" and page.ko_href -%}
+    {%- assign language_href = page.ko_href -%}
   {%- endif %}
 <a href="{{ language_href | relative_url }}" lang="{{ key }}"{% if key == lang_key %} class="is-current" aria-current="true"{% endif %}>{{ language_names[forloop.index0] }}</a>
 {%- endfor %}
