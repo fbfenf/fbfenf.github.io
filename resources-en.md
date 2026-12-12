@@ -66,7 +66,7 @@ page_id: resources
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
   <div class="resource-section-heading">
-    <h2 id="overseas-trip-title">Travel phrases for Korean learners</h2>
+    <h2 id="overseas-trip-title">Travel phrases for Korean speakers going abroad</h2>
     <p>Study the English, Japanese, or Chinese sentence first and use Korean to confirm the meaning.</p>
   </div>
   <div class="resource-grid">

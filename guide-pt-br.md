@@ -25,7 +25,7 @@ Ouça as três a cinco frases de hoje três vezes seguidas, sem olhar o texto. O
 
 Diga as três a cinco frases em sequência, sem olhar. Abra de novo só aquelas em que você travar.
 
-Uma frase em que você tocou em Concluir volta na revisão da aba **Hoje** mais ou menos quando você a esqueceria. Faça só o que aparecer naquele dia.
+Uma frase em que você tocou em Concluir volta na revisão da aba **Hoje** quando você está prestes a esquecê-la. Faça só o que aparecer naquele dia.
 
 ## Os 15 minutos de hoje
 

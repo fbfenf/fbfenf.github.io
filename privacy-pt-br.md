@@ -19,7 +19,7 @@ Apenas estatísticas de uso anônimas. O app iScript não pede seu nome, e-mail 
 
 - Para cada dia em que você abre o app: o idioma que você estuda, o idioma do app, o seu nível, a versão do app, quantos dias se passaram desde a primeira vez que você abriu o app (até 90) e se você o instalou depois que este recurso foi adicionado
 - Para cada dia em que você estuda: o número de frases novas aprendidas, de revisões, o tempo de estudo em minutos e os tipos de recursos usados (ouvir, explicações, prática, conversa, revisão, revisão de palavras, aprender hangul, importação, roteiros prontos)
-- Suas respostas nas telas da primeira vez: o idioma a estudar, se você lê hangul, o seu nível, a sua meta diária e por onde escolheu começar
+- Suas respostas nas telas do primeiro uso: o idioma a estudar, se você lê hangul, o seu nível, a sua meta diária e por onde escolheu começar
 
 Essas estatísticas não contêm nome, identificador do dispositivo nem identificador de publicidade, e nada liga uma delas a outra, por isso não é possível saber de qual dispositivo vieram. Seus roteiros, frases, explicações e palavras nunca são enviados. Desligar Ajustes → Enviar estatísticas de uso interrompe o envio e apaga o que ainda estava esperando para ser enviado.
 
@@ -59,7 +59,7 @@ O iScript não é direcionado a crianças, e não coletamos conscientemente info
 
 ## 8. Este site
 
-Este site (iscript.dev) usa o Google Analytics para estatísticas de visitas e carrega o script de publicidade e as fontes da web do Google. Com isso, cookies, o seu endereço IP e informações sobre as páginas que você vê podem ser enviados ao Google e a esses serviços. O que você estuda no app não é vinculado a este site.
+Este site (iscript.dev) usa o Google Analytics para estatísticas de visitas e carrega o script de publicidade e as fontes da web do Google (nas páginas em coreano, também uma fonte da web do jsDelivr). Com isso, cookies, o seu endereço IP e informações sobre as páginas que você vê podem ser enviados ao Google e a esses serviços. O que você estuda no app não é vinculado a este site.
 
 ## 9. Alterações
 

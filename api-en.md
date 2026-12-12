@@ -47,7 +47,7 @@ It is optional. Connecting one changes two things.
 3. Copy the key.
 4. In iScript, go to **Settings** → **Gemini key**, paste it and save.
 
-The key is kept only in this iPhone's Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything being sent to Google.
+The key is kept only in this iPhone's Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything from being sent to Google.
 
 ## Questions
 

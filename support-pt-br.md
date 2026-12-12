@@ -9,7 +9,7 @@ faq:
   - q: "O iScript é gratuito? Dá para remover os anúncios?"
     a: "Todos os recursos são gratuitos. O app é mantido por anúncios, e não há nada à venda para removê-los. Quem pagou pelo app ou pelo Pro antes de ele se tornar gratuito continua sem ver anúncios."
   - q: "A explicação com IA não aparece."
-    a: "Verifique, nesta ordem:\n\n1. O seu iPhone é compatível com a Apple Intelligence, tem o iOS 27 ou posterior e está com ela ativada nos Ajustes do iPhone\n2. Há conexão com a internet\n3. Se você já usou todo o limite do dia, o app informa quando poderá usar de novo\n\nEm um dispositivo que não é compatível, conectar uma [chave do Gemini](/api-pt-br/) permite ver as explicações de frases."
+    a: "Verifique, nesta ordem:\n\n1. O seu iPhone é compatível com a Apple Intelligence, tem o iOS 27 ou posterior e está com ela ativada nos Ajustes do iPhone\n2. Há conexão com a internet\n3. Se você já usou todo o limite do dia, o app informa quando você poderá usar de novo\n\nEm um dispositivo que não é compatível, conectar uma [chave do Gemini](/api-pt-br/) permite ver as explicações de frases."
   - q: "O que funciona em um iPhone que não pode usar a IA?"
     a: "Ouvir, as quatro formas de praticar (Falar, Ditado, Lembrar, Lacunas), a revisão e o vocabulário funcionam normalmente. Alguns roteiros incluídos já vêm com explicações que não precisam de IA. Com uma chave do Gemini, você também tem explicações para os roteiros que importa. Os exemplos, as perguntas e o recurso Conversar com a IA funcionam apenas em dispositivos compatíveis com a IA do iPhone."
   - q: "Preciso de uma chave do Gemini? Tem algum custo?"
@@ -17,7 +17,7 @@ faq:
   - q: "O que posso importar?"
     a: "Cole um texto copiado ou importe um arquivo: Excel (xlsx), CSV, texto e legendas (srt). Textos e legendas são divididos em frases, e as traduções que faltarem podem ser preenchidas na importação. Também há [roteiros de exemplo](/resources-pt-br/) para experimentar na hora."
   - q: "Posso começar sem ter um roteiro meu?"
-    a: "Sim. O app vem com dez roteiros incluídos (viagem, café, trabalho e mais). Escolha um pelo + da Biblioteca e comece a estudar."
+    a: "Sim. O app vem com 20 roteiros incluídos: dez de conversas do dia a dia e dez sobre cultura coreana. Escolha um pelo + da Biblioteca e comece a estudar."
   - q: "Onde ficam as gravações da prática de fala?"
     a: "A gravação fica neste iPhone por um momento e é apagada quando você fecha a prática. Quem converte a fala em texto é o iPhone; em idiomas que o iPhone não tem, o áudio é enviado ao serviço de reconhecimento de fala da Apple. Nada chega ao desenvolvedor."
   - q: "Como funciona o vocabulário? Posso usar o Anki?"
@@ -29,8 +29,8 @@ faq:
   - q: "Não sai nenhum som."
     a: "O iScript toca o som mesmo com o modo silencioso ativado. Verifique o volume e se o iPhone não está conectado a fones Bluetooth que estão em outro lugar. Se continuar sem som, feche o app completamente e abra de novo."
   - q: "Funciona no iPad? E sem internet?"
-    a: "Funciona no iPhone e no iPad. Ouvir (com a voz do dispositivo), praticar e revisar funcionam sem internet. As explicações com IA e o recurso Conversar com a IA precisam de internet."
-after_faq: "## Contato\n\n**hello@iscript.dev**\n\n“Entrar em contato”, nos Ajustes do app, inclui a versão do app e as informações do seu dispositivo, o que nos ajuda a responder mais rápido. Se você mesmo escrever o e-mail, inclua:\n\n- O seu dispositivo e a versão do iOS\n- A versão do app (no fim da tela Ajustes)\n- Em que tela você estava, o que tocou e o que aconteceu, com uma captura de tela, se possível\n\nRespondemos em até 24 horas nos dias úteis e em até 48 horas nos fins de semana e feriados.\n\n## Páginas relacionadas\n\n- [A rotina de 15 minutos](/guide-pt-br/)\n- [Configuração de IA](/api-pt-br/)\n- [Roteiros de exemplo](/resources-pt-br/)\n- [Política de privacidade](/privacy-pt-br/)\n\n<p class=\"updated\">iScript Lab · Atualizado em 24 de novembro de 2026 (para o iScript 2.0)</p>\n"
+    a: "Funciona no iPhone e no iPad. Ouvir (com a voz do dispositivo), revisar e as práticas Ditado e Lacunas funcionam sem internet. Falar e Lembrar podem precisar de internet para converter a fala em texto, dependendo do idioma. As explicações com IA e o recurso Conversar com a IA precisam de internet."
+after_faq: "## Contato\n\n**hello@iscript.dev**\n\n“Entrar em contato”, nos Ajustes do app, inclui a versão do app e as informações do seu dispositivo, o que nos ajuda a responder mais rápido. Se você mesmo escrever o e-mail, inclua:\n\n- O seu dispositivo e a versão do iOS\n- A versão do app (no fim da tela Ajustes)\n- Em que tela você estava, o que tocou e o que aconteceu, com uma captura de tela, se possível\n\nRespondemos em até 24 horas nos dias úteis e em até 48 horas nos fins de semana e feriados.\n\n## Páginas relacionadas\n\n- [A rotina de 15 minutos](/guide-pt-br/)\n- [Configuração de IA](/api-pt-br/)\n- [Roteiros de exemplo](/resources-pt-br/)\n- [Política de privacidade](/privacy-pt-br/)\n\n<p class=\"updated\">iScript Lab · Atualizado em 5 de janeiro de 2027 (para o iScript 2.1)</p>\n"
 ---
 
 > Procure primeiro a sua dúvida abaixo. Se não encontrar, escreva para nós.

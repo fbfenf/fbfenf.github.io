@@ -105,6 +105,12 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 .site-nav a:focus-visible,
 .site-nav a.is-active { color: var(--ink); }
 
+// Pages in the other four languages also list Learn Korean. To keep the row on one line,
+// AI setup is left to the footer and the phone menu there.
+@media (min-width: 861px) {
+  .site-nav a.nav-optional { display: none; }
+}
+
 .mobile-language,
 .mobile-store-link { display: none; }
 

@@ -39,12 +39,12 @@ page_id: home
     <div class="step">
       <span class="num">02</span>
       <h3>Ouça e fale</h3>
-      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e lembre com o texto oculto.</p>
+      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e lembre sem olhar o texto.</p>
     </div>
     <div class="step">
       <span class="num">03</span>
       <h3>Reveja</h3>
-      <p>Uma frase que você já aprendeu volta mais ou menos quando você a esqueceria. Bastam alguns minutos por dia.</p>
+      <p>Uma frase que você já aprendeu volta quando você está prestes a esquecê-la. Bastam alguns minutos por dia.</p>
     </div>
   </div>
 </section>
@@ -56,8 +56,8 @@ page_id: home
     </figure>
     <div>
       <h2>Começando no coreano?<br>Comece pelas letras.</h2>
-      <p>Quatro lições curtas ensinam o hangul pelo som: toque numa letra para ouvir e escolha a que você ouviu. Até você conseguir ler sozinho, a romanização aparece embaixo de cada frase em coreano.</p>
-      <p>Dez roteiros acompanham momentos do dia a dia na Coreia, do churrasco coreano e da loja de conveniência ao karaokê e a um palácio de hanbok. Cada frase já vem com uma explicação pronta para ler.</p>
+      <p>Quatro lições curtas ensinam o hangul pelo som: toque numa letra para ouvir e escolha a que você ouviu. Até você conseguir ler sozinho, dá para mostrar a romanização embaixo de cada frase em coreano.</p>
+      <p>Dez roteiros acompanham momentos do dia a dia na Coreia, do churrasco coreano e da loja de conveniência ao karaokê e a um passeio de hanbok no palácio. Cada frase já vem com uma explicação pronta para ler.</p>
       <p><a class="text-link" href="/korean-pt-br/">Experimente ler hangul na web</a></p>
     </div>
   </div>

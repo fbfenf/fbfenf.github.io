@@ -44,7 +44,7 @@ page_id: home
     <div class="step">
       <span class="num">03</span>
       <h3>Meet it again</h3>
-      <p>A sentence you know comes back about when you would forget it. A few minutes a day.</p>
+      <p>A sentence you've learned comes back when you're about to forget it. A few minutes a day.</p>
     </div>
   </div>
 </section>
@@ -56,7 +56,7 @@ page_id: home
     </figure>
     <div>
       <h2>Starting Korean?<br>Begin with the letters.</h2>
-      <p>Four short lessons teach Hangul by sound: tap a letter to hear it, then pick the one you heard. Until you can read on your own, romanization sits under every Korean sentence.</p>
+      <p>Four short lessons teach Hangul by sound: tap a letter to hear it, then pick the one you heard. Until you can read on your own, you can show romanization under every Korean sentence.</p>
       <p>Ten scripts follow everyday moments in Korea, from Korean BBQ and the convenience store to karaoke and a palace in hanbok. Every sentence comes with an explanation ready to read.</p>
       <p><a class="text-link" href="/korean-en/">Try reading Hangul on the web</a></p>
     </div>

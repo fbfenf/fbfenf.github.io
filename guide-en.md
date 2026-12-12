@@ -1,7 +1,7 @@
 ---
 layout: default
 title: The 15-minute routine
-description: Listen to the whole, learn one sentence at a time, then say it all together. A 15-minute daily routine with iScript.
+description: Listen to the whole thing, learn one sentence at a time, then say it all together. A 15-minute daily routine with iScript.
 permalink: /guide-en/
 locale: en_US
 page_id: guide
@@ -9,7 +9,7 @@ page_id: guide
 
 > It becomes yours once your mouth remembers it. Three to five sentences a day, fifteen minutes.
 
-## 1. Listen to the whole first
+## 1. Listen to the whole thing first
 
 Listen to today's three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen reads on from the sentence you chose. Just catch what is going on and how it is said.
 
@@ -23,22 +23,22 @@ Listen to today's three to five sentences three times in a row without looking a
 
 ## 3. Say it all together
 
-Say the three to five sentences in a row without looking. Open again only the ones you get stuck on.
+Say the three to five sentences in a row without looking. Reopen only the ones you get stuck on.
 
-A sentence you marked Done comes back in the review on the **Today** tab about when you would forget it. Do only what is due that day.
+A sentence you marked Done comes back in the review on the **Today** tab when you're about to forget it. Do only what is due that day.
 
 ## Today's 15 minutes
 
 | Time | What | In the app |
 | :-- | :-- | :-- |
-| 2 min | Listen to the whole | The play button at the bottom, three times |
+| 2 min | Listen to the whole thing | The play button at the bottom, three times |
 | 8 min | One sentence at a time | Listen and repeat with the speaker, Explain, Practice |
 | 5 min | Say it all together | Three to five sentences without the text |
 | Next day | Review | Only the sentences on the Today tab |
 
 ## If you want to do more
 
-Ten sentences in one go is too many: you stop paying attention to the later ones. Stack them five at a time.
+Ten sentences in one go is too many: you stop paying attention to the later ones. Work in sets of five.
 
 1. Finish the first set (sentences 1 to 5).
 2. Take a short break, then do the second set (6 to 10) the same way.

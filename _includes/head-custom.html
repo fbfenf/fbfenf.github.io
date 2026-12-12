@@ -12,7 +12,10 @@
     {%- assign zh_path = "/" | append: page.page_id | append: "-zh/" -%}
     {%- assign pt_br_path = "/" | append: page.page_id | append: "-pt-br/" -%}
   {%- endif -%}
+  {%- comment -%} Learn Korean pages have no Korean version (ko_href points elsewhere), so no ko alternate. {%- endcomment -%}
+  {%- unless page.ko_href %}
   <link rel="alternate" hreflang="ko" href="{{ ko_path | absolute_url }}">
+  {%- endunless %}
   <link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
   <link rel="alternate" hreflang="ja" href="{{ ja_path | absolute_url }}">
   <link rel="alternate" hreflang="zh-Hans" href="{{ zh_path | absolute_url }}">

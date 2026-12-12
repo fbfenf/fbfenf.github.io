@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 여행 필수 대본
-description: 한국 여행자와 해외여행을 준비하는 한국인을 위한 86개 현장 표현을 무료 Excel 대본으로 받으세요.
+description: 한국을 여행하는 외국인과 해외여행을 준비하는 한국인을 위한 86개 현장 표현을 무료 Excel 대본으로 받으세요.
 permalink: /resources/
 locale: ko_KR
 page_id: resources
@@ -100,7 +100,7 @@ page_id: resources
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">한국 여행 중 도움이 필요할 때</h2>
-    <p>생명과 재산에 위협이 있으면 112 또는 119에 먼저 연락하세요. 관광 정보와 통역 지원은 한국관광공사의 1330 여행자 상담을 이용할 수 있습니다. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">공식 안전 안내 보기</a></p>
+    <p>생명과 재산에 위협이 있으면 112 또는 119에 먼저 연락하세요. 관광 정보나 통역이 필요하면 한국관광공사의 1330 여행자 상담을 이용할 수 있습니다. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">공식 안전 안내 보기</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>경찰 신고</span></div>

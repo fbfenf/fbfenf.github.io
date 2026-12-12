@@ -19,11 +19,11 @@ Por isso o iScript faz duas coisas.
 - **Facilita a entrada.** Quatro lições curtas que ensinam o hangul pelo som, e romanização embaixo das frases em coreano.
 - **Deixa você aprender o que quer dizer.** Conversas de situações que você vai encontrar de verdade na Coreia, como o churrasco coreano, a loja de conveniência ou um show, e as frases que você mesmo escolher.
 
-O objetivo é ser a ferramenta que torna o coreano mais fácil de começar e de continuar, e ajudar, um pouco que seja, o hangul e o coreano a chegarem a mais pessoas no mundo.
+O objetivo é ser a ferramenta que torna o coreano mais fácil de começar e de continuar, e ajudar, nem que seja um pouco, o hangul e o coreano a chegarem a mais pessoas no mundo.
 
 ## Ainda um app para muitos idiomas
 
-O iScript é um app para aprender idiomas com roteiros desde o começo, e continua sendo. Ele segue sendo a mesma ferramenta para quem aprende inglês, japonês, chinês e outros idiomas, e os recursos novos funcionam nos cinco idiomas.
+Desde o começo, o iScript é um app para aprender idiomas com roteiros, e continua sendo. Ele segue sendo a mesma ferramenta para quem aprende inglês, japonês, chinês e outros idiomas, e os recursos novos funcionam nos cinco idiomas.
 
 ## O que mantemos
 

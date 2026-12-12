@@ -24,7 +24,7 @@ ko_href: /
   <button class="letter" type="button" data-say="으" aria-label="Listen: ㅡ, eu"><b lang="ko">ㅡ</b><span>eu</span></button>
   <button class="letter" type="button" data-say="이" aria-label="Listen: ㅣ, i"><b lang="ko">ㅣ</b><span>i</span></button>
 </div>
-<h2>2. Fourteen basic consonants</h2>
+<h2>2. The fourteen basic consonants</h2>
 <p>Each consonant is read here with ㅏ (a) after it. ㅇ is silent at the start of a block and sounds like ng at the end.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Listen: ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
@@ -53,7 +53,7 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="Listen: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. Two conversations</h2>
-<p>Short scenes you will really meet in Korea. Tap the speaker to hear each sentence.</p>
+<p>Short scenes you'll actually run into in Korea. Tap the speaker to hear each sentence.</p>
 <h3>At the Korean BBQ Restaurant</h3>
 <p class="talk-summary">From ordering samgyeopsal to grilling, lettuce wraps and fried rice</p>
 <ol class="talk">

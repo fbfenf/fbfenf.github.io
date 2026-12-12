@@ -100,7 +100,7 @@ page_id: resources
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">韓国旅行中に助けが必要なとき</h2>
-    <p>生命や財産に危険がある場合は、まず112または119へ連絡してください。韓国観光公社の1330では、観光案内と通訳サポートを利用できます。 <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">公式の安全案内を見る</a></p>
+    <p>生命や財産に危険がある場合は、まず112または119へ連絡してください。韓国観光公社の1330では、観光案内と通訳サポートを利用できます。<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">公式の安全案内を見る</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>警察</span></div>

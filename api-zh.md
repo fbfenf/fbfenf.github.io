@@ -1,7 +1,7 @@
 ---
 layout: default
 title: AI 设置
-description: iScript 的 AI 讲解的使用方法。在支持的 iPhone 上无需任何设置；在其他设备上，可以用 Gemini 密钥使用句子讲解。
+description: iScript AI 讲解的使用方法。在支持的 iPhone 上无需任何设置；在其他设备上，可以用 Gemini 密钥使用句子讲解。
 permalink: /api-zh/
 locale: zh_CN
 page_id: api
@@ -14,7 +14,7 @@ page_id: api
 - 句子讲解（单词、语法、使用场合）
 - 类似例句，以及敬语和非敬语的说法
 - 就句子提问
-- 按脚本的情境和 AI 对话，并在结束后得到修改
+- 按脚本的情境和 AI 对话，结束后查看修改
 - 为导入的脚本补全译文
 
 ## 有两种使用方式

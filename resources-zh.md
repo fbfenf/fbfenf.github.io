@@ -29,7 +29,7 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">制作自己的脚本</p>
     <h2 id="video-guide-title">将Netflix或YouTube字幕制作成iScript学习脚本。</h2>
-    <p>通过3分钟视频，了解如何把喜欢的内容字幕整理成适合反复练习的学习脚本。</p>
+    <p>通过3分钟视频，了解如何把喜欢的视频字幕整理成适合反复练习的学习脚本。</p>
   </div>
   <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="在新标签页中打开YouTube，观看3分钟自制脚本指南">观看3分钟视频指南</a>
 </aside>
@@ -42,21 +42,21 @@ page_id: resources
   <div class="resource-grid">
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">韩语 → 英语</span></div>
-      <h3>英语使用者旅行韩语</h3>
+      <h3>英语使用者的旅行韩语</h3>
       <p>在韩国可以直接说或展示的礼貌韩语，并配有自然清晰的英语翻译。</p>
       <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_english.xlsx" download>下载Excel脚本</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">韩语 → 日语</span></div>
-      <h3>日语使用者旅行韩语</h3>
+      <h3>日语使用者的旅行韩语</h3>
       <p>通过易懂的日语翻译，学习旅行中需要的韩语礼貌表达。</p>
       <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_japanese.xlsx" download>下载Excel脚本</a>
     </article>
     <article class="resource-card is-featured">
       <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">韩语 → 中文</span></div>
-      <h3>中文使用者旅行韩语</h3>
+      <h3>中文使用者的旅行韩语</h3>
       <p>学习机场、交通、餐饮和购物中常用的韩语，并用简体中文确认意思。</p>
       <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>下载Excel脚本</a>
