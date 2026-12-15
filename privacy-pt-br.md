@@ -9,7 +9,7 @@ page_id: privacy
 
 > O iScript funciona sem conta. Seus roteiros e seu histórico de estudo ficam salvos apenas no seu dispositivo, e o desenvolvedor recebe somente estatísticas de uso que não identificam ninguém.
 
-Data de vigência: 5 de janeiro de 2027 (para o iScript 2.1)
+Data de vigência: 21 de dezembro de 2026 (para o iScript 2.1)
 
 Esta página explica com quais informações o app lida e em que situações algo sai do seu dispositivo.
 
