@@ -29,7 +29,7 @@ page_id: api
 
 ### IA do iPhone
 
-Funciona em um iPhone compatível com a Apple Intelligence (iOS 27 ou posterior), com a Apple Intelligence ativada nos Ajustes do iPhone. Não há nada para configurar no app e não é preciso chave.
+Funciona em um iPhone compatível com a Apple Intelligence (iOS 27 ou posterior). A partir do iOS 27, a Apple Intelligence fica sempre ativada, então não há nada para ativar nem configurar no app, e não é preciso chave.
 
 O quanto você pode usar por dia é definido pela Apple. Quando o limite é atingido, o app informa quando você poderá usar de novo.
 

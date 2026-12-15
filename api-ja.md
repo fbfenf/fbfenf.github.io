@@ -29,7 +29,7 @@ page_id: api
 
 ### iPhoneのAI
 
-Apple Intelligenceに対応したiPhone（iOS 27以降）で、iPhoneの「設定」でApple Intelligenceをオンにしていれば利用できます。アプリで設定するものはなく、キーも不要です。
+Apple Intelligenceに対応したiPhone（iOS 27以降）で利用できます。iOS 27からApple Intelligenceは常にオンなので、オンにする操作もアプリでの設定も不要で、キーもいりません。
 
 1日に使える量はAppleが定めています。上限に達すると、また使えるようになる時刻をアプリがお知らせします。
 

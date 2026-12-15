@@ -9,7 +9,7 @@ faq:
   - q: "Is iScript free? Can I remove the ads?"
     a: "Every feature is free. The app is supported by ads, and there is nothing to buy to remove them. People who paid for the app or for Pro before it became free still see no ads."
   - q: "The AI explanation doesn't appear."
-    a: "Please check, in this order:\n\n1. Your iPhone supports Apple Intelligence, runs iOS 27 or later, and has it turned on in iPhone Settings\n2. You are connected to the internet\n3. If you have used up the day's allowance, the app tells you when you can use it again\n\nOn a device that doesn't support it, connecting a [Gemini key](/api-en/) gives you sentence explanations."
+    a: "Please check, in this order:\n\n1. Your iPhone supports Apple Intelligence and runs iOS 27 or later\n2. You are connected to the internet\n3. If you have used up the day's allowance, the app tells you when you can use it again\n4. If you just updated iOS, wait a little while Apple Intelligence gets ready. If it still doesn't work, check the device's language and region settings and its free storage\n\nOn a device that doesn't support it, connecting a [Gemini key](/api-en/) gives you sentence explanations."
   - q: "What works on an iPhone that can't use the AI features?"
     a: "Listening, the four kinds of practice (Speak, Dictation, Recall, Blanks), review and the word list all work. Some built-in scripts come with explanations that need no AI. With a Gemini key you also get explanations for the scripts you import. Example sentences, questions and Talk with AI work only on a device that supports the iPhone's AI."
   - q: "Do I need a Gemini key? Does it cost anything?"

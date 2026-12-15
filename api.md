@@ -29,7 +29,7 @@ page_id: api
 
 ### iPhone의 AI
 
-Apple Intelligence를 지원하는 iPhone(iOS 27 이상)에서, iPhone 설정의 Apple Intelligence가 켜져 있으면 됩니다. 앱에서 설정할 것도, 키도 없습니다.
+Apple Intelligence를 지원하는 iPhone(iOS 27 이상)이면 됩니다. iOS 27부터 Apple Intelligence는 늘 켜져 있어 따로 켤 것이 없고, 앱에서 설정할 것도, 키도 없습니다.
 
 하루에 쓸 수 있는 양은 Apple이 정합니다. 다 쓰면 앱이 다시 쓸 수 있는 시각을 알려 줍니다.
 

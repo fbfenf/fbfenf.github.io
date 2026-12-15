@@ -29,7 +29,7 @@ page_id: api
 
 ### iPhone 自带的 AI
 
-在支持 Apple Intelligence 的 iPhone（iOS 27 或更高版本）上，只要已在 iPhone“设置”中打开 Apple Intelligence 就可以使用。App 里无需任何设置，也不需要密钥。
+在支持 Apple Intelligence 的 iPhone（iOS 27 或更高版本）上即可使用。从 iOS 27 起 Apple Intelligence 始终开启，无需手动打开，App 里也无需任何设置，不需要密钥。
 
 每天可以使用的量由 Apple 决定。用完后，App 会告诉你什么时候可以再次使用。
 

@@ -29,7 +29,7 @@ page_id: api
 
 ### The iPhone's AI
 
-Works on an iPhone that supports Apple Intelligence (iOS 27 or later) when Apple Intelligence is turned on in iPhone Settings. There is nothing to set up in the app, and no key.
+Works on an iPhone that supports Apple Intelligence (iOS 27 or later). From iOS 27, Apple Intelligence is always on, so there is nothing to turn on, nothing to set up in the app, and no key.
 
 How much you can use in a day is set by Apple. When you reach the limit, the app tells you when you can use it again.
 
