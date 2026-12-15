@@ -10,12 +10,12 @@ page_id: resources
 <section class="resource-intro">
   <div class="resource-intro-copy">
     <p class="eyebrow">Pacotes de frases gratuitos para o iScript</p>
-    <h2>Aprenda as frases de que você realmente precisará durante a viagem.</h2>
-    <p>Da chegada ao aeroporto e do transporte público a restaurantes, hotéis, compras e emergências, cada pacote acompanha o fluxo de uma viagem real com frases curtas e educadas.</p>
+    <h2>Aprenda as frases de que você realmente vai precisar durante a viagem.</h2>
+    <p>Da chegada ao aeroporto e do transporte público a restaurantes, hotéis, compras e emergências, cada pacote segue as etapas de uma viagem real com frases curtas e educadas.</p>
     <div class="resource-stats" aria-label="Conteúdo dos pacotes">
       <div class="resource-stat"><strong>86</strong><span>frases práticas</span></div>
       <div class="resource-stat"><strong>8</strong><span>situações de viagem</span></div>
-      <div class="resource-stat"><strong>6</strong><span>planilhas gratuitas</span></div>
+      <div class="resource-stat"><strong>6</strong><span>pacotes gratuitos</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="Como usar os arquivos">
@@ -31,7 +31,7 @@ page_id: resources
     <h2 id="video-guide-title">Transforme legendas da Netflix ou do YouTube em um roteiro de estudo para o iScript.</h2>
     <p>Este vídeo de três minutos mostra como preparar legendas de um conteúdo de que você gosta para uma prática focada.</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Assistir ao guia de três minutos para criar roteiros no YouTube em uma nova aba">Assistir ao guia de 3 minutos</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Assistir no YouTube, em uma nova aba, ao guia de três minutos para criar roteiros">Assistir ao guia de 3 minutos</a>
 </aside>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
@@ -66,7 +66,7 @@ page_id: resources
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
   <div class="resource-section-heading">
-    <h2 id="overseas-trip-title">Frases de viagem para estudantes coreanos</h2>
+    <h2 id="overseas-trip-title">Frases de viagem para quem fala coreano</h2>
     <p>Estude primeiro a frase em inglês, japonês ou chinês e use o coreano para confirmar o significado.</p>
   </div>
   <div class="resource-grid">
@@ -100,7 +100,7 @@ page_id: resources
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">Se você precisar de ajuda na Coreia</h2>
-    <p>Ligue primeiro para 112 ou 119 se houver risco à vida ou ao patrimônio. O serviço 1330 da Organização de Turismo da Coreia oferece informações turísticas e suporte de interpretação. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Leia as orientações oficiais de segurança</a></p>
+    <p>Ligue primeiro para 112 ou 119 se houver risco à vida ou ao patrimônio. O serviço 1330 da Organização de Turismo da Coreia oferece informações turísticas e serviço de intérprete. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Leia as orientações oficiais de segurança</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>Polícia</span></div>
@@ -111,7 +111,7 @@ page_id: resources
 
 <section class="resource-format" aria-labelledby="format-title">
   <h2 id="format-title">Crie sua própria planilha para o iScript</h2>
-  <p>Coloque o idioma que você quer estudar na Coluna A e a tradução que você entende na Coluna B. Depois, salve o arquivo como uma pasta de trabalho do Excel.</p>
+  <p>Coloque as frases que você quer estudar na coluna A e as traduções na coluna B. Depois, salve o arquivo como uma pasta de trabalho do Excel.</p>
   <table>
     <thead><tr><th>Coluna A · Idioma de estudo</th><th>Coluna B · Tradução</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Você poderia tirar uma foto para mim?</td></tr><tr><td>화장실은 어디예요?</td><td>Onde fica o banheiro?</td></tr></tbody>

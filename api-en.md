@@ -1,7 +1,7 @@
 ---
 layout: default
 title: AI setup
-description: How AI explanations work in iScript. On an iPhone that supports them there is nothing to set up; on other devices a Gemini key gives you sentence explanations.
+description: How AI explanations work in iScript. On an iPhone that supports them, there is nothing to set up; on other devices, a Gemini key gives you sentence explanations.
 permalink: /api-en/
 locale: en_US
 page_id: api
@@ -14,22 +14,22 @@ page_id: api
 - Sentence explanations (words, grammar, when people say it)
 - Similar example sentences, and formal and casual versions
 - Asking a question about a sentence
-- A conversation with AI set in your script, with corrections at the end
+- Talk with AI: a role-play of the situation in your script, with corrections at the end
 - Filling in translations for a script you import
 
-## Two ways to use it
+## Two ways to use AI
 
 | | The iPhone's AI | Gemini key |
 | :-- | :-- | :-- |
-| To set up | Nothing | Get a key and enter it |
+| Setup | Nothing | Get a key and enter it |
 | Sentence explanations | ○ | ○ |
 | Listening with a Gemini voice | - | ○ |
-| Examples, formal and casual, questions | ○ | × |
+| Examples, formal and casual versions, questions | ○ | × |
 | Talk with AI | ○ | × |
 
 ### The iPhone's AI
 
-Works on an iPhone that supports Apple Intelligence (iOS 27 or later). From iOS 27, Apple Intelligence is always on, so there is nothing to turn on, nothing to set up in the app, and no key.
+It works on an iPhone that supports Apple Intelligence (iOS 27 or later). Starting with iOS 27, Apple Intelligence is always on, so there is nothing to turn on, nothing to set up in the app, and no key.
 
 How much you can use in a day is set by Apple. When you reach the limit, the app tells you when you can use it again.
 
@@ -47,7 +47,7 @@ It is optional. Connecting one changes two things.
 3. Copy the key.
 4. In iScript, go to **Settings** → **Gemini key**, paste it and save.
 
-The key is kept only in this iPhone's Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything from being sent to Google.
+The key is kept only in your iPhone's Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything from being sent to Google.
 
 ## Questions
 

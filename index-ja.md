@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>覚えた一文が、<br>自分の言葉になる。</h1>
-      <p class="lead">韓国語の会話を聞いて、声に出して、忘れかけた頃にその文ともう一度出会います。iScriptは、スクリプトで外国語を学ぶiPhoneアプリです。韓国語のほか、英語・中国語・ポルトガル語も学べます。</p>
+      <p class="lead">韓国語の会話を一文ずつ聞いて、声に出して、忘れかけた頃にその文ともう一度出会います。iScriptは、スクリプトで外国語を学ぶiPhoneアプリです。韓国語のほか、英語・中国語・ポルトガル語も学べます。</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/jp/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">App Storeからダウンロード</a>
         <a class="text-link" href="/resources-ja/">サンプルスクリプトを見る</a>
@@ -33,7 +33,7 @@ page_id: home
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>
-      <h3>読み込む</h3>
+      <h3>スクリプトを読み込む</h3>
       <p>ドラマのセリフ、講義の字幕、自分で書いた文。ペーストするか、ファイルから読み込みます。</p>
     </div>
     <div class="step">
@@ -56,7 +56,7 @@ page_id: home
     </figure>
     <div>
       <h2>韓国語をはじめるなら、<br>まず文字から。</h2>
-      <p>4つの短いレッスンで、ハングルを音から覚えます。文字をタップして音を聞き、聞こえた文字を選びます。自分で読めるようになるまでは、韓国語の文の下にローマ字表記を出せます。</p>
+      <p>4つの短いレッスンで、ハングルを音から覚えます。文字をタップして音を聞き、聞こえた文字を選びます。自分で読めるようになるまでは、韓国語の文の下にローマ字表記を表示できます。</p>
       <p>焼肉店やコンビニから、カラオケ、韓服で歩く古宮まで。韓国の日常を描いたスクリプトが10本あり、どの文にもすぐ読める解説が付いています。</p>
       <p><a class="text-link" href="/korean-ja/">ウェブでハングルを読んでみる</a></p>
     </div>

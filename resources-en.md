@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Essential Travel Phrase Packs
+title: Essential travel phrase packs
 description: Download 86 practical Korean travel phrases for visitors and essential English, Japanese, and Chinese phrases for Korean travelers.
 permalink: /resources-en/
 locale: en_US
@@ -11,15 +11,15 @@ page_id: resources
   <div class="resource-intro-copy">
     <p class="eyebrow">Free iScript phrase packs</p>
     <h2>Learn the sentences you will actually need on your trip.</h2>
-    <p>From airport arrival and public transport to restaurants, hotels, shopping, and emergencies, each pack follows the flow of a real trip with short, polite phrases.</p>
+    <p>From airport arrival and public transportation to restaurants, hotels, shopping, and emergencies, each pack follows the flow of a real trip with short, polite phrases.</p>
     <div class="resource-stats" aria-label="Pack contents">
       <div class="resource-stat"><strong>86</strong><span>practical phrases</span></div>
       <div class="resource-stat"><strong>8</strong><span>travel situations</span></div>
-      <div class="resource-stat"><strong>6</strong><span>free workbooks</span></div>
+      <div class="resource-stat"><strong>6</strong><span>free packs</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="How to use the files">
-    <div class="resource-step"><b>1</b><div><strong>Download your phrase pack</strong><span>Check the learning and translation direction.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Download your phrase pack</strong><span>Check which language you learn and which is the translation.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>Open it in iScript</strong><span>In the Library, tap + and choose “Import from a file”.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Practice by situation</strong><span>Use explanations, practice and review to make each phrase yours.</span></div></div>
   </div>
@@ -57,7 +57,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">Korean → Chinese</span></div>
       <h3>Korean for Chinese speakers</h3>
-      <p>Useful Korean for airports, transport, dining, and shopping with Simplified Chinese translations.</p>
+      <p>Useful Korean for airports, transportation, dining, and shopping, with Simplified Chinese translations.</p>
       <ul class="resource-meta"><li>86 phrases</li><li>Beginner</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>Download Excel pack</a>
     </article>
@@ -87,13 +87,13 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">Chinese → Korean</span></div>
       <h3>Essential travel Chinese</h3>
-      <p>Simplified Chinese for transport, dining, shopping, and emergencies with Korean translations.</p>
+      <p>Simplified Chinese for transportation, dining, shopping, and emergencies, with Korean translations.</p>
       <ul class="resource-meta"><li>86 phrases</li><li>Beginner</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Download Excel pack</a>
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="Included travel situations">
-    <li>Basic communication</li><li>Airport and arrival</li><li>Transport and directions</li><li>Accommodation</li><li>Restaurants and cafés</li><li>Shopping and payment</li><li>Sightseeing</li><li>Lost items and emergencies</li>
+    <li>Basic communication</li><li>Airport and arrival</li><li>Transportation and directions</li><li>Accommodation</li><li>Restaurants and cafés</li><li>Shopping and payment</li><li>Sightseeing</li><li>Lost items and emergencies</li>
   </ul>
 </section>
 
@@ -110,10 +110,10 @@ page_id: resources
 </section>
 
 <section class="resource-format" aria-labelledby="format-title">
-  <h2 id="format-title">Make your own iScript workbook</h2>
-  <p>Put the language you want to study in Column A and the translation you understand in Column B, then save the file as an Excel workbook.</p>
+  <h2 id="format-title">Make your own script in the same format</h2>
+  <p>Put the sentences you want to study in Column A and their translations in Column B, then save the file as an Excel workbook.</p>
   <table>
-    <thead><tr><th>Column A · Learning language</th><th>Column B · Translation</th></tr></thead>
+    <thead><tr><th>Column A · Language to learn</th><th>Column B · Translation</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Could you take a photo for me?</td></tr><tr><td>화장실은 어디예요?</td><td>Where is the restroom?</td></tr></tbody>
   </table>
   <p class="format-note">Save Excel files as .xlsx and put the two language names in the first row. It doesn't have to be Excel: you can also paste text you copied, or import CSV, plain text and subtitle (srt) files.</p>

@@ -43,7 +43,7 @@ ko_href: /
   <button class="letter" type="button" data-say="파" aria-label="听: ㅍ, p"><b lang="ko">ㅍ</b><span>p</span></button>
 </div>
 <h2>3. 拼在一起</h2>
-<p>辅音加元音组成一个字：ㄱ + ㅏ = 가（ga）。下面还可以再加一个字母：ㅎ + ㅏ + ㄴ = 한（han）。</p>
+<p>辅音加元音组成一个字：ㄱ + ㅏ = 가（ga）。字的下面还可以再加一个字母：ㅎ + ㅏ + ㄴ = 한（han）。</p>
 <div class="letter-grid words">
   <button class="letter" type="button" data-say="가" aria-label="听: 가, ga"><b lang="ko">가</b><span>ga</span></button>
   <button class="letter" type="button" data-say="고" aria-label="听: 고, go"><b lang="ko">고</b><span>go</span></button>
@@ -80,7 +80,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="전자레인지 써도 돼요?" aria-label="听: 전자레인지 써도 돼요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">전자레인지 써도 돼요?</p><p class="talk-roman">jeonjareinji sseodo dwaeyo?</p><p class="talk-tr">可以用一下微波炉吗？</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="听: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">加热二十秒就可以了。</p></div></li>
 </ol>
-<h2>在 App 里继续</h2>
+<h2>在 App 里继续学</h2>
 <p>iScript 有带听音选择题的四节韩文字母课、每个韩语句子下方的罗马字读音、20 篇带讲解的脚本，还有口语练习。在 iPhone 和 iPad 上免费使用。</p>
 <p><a class="button" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

@@ -11,7 +11,7 @@ ko_href: /
 
 <p class="voice-note">音はブラウザの韓国語の音声で再生されます。聞こえない場合は、デバイスの設定で韓国語の音声を追加するか、別のブラウザで試してください。</p>
 <h2>1. 基本の母音10個</h2>
-<p>ハングルは、文字を組み合わせて一つの字を書くアルファベットです。まずは母音から。タップすると音が出ます。</p>
+<p>ハングルは、子音と母音の文字を組み合わせて一つの字を書くアルファベットです。まずは母音から。タップすると音が出ます。</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="聞く: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="聞く: ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -52,7 +52,7 @@ ko_href: /
   <button class="letter" type="button" data-say="김치" aria-label="聞く: 김치, gimchi"><b lang="ko">김치</b><span>gimchi</span></button>
   <button class="letter" type="button" data-say="한국어" aria-label="聞く: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
-<h2>4. 2つの会話</h2>
+<h2>4. 二つの会話</h2>
 <p>韓国で実際に出会う短い場面です。スピーカーをタップすると、文を一つずつ聞けます。</p>
 <h3>焼肉店で</h3>
 <p class="talk-summary">サムギョプサルの注文から焼き方、サンチュ包み、ポックンパまで</p>
@@ -81,6 +81,6 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="聞く: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">20秒だけ温めれば大丈夫ですよ。</p></div></li>
 </ol>
 <h2>アプリで続ける</h2>
-<p>iScriptには、聞いて選ぶ問題付きのハングル4レッスン、韓国語の文の下のローマ字表記、解説付きのスクリプト20本、話す練習があります。iPhoneとiPadで無料です。</p>
+<p>iScriptには、聞いて選ぶ問題付きのハングル4レッスン、韓国語の文の下のローマ字表記、解説付きのスクリプト20本、話す練習があります。iPhoneとiPadで無料で使えます。</p>
 <p><a class="button" href="https://apps.apple.com/jp/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">App Storeからダウンロード</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

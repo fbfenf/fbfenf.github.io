@@ -1,7 +1,7 @@
 ---
 layout: default
 title: AI 设置
-description: iScript AI 讲解的使用方法。在支持的 iPhone 上无需任何设置；在其他设备上，可以用 Gemini 密钥使用句子讲解。
+description: iScript AI 讲解的使用方法。在支持的 iPhone 上无需任何设置；在其他设备上，连接 Gemini 密钥后即可使用句子讲解。
 permalink: /api-zh/
 locale: zh_CN
 page_id: api
@@ -31,14 +31,14 @@ page_id: api
 
 在支持 Apple Intelligence 的 iPhone（iOS 27 或更高版本）上即可使用。从 iOS 27 起 Apple Intelligence 始终开启，无需手动打开，App 里也无需任何设置，不需要密钥。
 
-每天可以使用的量由 Apple 决定。用完后，App 会告诉你什么时候可以再次使用。
+每天的用量由 Apple 决定。用完后，App 会告诉你什么时候可以再次使用。
 
 ### Gemini 密钥
 
 这是可选的。连接后有两点不同。
 
 - 用比设备语音更自然的 Gemini 语音朗读句子。
-- 无法使用 iPhone 自带的 AI 时，由 Gemini 生成句子讲解：iPhone 不支持，或当天的用量已用完时。
+- 无法使用 iPhone 自带的 AI 时（iPhone 不支持，或当天的用量已用完），由 Gemini 生成句子讲解。
 
 ## 获取 Gemini 密钥（可选）
 

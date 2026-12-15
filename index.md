@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — 대본으로 외국어를 공부하는 iPhone 앱
-description: 좋아하는 대본으로 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 영어·일본어·중국어·포르투갈어·한국어를 공부하는 무료 iPhone·iPad 앱입니다.
+description: 좋아하는 대본의 문장을 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 영어·일본어·중국어·포르투갈어·한국어를 공부하는 무료 iPhone·iPad 앱입니다.
 permalink: /
 locale: ko_KR
 page_id: home
@@ -11,14 +11,14 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>외운 문장이,<br>내 말이 되는 순간.</h1>
-      <p class="lead">좋아하는 대본으로 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 외국어를 공부하는 iPhone 앱입니다.</p>
+      <p class="lead">좋아하는 대본의 문장을 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 외국어를 공부하는 iPhone 앱입니다.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/kr/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">App Store에서 받기</a>
         <a class="text-link" href="/resources/">샘플 대본 보기</a>
       </div>
       <ul class="facts">
         <li>무료</li>
-        <li>가입 없이 바로</li>
+        <li>가입 없이 바로 시작</li>
         <li>iPhone · iPad</li>
         <li>영어 · 일본어 · 중국어 · 포르투갈어 · 한국어</li>
       </ul>
@@ -33,18 +33,18 @@ page_id: home
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>
-      <h3>가져오기</h3>
-      <p>드라마 대사, 강의 자막, 직접 쓴 문장. 붙여 넣거나 파일로 가져옵니다.</p>
+      <h3>대본 가져오기</h3>
+      <p>드라마 대사, 강의 자막, 직접 쓴 문장을 붙여 넣거나 파일로 가져옵니다.</p>
     </div>
     <div class="step">
       <span class="num">02</span>
       <h3>듣고 말하기</h3>
-      <p>한 문장씩 듣고, 따라 말하고, 받아쓰고, 가린 채 떠올립니다.</p>
+      <p>한 문장씩 듣고, 따라 말하고, 받아쓰고, 문장을 가린 채 떠올립니다.</p>
     </div>
     <div class="step">
       <span class="num">03</span>
-      <h3>다시 만나기</h3>
-      <p>익힌 문장은 잊을 때쯤 다시 나옵니다. 하루 몇 분이면 됩니다.</p>
+      <h3>복습하기</h3>
+      <p>익힌 문장은 잊을 때쯤 다시 나옵니다. 복습은 하루 몇 분이면 됩니다.</p>
     </div>
   </div>
 </section>
@@ -56,7 +56,7 @@ page_id: home
     </figure>
     <div>
       <h2>모르는 문장은<br>그 자리에서 풀어 줍니다.</h2>
-      <p>단어의 뜻, 문법, 그 말이 쓰이는 상황까지. 해설에서 고른 단어는 단어장에 모입니다.</p>
+      <p>단어의 뜻과 문법, 그 말이 쓰이는 상황까지 알려 줍니다. 해설에서 고른 단어는 단어장에 모입니다.</p>
       <p class="note">AI 해설을 쓰는 방법은 기기에 따라 다릅니다. <a href="/api/">AI 설정 보기</a></p>
     </div>
   </div>
@@ -68,8 +68,8 @@ page_id: home
       <img src="/assets/img/shots/ko/practice.webp" alt="따라 말하기 연습 화면" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>소리 내어 말해 보고,<br>바로 확인합니다.</h2>
-      <p>따라 말하면 얼마나 맞았는지 보입니다. 받아쓰기, 떠올리기, 빈칸 연습도 같은 자리에서 합니다.</p>
+      <h2>소리 내어 말해 보고,<br>맞았는지 바로 확인합니다.</h2>
+      <p>따라 말하면 얼마나 맞게 말했는지 보여 줍니다. 받아쓰기, 떠올리기, 빈칸 연습도 같은 화면에서 할 수 있습니다.</p>
       <p class="note">대본과 학습 기록은 내 iPhone에만 저장됩니다.</p>
     </div>
   </div>
@@ -77,7 +77,7 @@ page_id: home
 
 <section class="closing">
   <div class="site-shell closing-inner">
-    <h2>오늘 한 줄이면 충분해요.</h2>
+    <h2>오늘은 한 문장이면 충분합니다.</h2>
     <a class="button button-light" href="https://apps.apple.com/kr/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">App Store에서 받기</a>
   </div>
 </section>

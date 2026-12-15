@@ -18,21 +18,21 @@ Esta página explica com quais informações o app lida e em que situações alg
 Apenas estatísticas de uso anônimas. O app iScript não pede seu nome, e-mail ou contatos. Para melhorar o app, ele envia somente estes números ao servidor de estatísticas do desenvolvedor:
 
 - Para cada dia em que você abre o app: o idioma que você estuda, o idioma do app, o seu nível, a versão do app, quantos dias se passaram desde a primeira vez que você abriu o app (até 90) e se você o instalou depois que este recurso foi adicionado
-- Para cada dia em que você estuda: o número de frases novas aprendidas, de revisões, o tempo de estudo em minutos e os tipos de recursos usados (ouvir, explicações, prática, conversa, revisão, revisão de palavras, aprender hangul, importação, roteiros prontos)
+- Para cada dia em que você estuda: o número de frases novas aprendidas, o número de revisões, o tempo de estudo em minutos e os tipos de recursos usados (ouvir, explicações, prática, conversa, revisão, revisão de palavras, aprender hangul, importação, roteiros incluídos)
 - Suas respostas nas telas do primeiro uso: o idioma a estudar, se você lê hangul, o seu nível, a sua meta diária e por onde escolheu começar
 
-Essas estatísticas não contêm nome, identificador do dispositivo nem identificador de publicidade, e nada liga uma delas a outra, por isso não é possível saber de qual dispositivo vieram. Seus roteiros, frases, explicações e palavras nunca são enviados. Desligar Ajustes → Enviar estatísticas de uso interrompe o envio e apaga o que ainda estava esperando para ser enviado.
+Essas estatísticas não contêm nome, identificador do dispositivo nem identificador de publicidade, e nada liga uma delas a outra, por isso não é possível saber de qual dispositivo vieram. Seus roteiros, frases, explicações e palavras nunca são enviados. Desligar a opção “Enviar estatísticas de uso”, em Ajustes, interrompe o envio e apaga o que ainda estava esperando para ser enviado.
 
 ## 2. O que fica salvo no seu dispositivo
 
-- Os roteiros que você importa, as traduções, o histórico de estudo e de revisão, o seu vocabulário, as explicações salvas e os ajustes ficam salvos apenas neste dispositivo.
+- Os roteiros que você importa, as traduções, o histórico de estudo e de revisão, o seu vocabulário, as explicações salvas e os ajustes ficam salvos apenas no seu dispositivo.
 - O backup, em Ajustes, apenas cria um arquivo no local que você escolher; esse arquivo não é enviado ao desenvolvedor.
 - Apagar o app apaga também essas informações. Sem um arquivo de backup, não é possível recuperá-las.
 - Se você inserir uma chave de API do Gemini, ela fica guardada no Keychain (Chaves) do dispositivo e nunca é incluída em arquivos de backup nem em e-mails de suporte.
 
 ## 3. Quando algo sai do seu dispositivo
 
-- **IA da Apple (Private Cloud Compute)**: quando você usa as explicações de frases, os exemplos, as perguntas, a prática de conversa ou o preenchimento de traduções, a frase e o que você digitou são enviados ao modelo de servidor da Apple. A Apple declara que esses dados são usados apenas para atender à solicitação, não são armazenados e não ficam acessíveis à Apple. O desenvolvedor não os recebe.
+- **IA da Apple (Private Cloud Compute)**: quando você usa as explicações de frases, os exemplos, as perguntas, a prática de conversa ou o preenchimento de traduções, a frase e o que você digitou são enviados ao modelo de IA nos servidores da Apple. A Apple declara que esses dados são usados apenas para atender à solicitação, não são armazenados e não ficam acessíveis à Apple. O desenvolvedor não os recebe.
 - **Google Gemini (opcional)**: somente se você inserir a sua própria chave de API do Gemini em Ajustes, as frases são enviadas à API do Gemini, do Google, para explicações e voz. Esse tratamento é regido pela sua Conta do Google e pelos termos do Google. Ao apagar a chave, as frases deixam de ser enviadas.
 - **Reconhecimento de fala**: na prática de fala, o que o microfone grava fica no dispositivo por um momento e é apagado quando você fecha a prática. A conversão da fala em texto é feita no dispositivo; em idiomas que o dispositivo não consegue processar, o áudio é enviado ao serviço de reconhecimento de fala da Apple. O microfone e o reconhecimento de fala só são usados se você permitir.
 - **Anúncios (Google AdMob)**: o app mostra um anúncio em banner na parte de baixo da tela e, de vez em quando, um anúncio em tela cheia ao fim de uma sessão de estudo. Para exibir anúncios, o Google pode coletar um identificador do dispositivo (o identificador de publicidade, se você permitir o rastreamento), uma localização aproximada obtida a partir do seu endereço IP, informações sobre os anúncios que você vê e sobre como você usa o app, e informações de desempenho e de falhas. Consulte a [Política de Privacidade do Google](https://policies.google.com/privacy).

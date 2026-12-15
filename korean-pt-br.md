@@ -34,7 +34,7 @@ ko_href: /
   <button class="letter" type="button" data-say="마" aria-label="Ouvir: ㅁ, m"><b lang="ko">ㅁ</b><span>m</span></button>
   <button class="letter" type="button" data-say="바" aria-label="Ouvir: ㅂ, b"><b lang="ko">ㅂ</b><span>b</span></button>
   <button class="letter" type="button" data-say="사" aria-label="Ouvir: ㅅ, s"><b lang="ko">ㅅ</b><span>s</span></button>
-  <button class="letter" type="button" data-say="아" aria-label="Ouvir: ㅇ, muda"><b lang="ko">ㅇ</b><span>muda</span></button>
+  <button class="letter" type="button" data-say="아" aria-label="Ouvir: ㅇ, mudo"><b lang="ko">ㅇ</b><span>mudo</span></button>
   <button class="letter" type="button" data-say="자" aria-label="Ouvir: ㅈ, j"><b lang="ko">ㅈ</b><span>j</span></button>
   <button class="letter" type="button" data-say="하" aria-label="Ouvir: ㅎ, h"><b lang="ko">ㅎ</b><span>h</span></button>
   <button class="letter" type="button" data-say="차" aria-label="Ouvir: ㅊ, ch"><b lang="ko">ㅊ</b><span>ch</span></button>
@@ -67,7 +67,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="마늘도 같이 구워 먹을까요?" aria-label="Ouvir: 마늘도 같이 구워 먹을까요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">마늘도 같이 구워 먹을까요?</p><p class="talk-roman">maneuldo gachi guwo meogeulkkayo?</p><p class="talk-tr">Vamos grelhar o alho junto também?</p></div></li>
 </ol>
 <h3>Na loja de conveniência</h3>
-<p class="talk-summary">Lámen de copo, kimbap triangular, promoção leve dois, pague um e pagamento</p>
+<p class="talk-summary">Lámen de copo, kimbap triangular, a promoção “leve dois, pague um” e a hora de pagar</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="어서 오세요." aria-label="Ouvir: 어서 오세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">어서 오세요.</p><p class="talk-roman">eoseo oseyo.</p><p class="talk-tr">Olá! Pode entrar, fique à vontade.</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="컵라면은 어디에 있어요?" aria-label="Ouvir: 컵라면은 어디에 있어요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">컵라면은 어디에 있어요?</p><p class="talk-roman">keomnamyeoneun eodie isseoyo?</p><p class="talk-tr">Onde fica o lámen de copo?</p></div></li>

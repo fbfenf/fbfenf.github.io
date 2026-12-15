@@ -8,22 +8,22 @@ page_id: why
 kicker: iScript Lab
 ---
 
-> We make a tool that helps you hear, understand and say the sentences you care about.
+> iScript is a tool that helps you hear, understand and say the sentences you care about.
 
 ## For people learning Korean
 
-All over the world, more and more people are starting to learn Korean through Korean food, music and dramas, or a trip to Korea. But the first hurdle is higher than you might think. You can't begin until you can read Hangul, and textbook sentences are far from what you actually want to say.
+All over the world, more and more people are starting to learn Korean because of Korean food, music and dramas, or a trip to Korea. But the first hurdle is higher than you might think. You can't begin until you can read Hangul, and textbook sentences are far from what you actually want to say.
 
 So iScript does two things.
 
 - **It lowers the barrier to entry.** Four short lessons that teach Hangul by sound, and romanization under Korean sentences.
 - **It lets you learn what you want to say.** Conversations from situations you'll actually run into in Korea, such as a Korean BBQ restaurant, a convenience store or a concert, and the sentences you choose yourself.
 
-The goal is to be the tool that makes Korean easiest to start and easiest to keep going with, and to help, in a small way, Hangul and Korean reach more people around the world.
+The goal is to be the tool that makes Korean easiest to start and easiest to keep going with, and, in a small way, to help Hangul and Korean reach more people around the world.
 
 ## Still an app for many languages
 
-iScript has been an app for learning languages from scripts from the start, and it will stay one. It remains the same tool for people learning English, Japanese, Chinese and Portuguese, and new features work in all five languages.
+From the start, iScript has been an app for learning languages from scripts, and it will stay one. It remains the same tool for people learning English, Japanese, Chinese and Portuguese, and new features work in all five languages.
 
 ## Promises we keep
 

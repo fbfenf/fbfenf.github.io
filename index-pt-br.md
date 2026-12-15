@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — Aprenda idiomas com os roteiros de que você gosta
-description: Ouça, repita e reveja cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender coreano, inglês, japonês, chinês e português com roteiros.
+description: Ouça, repita e revise cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender coreano, inglês, japonês, chinês e português com roteiros.
 permalink: /index-pt-br/
 locale: pt_BR
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>As frases que você aprende <br>se tornam o que você diz.</h1>
-      <p class="lead">Ouça uma conversa em coreano, repita em voz alta e reveja cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender coreano, inglês, japonês ou chinês com roteiros.</p>
+      <p class="lead">Ouça uma conversa em coreano, repita em voz alta e revise cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender coreano, inglês, japonês ou chinês com roteiros.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/br/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Baixar na App Store</a>
         <a class="text-link" href="/resources-pt-br/">Ver roteiros de exemplo</a>
@@ -33,17 +33,17 @@ page_id: home
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>
-      <h3>Importe</h3>
+      <h3>Importe um roteiro</h3>
       <p>Falas de uma série, legendas de uma aula, frases que você escreveu. Cole o texto ou importe um arquivo.</p>
     </div>
     <div class="step">
       <span class="num">02</span>
       <h3>Ouça e fale</h3>
-      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e lembre sem olhar o texto.</p>
+      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e lembre a frase sem olhar o texto.</p>
     </div>
     <div class="step">
       <span class="num">03</span>
-      <h3>Reveja</h3>
+      <h3>Revise</h3>
       <p>Uma frase que você já aprendeu volta quando você está prestes a esquecê-la. Bastam alguns minutos por dia.</p>
     </div>
   </div>
@@ -52,11 +52,11 @@ page_id: home
 <section class="feature flip">
   <div class="site-shell feature-grid">
     <figure class="phone">
-      <img src="/assets/img/shots/pt-br/hangul.webp" alt="Aprendendo hangul no iScript: as vogais com o som em letras romanas" width="640" height="1391" loading="lazy">
+      <img src="/assets/img/shots/pt-br/hangul.webp" alt="Aprendendo hangul no iScript: as vogais com o som em letras latinas" width="640" height="1391" loading="lazy">
     </figure>
     <div>
       <h2>Começando no coreano?<br>Comece pelas letras.</h2>
-      <p>Quatro lições curtas ensinam o hangul pelo som: toque numa letra para ouvir e escolha a que você ouviu. Até você conseguir ler sozinho, dá para mostrar a romanização embaixo de cada frase em coreano.</p>
+      <p>Quatro lições curtas ensinam o hangul pelo som: toque em cada letra para ouvir e depois escolha a letra que você ouviu. Até você conseguir ler sozinho, dá para mostrar a romanização embaixo de cada frase em coreano.</p>
       <p>Dez roteiros acompanham momentos do dia a dia na Coreia, do churrasco coreano e da loja de conveniência ao karaokê e a um passeio de hanbok no palácio. Cada frase já vem com uma explicação pronta para ler.</p>
       <p><a class="text-link" href="/korean-pt-br/">Experimente ler hangul na web</a></p>
     </div>
@@ -71,7 +71,7 @@ page_id: home
     <div>
       <h2>A frase que você não entende<br>é explicada ali mesmo.</h2>
       <p>O significado das palavras, a gramática e as situações em que a frase é usada. As palavras que você escolhe em uma explicação ficam salvas no vocabulário.</p>
-      <p class="note">A forma de usar as explicações com IA depende do aparelho. <a href="/api-pt-br/">Configuração de IA</a></p>
+      <p class="note">A forma de usar as explicações com IA depende do dispositivo. <a href="/api-pt-br/">Configuração de IA</a></p>
     </div>
   </div>
 </section>

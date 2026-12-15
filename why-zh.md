@@ -1,14 +1,14 @@
 ---
 layout: default
-title: 为什么做 iScript
-description: 一个帮你听懂、理解并说出喜欢的句子的工具。这一页介绍 iScript 想做的事。
+title: iScript 想做的事
+description: 一个帮你听清、听懂并说出喜欢的句子的工具。这一页介绍 iScript 的目标和坚持的事。
 permalink: /why-zh/
 locale: zh_CN
 page_id: why
 kicker: iScript Lab
 ---
 
-> 我们在做一个帮你听懂、理解并说出喜欢的句子的工具。
+> 我们做的是一个帮你听清、听懂并说出喜欢的句子的工具。
 
 ## 写给学韩语的人
 

@@ -33,7 +33,7 @@ page_id: home
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>
-      <h3>Bring it in</h3>
+      <h3>Bring in a script</h3>
       <p>Lines from a drama, lecture subtitles, sentences you wrote. Paste them or import a file.</p>
     </div>
     <div class="step">
@@ -56,8 +56,8 @@ page_id: home
     </figure>
     <div>
       <h2>Starting Korean?<br>Begin with the letters.</h2>
-      <p>Four short lessons teach Hangul by sound: tap a letter to hear it, then pick the one you heard. Until you can read on your own, you can show romanization under every Korean sentence.</p>
-      <p>Ten scripts follow everyday moments in Korea, from Korean BBQ and the convenience store to karaoke and a palace in hanbok. Every sentence comes with an explanation ready to read.</p>
+      <p>Four short lessons teach Hangul by sound: tap each letter to hear it, then listen and choose the letter you heard. Until you can read on your own, you can show romanization under every Korean sentence.</p>
+      <p>Ten scripts follow everyday moments in Korea, from Korean BBQ and the convenience store to karaoke and a palace visit in hanbok. Every sentence comes with an explanation ready to read.</p>
       <p><a class="text-link" href="/korean-en/">Try reading Hangul on the web</a></p>
     </div>
   </div>

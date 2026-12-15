@@ -13,7 +13,7 @@ page_id: api
 
 - Explicações de frases (palavras, gramática, situações de uso)
 - Exemplos semelhantes e versões formal e informal
-- Perguntas sobre uma frase
+- Respostas a perguntas sobre uma frase
 - Conversa com a IA na situação do seu roteiro, com correções no final
 - Preenchimento das traduções de um roteiro que você importa
 
@@ -21,10 +21,10 @@ page_id: api
 
 | | IA do iPhone | Chave do Gemini |
 | :-- | :-- | :-- |
-| Para configurar | Nada | Obter uma chave e inserir |
+| Configuração | Nenhuma | Obter uma chave e inserir |
 | Explicações de frases | ○ | ○ |
 | Ouvir com uma voz do Gemini | - | ○ |
-| Exemplos, formal e informal, perguntas | ○ | × |
+| Exemplos, versões formal e informal, perguntas | ○ | × |
 | Conversar com a IA | ○ | × |
 
 ### IA do iPhone
@@ -37,17 +37,17 @@ O quanto você pode usar por dia é definido pela Apple. Quando o limite é atin
 
 É opcional. Ao conectar uma chave, duas coisas mudam.
 
-- As frases são lidas com uma voz do Gemini, mais natural que a voz do aparelho.
-- Quando a IA do iPhone não pode ser usada, o Gemini cria as explicações das frases: em um iPhone sem suporte ou depois que o limite do dia é atingido.
+- As frases são lidas com uma voz do Gemini, mais natural que a voz do dispositivo.
+- Quando a IA do iPhone não pode ser usada (em um iPhone não compatível ou depois que o limite do dia é atingido), o Gemini cria as explicações das frases.
 
 ## Como obter uma chave do Gemini (opcional)
 
 1. Abra o [Google AI Studio](https://aistudio.google.com/app/apikey) e entre com a sua Conta do Google.
 2. Toque em **Create API key**.
 3. Copie a chave.
-4. No iScript, vá em **Ajustes** → **Chave do Gemini**, cole a chave e salve.
+4. No iScript, abra **Ajustes** → **Chave do Gemini**, cole a chave e salve.
 
-A chave fica guardada apenas no Keychain (Chaves) deste iPhone. Ela não é incluída em arquivos de backup nem em e-mails de suporte e nunca chega ao desenvolvedor. Ao apagar a chave, nada mais é enviado ao Google.
+A chave fica guardada apenas no Keychain (Chaves) do seu iPhone. Ela não é incluída em arquivos de backup nem em e-mails de suporte e nunca chega ao desenvolvedor. Ao apagar a chave, nada mais é enviado ao Google.
 
 ## Perguntas frequentes
 
@@ -61,4 +61,4 @@ Verifique se não foi copiado um espaço antes ou depois da chave; se não resol
 
 ### Para onde as minhas frases são enviadas?
 
-Com a IA do iPhone, para o modelo de servidor da Apple; com uma chave do Gemini, para o Google. Os detalhes estão na [política de privacidade](/privacy-pt-br/).
+Com a IA do iPhone, para o modelo de IA nos servidores da Apple; com uma chave do Gemini, para o Google. Os detalhes estão na [política de privacidade](/privacy-pt-br/).
