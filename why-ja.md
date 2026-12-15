@@ -1,6 +1,6 @@
 ---
 layout: default
-title: iScriptを作る理由
+title: iScriptが目指すこと
 description: 好きな文を聞いて、わかって、声に出して言えるようにする道具。iScriptが目指すことを1ページにまとめました。
 permalink: /why-ja/
 locale: ja_JP

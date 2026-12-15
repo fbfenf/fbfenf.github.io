@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 왜 만드나요
+title: iScript가 하려는 일
 description: 좋아하는 문장을 듣고, 알아듣고, 입으로 말하게 해 주는 도구. iScript가 무엇을 하려는지 한 페이지에 적었습니다.
 permalink: /why/
 locale: ko_KR
