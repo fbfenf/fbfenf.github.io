@@ -9,7 +9,7 @@ page_id: privacy
 
 > iScript fonctionne sans compte. Vos scripts et votre historique d’étude sont enregistrés uniquement sur votre appareil, et le développeur ne reçoit que des statistiques d’utilisation qui ne peuvent être rattachées à personne.
 
-Date d’entrée en vigueur : 18 décembre 2026 (pour iScript 2.1)
+Date d’entrée en vigueur : 24 décembre 2026 (pour iScript 2.2)
 
 Cette page explique ce que l’app traite et à quel moment des données quittent votre appareil.
 

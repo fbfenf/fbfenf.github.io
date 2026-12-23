@@ -9,7 +9,7 @@ page_id: privacy
 
 > iScript funciona sin cuenta. Tus guiones y tu historial de estudio se guardan solo en tu dispositivo, y lo único que recibe el desarrollador son estadísticas de uso que no se pueden vincular con ninguna persona.
 
-Fecha de entrada en vigor: 18 de diciembre de 2026 (para iScript 2.1)
+Fecha de entrada en vigor: 24 de diciembre de 2026 (para iScript 2.2)
 
 Esta página explica qué información maneja la app y en qué casos algo sale de tu dispositivo.
 

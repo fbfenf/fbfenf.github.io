@@ -9,7 +9,7 @@ page_id: privacy
 
 > iScript works without an account. Your scripts and study records are stored only on your device, and all the developer receives is usage statistics that cannot be traced to anyone.
 
-Effective: December 18, 2026 (for iScript 2.1)
+Effective: December 24, 2026 (for iScript 2.2)
 
 This page explains what the app handles and when anything leaves your device.
 
