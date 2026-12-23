@@ -19,7 +19,7 @@ page_id: api
 
 ## Two ways to use AI
 
-| | The iPhone's AI | Gemini key |
+| | The iPhone’s AI | Gemini key |
 | :-- | :-- | :-- |
 | Setup | Nothing | Get a key and enter it |
 | Sentence explanations | ○ | ○ |
@@ -27,7 +27,7 @@ page_id: api
 | Examples, formal and casual versions, questions | ○ | × |
 | Talk with AI | ○ | × |
 
-### The iPhone's AI
+### The iPhone’s AI
 
 It works on an iPhone that supports Apple Intelligence (iOS 27 or later). Starting with iOS 27, Apple Intelligence is always on, so there is nothing to turn on, nothing to set up in the app, and no key.
 
@@ -38,7 +38,7 @@ How much you can use in a day is set by Apple. When you reach the limit, the app
 It is optional. Connecting one changes two things.
 
 - Sentences are read in a Gemini voice, which sounds more natural than the device voice.
-- When the iPhone's AI can't be used, Gemini writes the sentence explanations: on an iPhone that doesn't support it, or after the day's limit is used up.
+- When the iPhone’s AI can’t be used, Gemini writes the sentence explanations: on an iPhone that doesn’t support it, or after the day’s limit is used up.
 
 ## Getting a Gemini key (optional)
 
@@ -47,7 +47,7 @@ It is optional. Connecting one changes two things.
 3. Copy the key.
 4. In iScript, go to **Settings** → **Gemini key**, paste it and save.
 
-The key is kept only in your iPhone's Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything from being sent to Google.
+The key is kept only in your iPhone’s Keychain. It is not included in backup files or support emails and never reaches the developer. Removing the key stops anything from being sent to Google.
 
 ## Questions
 
@@ -57,8 +57,8 @@ Google AI Studio has a free tier. Limits and prices are set by Google, so check 
 
 ### I entered a key and still get no explanation.
 
-Check that no space was copied before or after the key; if that doesn't help, create a new key. When the Gemini key row in Settings says "Connected", it is working.
+Check that no space was copied before or after the key; if that doesn’t help, create a new key. When the Gemini key row in Settings says "Connected", it is working.
 
 ### Where are my sentences sent?
 
-With the iPhone's AI, to Apple's server model; with a Gemini key, to Google. The details are in the [privacy policy](/privacy-en/).
+With the iPhone’s AI, to Apple’s server model; with a Gemini key, to Google. The details are in the [privacy policy](/privacy-en/).

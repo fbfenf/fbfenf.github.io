@@ -15,7 +15,7 @@ This page explains what the app handles and when anything leaves your device.
 
 ## 1. What the developer collects
 
-Only anonymous usage statistics. The iScript app does not ask for your name, email or contacts. To make the app better, it sends only these numbers to the developer's statistics server:
+Only anonymous usage statistics. The iScript app does not ask for your name, email or contacts. To make the app better, it sends only these numbers to the developer’s statistics server:
 
 - For each day you open the app: the languages you learn, the app language, your level, the app version, how many days it has been since you first opened the app (up to 90), and whether you installed it after this feature was added
 - For each day you study: the number of new sentences learned, reviews, study time in minutes, and which kinds of features you used (listening, explanations, practice, conversation, review, word review, learning Hangul, importing, built-in scripts)
@@ -32,17 +32,17 @@ These statistics contain no name, device identifier or advertising identifier, a
 
 ## 3. When something leaves your device
 
-- **Apple's AI (Private Cloud Compute)**: when you use sentence explanations, example sentences, questions or conversation practice, or have the app fill in missing translations, the sentence and what you typed are sent to Apple's server model. Apple states that this data is used only to fulfill the request, is not stored, and is not accessible to Apple. The developer does not receive it.
-- **Google Gemini (optional)**: sentences are sent to Google's Gemini API for explanations and voice only if you enter your own Gemini API key in Settings. That processing is governed by your Google account and Google's terms. Removing the key stops it.
-- **Speech recognition**: in speaking practice, what the microphone records is kept on the device for a moment and deleted when you close practice. Turning speech into text happens on the device; for languages the device cannot handle, the audio is sent to Apple's speech recognition service. The microphone and speech recognition are used only if you allow them.
-- **Ads (Google AdMob)**: the app shows a banner ad at the bottom and, now and then, a full-screen ad after a study session ends. To show ads, Google may collect a device identifier (the advertising identifier if you allow tracking), an approximate location derived from your IP address, information about the ads you see and how you use the app, and performance and crash information. See [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Apple’s AI (Private Cloud Compute)**: when you use sentence explanations, example sentences, questions or conversation practice, or have the app fill in missing translations, the sentence and what you typed are sent to Apple’s server model. Apple states that this data is used only to fulfill the request, is not stored, and is not accessible to Apple. The developer does not receive it.
+- **Google Gemini (optional)**: sentences are sent to Google’s Gemini API for explanations and voice only if you enter your own Gemini API key in Settings. That processing is governed by your Google account and Google’s terms. Removing the key stops it.
+- **Speech recognition**: in speaking practice, what the microphone records is kept on the device for a moment and deleted when you close practice. Turning speech into text happens on the device; for languages the device cannot handle, the audio is sent to Apple’s speech recognition service. The microphone and speech recognition are used only if you allow them.
+- **Ads (Google AdMob)**: the app shows a banner ad at the bottom and, now and then, a full-screen ad after a study session ends. To show ads, Google may collect a device identifier (the advertising identifier if you allow tracking), an approximate location derived from your IP address, information about the ads you see and how you use the app, and performance and crash information. See [Google’s Privacy Policy](https://policies.google.com/privacy).
 - **Support email**: "Contact support" in Settings opens your mail app and adds the app version, device model and iOS version to help solve the problem. You can delete these before sending.
-- **Usage statistics**: the numbers in section 1 are sent to the developer's statistics server (stats.iscript.dev). The server runs on Cloudflare, and the statistics are stored in a database within the European Union. Cloudflare handles your IP address while passing the request on, but the developer's server does not store IP addresses.
+- **Usage statistics**: the numbers in section 1 are sent to the developer’s statistics server (stats.iscript.dev). The server runs on Cloudflare, and the statistics are stored in a database within the European Union. Cloudflare handles your IP address while passing the request on, but the developer’s server does not store IP addresses.
 
 ## 4. Personalized ads and tracking
 
 - After your first study session the app asks whether to allow tracking. The app works the same if you decline, and the advertising identifier is then not used. You can change this any time in iPhone Settings → Privacy & Security → Tracking.
-- Where consent is required, for example in the European Economic Area, Google's consent form appears before any ad is requested, and you can change your choice in the app's Settings → Ad privacy choices.
+- Where consent is required, for example in the European Economic Area, Google’s consent form appears before any ad is requested, and you can change your choice in the app’s Settings → Ad privacy choices.
 - People who paid for the app or for Pro before the app became free see no ads. This is checked on the device from your App Store purchase history.
 
 ## 5. Notifications
@@ -51,7 +51,7 @@ Review reminders are created on the device and involve no server. You can turn t
 
 ## 6. Retention and deletion
 
-The developer keeps only the usage statistics in section 1, and deletes them after 400 days. Because they cannot tell which device they came from, the statistics of one person cannot be picked out and deleted; if you would rather not send them, turn them off in Settings. Information on your device is removed when you delete a script in the app or delete the app. Data Google collects for ads is governed by Google's policies.
+The developer keeps only the usage statistics in section 1, and deletes them after 400 days. Because they cannot tell which device they came from, the statistics of one person cannot be picked out and deleted; if you would rather not send them, turn them off in Settings. Information on your device is removed when you delete a script in the app or delete the app. Data Google collects for ads is governed by Google’s policies.
 
 ## 7. Children
 
@@ -59,7 +59,7 @@ iScript is not directed at children, and we do not knowingly collect personal in
 
 ## 8. This website
 
-This website (iscript.dev) uses Google Analytics for visit statistics and loads Google's advertising script and web fonts, plus a web font from jsDelivr on the Korean pages. As a result, cookies, your IP address and information about the pages you view may be sent to Google and those services. What you study in the app is not linked to this website.
+This website (iscript.dev) uses Google Analytics for visit statistics and loads Google’s advertising script and web fonts, plus a web font from jsDelivr on the Korean pages. As a result, cookies, your IP address and information about the pages you view may be sent to Google and those services. What you study in the app is not linked to this website.
 
 ## 9. Changes
 

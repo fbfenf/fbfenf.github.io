@@ -1,7 +1,7 @@
 ---
 layout: default
 title: The 15-minute routine
-description: Listen to today's sentences, learn them one at a time, then say them all in a row. A 15-minute daily routine with iScript.
+description: Listen to today’s sentences, learn them one at a time, then say them all in a row. A 15-minute daily routine with iScript.
 permalink: /guide-en/
 locale: en_US
 page_id: guide
@@ -9,9 +9,9 @@ page_id: guide
 
 > A sentence becomes yours once your mouth remembers it. Three to five sentences a day, fifteen minutes.
 
-## 1. Listen to today's sentences first
+## 1. Listen to today’s sentences first
 
-Listen to today's three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen reads on from the sentence you chose. Just catch what is going on and how it is said.
+Listen to today’s three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen reads on from the sentence you chose. Just catch what is going on and how it is said.
 
 ## 2. Learn one sentence at a time
 
@@ -25,13 +25,13 @@ Listen to today's three to five sentences three times in a row without looking a
 
 Say the three to five sentences in a row without looking. Reopen only the ones you get stuck on.
 
-A sentence you marked Done comes back in the review on the **Today** tab when you're about to forget it. Do only what is due that day.
+A sentence you marked Done comes back in the review on the **Today** tab when you’re about to forget it. Do only what is due that day.
 
-## Today's 15 minutes
+## Today’s 15 minutes
 
 | Time | What | In the app |
 | :-- | :-- | :-- |
-| 2 min | Listen to today's sentences | The play button at the bottom, three times |
+| 2 min | Listen to today’s sentences | The play button at the bottom, three times |
 | 8 min | One sentence at a time | Listen and repeat with the speaker button, Explain, Practice |
 | 5 min | Say them all in a row | Three to five sentences without the text |
 | Next day | Review | Only the sentences on the Today tab |

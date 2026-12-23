@@ -53,7 +53,7 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="Listen: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. Two conversations</h2>
-<p>Short scenes you'll actually run into in Korea. Tap the speaker to hear each sentence.</p>
+<p>Short scenes you’ll actually run into in Korea. Tap the speaker to hear each sentence.</p>
 <h3>At the Korean BBQ Restaurant</h3>
 <p class="talk-summary">From ordering samgyeopsal to grilling, lettuce wraps and fried rice</p>
 <ol class="talk">

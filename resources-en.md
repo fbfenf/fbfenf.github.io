@@ -114,7 +114,7 @@ page_id: resources
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">If you need help in Korea</h2>
-    <p>Call 112 or 119 first if life or property is at risk. The Korea Tourism Organization's 1330 service provides travel information and interpretation support. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Read the official safety guidance</a></p>
+    <p>Call 112 or 119 first if life or property is at risk. The Korea Tourism Organization’s 1330 service provides travel information and interpretation support. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Read the official safety guidance</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>Police</span></div>
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>Column A · Language to learn</th><th>Column B · Translation</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Could you take a photo for me?</td></tr><tr><td>화장실은 어디예요?</td><td>Where is the restroom?</td></tr></tbody>
   </table>
-  <p class="format-note">Save Excel files as .xlsx and put the two language names in the first row. It doesn't have to be Excel: you can also paste text you copied, or import CSV, plain text and subtitle (srt) files.</p>
+  <p class="format-note">Save Excel files as .xlsx and put the two language names in the first row. It doesn’t have to be Excel: you can also paste text you copied, or import CSV, plain text and subtitle (srt) files.</p>
 </section>

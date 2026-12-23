@@ -24,12 +24,13 @@ page_id: home
       </ul>
     </div>
     <figure class="phone">
-      <img src="/assets/img/shots/ko/study.webp" alt="문장을 하나씩 펼쳐 공부하는 iScript 대본 화면" width="640" height="1391">
+      <img src="/assets/img/shots/ko/study.webp" alt="문장을 하나씩 펼쳐 공부하는 iScript 대본 화면" width="640" height="1391" fetchpriority="high">
     </figure>
   </div>
 </section>
 
-<section class="steps" aria-label="공부하는 순서">
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="visually-hidden" id="steps-title">공부하는 순서</h2>
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>

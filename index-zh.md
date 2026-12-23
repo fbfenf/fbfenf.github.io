@@ -24,12 +24,13 @@ page_id: home
       </ul>
     </div>
     <figure class="phone">
-      <img src="/assets/img/shots/zh/study.webp" alt="逐句展开学习的 iScript 脚本界面" width="640" height="1391">
+      <img src="/assets/img/shots/zh/study.webp" alt="逐句展开学习的 iScript 脚本界面" width="640" height="1391" fetchpriority="high">
     </figure>
   </div>
 </section>
 
-<section class="steps" aria-label="学习步骤">
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="visually-hidden" id="steps-title">学习步骤</h2>
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>

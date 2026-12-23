@@ -24,12 +24,13 @@ page_id: home
       </ul>
     </div>
     <figure class="phone">
-      <img src="/assets/img/shots/ja/study.webp" alt="文を一つずつ開いて学ぶiScriptのスクリプト画面" width="640" height="1391">
+      <img src="/assets/img/shots/ja/study.webp" alt="文を一つずつ開いて学ぶiScriptのスクリプト画面" width="640" height="1391" fetchpriority="high">
     </figure>
   </div>
 </section>
 
-<section class="steps" aria-label="学習の流れ">
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="visually-hidden" id="steps-title">学習の流れ</h2>
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>

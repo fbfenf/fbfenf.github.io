@@ -24,12 +24,13 @@ page_id: home
       </ul>
     </div>
     <figure class="phone">
-      <img src="/assets/img/shots/pt-br/study.webp" alt="Tela de estudo do iScript, com uma frase aberta por vez" width="640" height="1391">
+      <img src="/assets/img/shots/pt-br/study.webp" alt="Tela de estudo do iScript, com uma frase aberta por vez" width="640" height="1391" fetchpriority="high">
     </figure>
   </div>
 </section>
 
-<section class="steps" aria-label="Como funciona">
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="visually-hidden" id="steps-title">Como funciona</h2>
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>

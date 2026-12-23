@@ -173,18 +173,26 @@
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}?v={{ site.asset_version }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap">
+  {%- comment -%} Sora is for the small labels and numbers; the text font depends on the language. One request for both where Google serves both. {%- endcomment -%}
   {%- if lang_key == "ko" %}
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
   {%- elsif lang_key == "ja" %}
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
   {%- elsif lang_key == "zh" %}
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
   {%- else %}
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap">
   {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.asset_version | relative_url }}">
+  {%- comment -%} A front page's title already starts with the name, so the name is not added again after it. {%- endcomment -%}
+  {%- if page.page_id == 'home' %}
+  <title>{{ page.title | escape }}</title>
+  {% seo title=false %}
+  {%- else %}
   {% seo %}
+  {%- endif %}
   {% include head-custom.html %}
   {%- if page.page_id == 'home' %}
   {% include app-schema.html %}
@@ -294,16 +302,31 @@
     (function () {
       var button = document.querySelector('.menu-toggle');
       var nav = document.getElementById('site-nav');
+      var languages = document.querySelector('.language-switcher');
       if (!button || !nav) return;
+      function setMenu(open) {
+        button.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('is-open', open);
+      }
       button.addEventListener('click', function () {
-        var open = button.getAttribute('aria-expanded') === 'true';
-        button.setAttribute('aria-expanded', String(!open));
-        nav.classList.toggle('is-open', !open);
+        setMenu(button.getAttribute('aria-expanded') !== 'true');
       });
       window.addEventListener('resize', function () {
-        if (window.innerWidth > 860) {
-          button.setAttribute('aria-expanded', 'false');
-          nav.classList.remove('is-open');
+        if (window.innerWidth > 860) setMenu(false);
+      });
+      // The language list closes when something else is clicked; Escape closes it and the menu.
+      document.addEventListener('click', function (event) {
+        if (languages && languages.open && !languages.contains(event.target)) languages.open = false;
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape') return;
+        if (languages && languages.open) {
+          languages.open = false;
+          languages.querySelector('summary').focus();
+        }
+        if (nav.classList.contains('is-open')) {
+          setMenu(false);
+          button.focus();
         }
       });
     }());

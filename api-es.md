@@ -1,0 +1,64 @@
+---
+layout: default
+title: Configurar la IA
+description: Cómo funcionan las explicaciones con IA en iScript. En un iPhone compatible no hay nada que configurar; en otros dispositivos, una clave de Gemini te da las explicaciones de las frases.
+permalink: /api-es/
+locale: es_LA
+page_id: api
+---
+
+> Escuchar, practicar, repasar y el vocabulario no necesitan IA. Algunos guiones incluidos también traen explicaciones ya escritas.
+
+## Qué agrega la IA
+
+- Explicaciones de las frases (palabras, gramática, en qué situaciones se dicen)
+- Ejemplos parecidos y versiones formal e informal
+- Preguntas sobre una frase
+- Conversar con la IA: un juego de roles en la situación de tu guion, con correcciones al final
+- Completar las traducciones de un guion que importas
+
+## Dos formas de usar la IA
+
+| | La IA del iPhone | Clave de Gemini |
+| :-- | :-- | :-- |
+| Configuración | Ninguna | Obtener una clave e ingresarla |
+| Explicaciones de las frases | ○ | ○ |
+| Escuchar con una voz de Gemini | - | ○ |
+| Ejemplos, versiones formal e informal, preguntas | ○ | × |
+| Conversar con la IA | ○ | × |
+
+### La IA del iPhone
+
+Funciona en un iPhone compatible con Apple Intelligence (iOS 27 o posterior). A partir de iOS 27, Apple Intelligence está siempre activado, así que no hay nada que activar ni que configurar en la app, y no hace falta ninguna clave.
+
+Apple fija cuánto puedes usarla al día. Cuando llegas al límite, la app te dice cuándo podrás usarla de nuevo.
+
+### Una clave de Gemini
+
+Es opcional. Si conectas una, cambian dos cosas.
+
+- Las frases se leen con una voz de Gemini, que suena más natural que la voz del dispositivo.
+- Cuando no se puede usar la IA del iPhone, Gemini escribe las explicaciones de las frases: en un iPhone que no es compatible o cuando ya se agotó el límite del día.
+
+## Cómo obtener una clave de Gemini (opcional)
+
+1. Abre [Google AI Studio](https://aistudio.google.com/app/apikey) e inicia sesión con tu cuenta de Google.
+2. Toca **Create API key**.
+3. Copia la clave.
+4. En iScript, ve a **Configuración** → **Clave de Gemini (opcional)**, pégala y guárdala.
+
+La clave se guarda únicamente en el llavero (Keychain) de tu iPhone. No se incluye en los archivos de respaldo ni en los correos de soporte, y nunca llega al desarrollador. Si eliminas la clave, ya no se envía nada a Google.
+
+## Preguntas
+
+### ¿La clave de Gemini es gratis?
+
+Google AI Studio tiene un nivel gratuito. Los límites y los precios los fija Google, así que revisa lo que indica Google al crear la clave.
+
+### Ingresé una clave y la explicación sigue sin aparecer.
+
+Revisa que no se haya copiado un espacio antes o después de la clave; si eso no ayuda, crea una clave nueva. Cuando la fila “Clave de Gemini (opcional)”, en Configuración, dice “Conectada”, la clave está funcionando.
+
+### ¿A dónde se envían mis frases?
+
+Con la IA del iPhone, al modelo de IA en los servidores de Apple; con una clave de Gemini, a Google. Los detalles están en la [política de privacidad](/privacy-es/).

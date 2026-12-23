@@ -24,12 +24,13 @@ page_id: home
       </ul>
     </div>
     <figure class="phone">
-      <img src="/assets/img/shots/en/study.webp" alt="The iScript study screen, one sentence opened at a time" width="640" height="1391">
+      <img src="/assets/img/shots/en/study.webp" alt="The iScript study screen, one sentence opened at a time" width="640" height="1391" fetchpriority="high">
     </figure>
   </div>
 </section>
 
-<section class="steps" aria-label="How it works">
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="visually-hidden" id="steps-title">How it works</h2>
   <div class="site-shell steps-grid">
     <div class="step">
       <span class="num">01</span>
@@ -44,7 +45,7 @@ page_id: home
     <div class="step">
       <span class="num">03</span>
       <h3>Meet it again</h3>
-      <p>A sentence you've learned comes back when you're about to forget it. A few minutes a day.</p>
+      <p>A sentence you’ve learned comes back when you’re about to forget it. A few minutes a day.</p>
     </div>
   </div>
 </section>
@@ -69,7 +70,7 @@ page_id: home
       <img src="/assets/img/shots/en/explain.webp" alt="An explanation of a sentence: its words and grammar" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>A sentence you don't get<br>is explained right there.</h2>
+      <h2>A sentence you don’t get<br>is explained right there.</h2>
       <p>What the words mean, the grammar, and when people say it. Words you pick from an explanation go to your word list.</p>
       <p class="note">How AI explanations work depends on your device. <a href="/api-en/">AI setup</a></p>
     </div>
