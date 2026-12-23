@@ -17,7 +17,7 @@ Esta página explica com quais informações o app lida e em que situações alg
 
 Apenas estatísticas de uso anônimas. O app iScript não pede seu nome, e-mail ou contatos. Para melhorar o app, ele envia somente estes números ao servidor de estatísticas do desenvolvedor:
 
-- Para cada dia em que você abre o app: o idioma que você estuda, o idioma do app, o seu nível, a versão do app, quantos dias se passaram desde a primeira vez que você abriu o app (até 90) e se você o instalou depois que este recurso foi adicionado
+- Para cada dia em que você abre o app: os idiomas que você estuda, o idioma do app, o seu nível, a versão do app, quantos dias se passaram desde a primeira vez que você abriu o app (até 90) e se você o instalou depois que este recurso foi adicionado
 - Para cada dia em que você estuda: o número de frases novas aprendidas, o número de revisões, o tempo de estudo em minutos e os tipos de recursos usados (ouvir, explicações, prática, conversa, revisão, revisão de palavras, aprender hangul, importação, roteiros incluídos)
 - Suas respostas nas telas do primeiro uso: o idioma a estudar, se você lê hangul, o seu nível, a sua meta diária e por onde escolheu começar
 

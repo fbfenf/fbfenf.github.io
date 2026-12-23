@@ -64,14 +64,14 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">한국어 → 스페인어</span></div>
       <h3>스페인어권 여행자를 위한 한국어</h3>
-      <p>이동, 식사, 도움 요청에 쓰는 한국어를 중남미 스페인어 번역과 함께 담았습니다.</p>
+      <p>길을 찾고, 식사하고, 도움을 청할 때 쓰는 한국어를 중남미 스페인어 번역과 함께 담았습니다.</p>
       <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>엑셀 대본 다운로드</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">한국어 → 프랑스어</span></div>
       <h3>프랑스어권 여행자를 위한 한국어</h3>
-      <p>숙소, 식당, 쇼핑, 관광에서 쓰는 한국어를 프랑스어 번역과 함께 담았습니다.</p>
+      <p>숙소와 식당, 상점, 관광지에서 쓰는 한국어를 프랑스어 번역과 함께 담았습니다.</p>
       <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>엑셀 대본 다운로드</a>
     </article>

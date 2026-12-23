@@ -46,64 +46,83 @@ page_id: guide
 
 <h2 id="ways">可以这样用</h2>
 
-<p>放进什么内容、一天怎么用，这里有六个例子。</p>
+<p>准备什么内容、每天怎么用，这里有八个例子。</p>
 
 <div class="ways-list">
   <article class="way">
     <h3>去韩国旅行前两周</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>旅行短句包：从机场到餐厅、购物，八个场景共 86 句韩语。</dd>
-      <dt>一天的安排</dt>
-      <dd>每天一个场景，十句左右。路上听，晚上用“跟读”检验。</dd>
+      <dt>准备的内容</dt>
+      <dd>旅行韩语示例脚本：机场、餐厅、购物等八个场景，共86句。</dd>
+      <dt>每天怎么做</dt>
+      <dd>每天一个场景，十句左右。路上听，晚上用“跟读”检验一下。</dd>
     </dl>
-    <p class="way-link"><a href="/resources-zh/">下载短句包</a></p>
+    <p class="way-link"><a href="/resources-zh/">下载示例脚本</a></p>
   </article>
   <article class="way">
     <h3>从韩文字母学起</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>什么都不用准备。“学习韩文字母”里有四节短课，接着学内置脚本“初次见面与问候”。</dd>
-      <dt>一天的安排</dt>
-      <dd>先学一节课，再对照罗马音学几个句子。能读了，就把罗马音关掉。</dd>
+      <dt>准备的内容</dt>
+      <dd>什么都不用准备。“资料库”标签页的“学习韩文字母”里有四节短课，学完接着学内置脚本“初次见面与问候”。</dd>
+      <dt>每天怎么做</dt>
+      <dd>每天学一节课。四节学完后，每天对照罗马音学几个句子。能读了，就把罗马音关掉。</dd>
     </dl>
     <p class="way-link"><a href="/korean-zh/">在网页上试着读韩文</a></p>
   </article>
   <article class="way">
+    <h3>用喜欢的电视剧和电影学</h3>
+    <dl class="way-facts">
+      <dt>准备的内容</dt>
+      <dd>手头的字幕文件（srt），或者自己抄下来的某场戏的台词。没有译文的句子可以在导入前补全。仅供个人学习使用。</dd>
+      <dt>每天怎么做</dt>
+      <dd>从一场戏里挑五句左右。先听再跟着说，不懂的表达轻点“讲解”看一看。学会以后，再回去看那场戏。</dd>
+    </dl>
+    <p class="way-link"><a href="/resources-zh/#video-guide-title">看看怎么把字幕做成脚本（3分钟视频）</a></p>
+  </article>
+  <article class="way">
     <h3>下课以后</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>当天课上或课本里的课文，或者自己的笔记。粘贴进去会自动分成句子。</dd>
-      <dt>一天的安排</dt>
-      <dd>用“听写”和“填空”再过一遍。标记为完成的句子，过几天会出现在复习里。</dd>
+      <dt>准备的内容</dt>
+      <dd>当天课上学的课文，或者自己记的笔记。粘贴进去会自动分成句子。</dd>
+      <dt>每天怎么做</dt>
+      <dd>用“听写”和“填空”再过一遍。轻点过“完成”的句子，第二天起会回到复习里。</dd>
     </dl>
   </article>
   <article class="way">
     <h3>演讲、面试、自我介绍</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>自己写的稿子。</dd>
-      <dt>一天的安排</dt>
-      <dd>“跟读”会显示每句话说对了多少，哪几句卡壳一目了然。再用“回想”，把文字遮住说一遍。</dd>
+      <dt>准备的内容</dt>
+      <dd>自己写的稿子。导入时把译文补全，就能用“回想”练习。</dd>
+      <dt>每天怎么做</dt>
+      <dd>“跟读”会显示每句话说对了多少，哪几句卡壳一目了然。再用“回想”，只看译文说一遍。</dd>
     </dl>
   </article>
   <article class="way">
     <h3>老师和语伴</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>一个 Excel 文件：A 列是要学的句子，B 列是翻译。</dd>
-      <dt>一天的安排</dt>
-      <dd>把文件发过去就行。对方在 iScript 里打开，学的是完全相同的句子。</dd>
+      <dt>准备的内容</dt>
+      <dd>一个 Excel 文件：A 列是要学的句子，B 列是译文。</dd>
+      <dt>每天怎么做</dt>
+      <dd>把文件发过去就行。对方用“从文件导入”导进 iScript，学的就是同一批句子。</dd>
     </dl>
-    <p class="way-link"><a href="/resources-zh/#format-title">文件怎么做</a></p>
+    <p class="way-link"><a href="/resources-zh/#format-title">文件怎么准备</a></p>
   </article>
   <article class="way">
     <h3>通勤路上用耳朵学</h3>
     <dl class="way-facts">
-      <dt>放进去的内容</dt>
-      <dd>正在学的脚本。</dd>
-      <dt>一天的安排</dt>
-      <dd>点底部的播放按钮，从选中的句子开始连续播放。在播放设置里把每句播放次数调到两三遍，太快就把速度调慢。</dd>
+      <dt>准备的内容</dt>
+      <dd>不用准备新内容，用正在学的脚本就行。</dd>
+      <dt>每天怎么做</dt>
+      <dd>轻点底部的播放按钮，从选中的句子开始连续播放。在“播放设置”里把“每句播放次数”调到两三次，太快就把“速度”调慢。</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>没时间的日子</h3>
+    <dl class="way-facts">
+      <dt>准备的内容</dt>
+      <dd>不用准备新内容，正在学的脚本就行。</dd>
+      <dt>每天怎么做</dt>
+      <dd>打开“今天”标签页，照着页面上的做：先把当天该复习的复习完，再学几个新句子。这样就够了。</dd>
     </dl>
   </article>
 </div>

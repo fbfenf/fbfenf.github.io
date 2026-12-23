@@ -52,11 +52,11 @@ page_id: home
 <section class="feature flip">
   <div class="site-shell feature-grid">
     <figure class="phone">
-      <img src="/assets/img/shots/zh/hangul.webp" alt="在 iScript 里学习韩文字母：元音和罗马字读音" width="640" height="1391" loading="lazy">
+      <img src="/assets/img/shots/zh/hangul.webp" alt="在 iScript 里学习韩文字母：元音和罗马音" width="640" height="1391" loading="lazy">
     </figure>
     <div>
       <h2>刚开始学韩语？<br>先从字母学起。</h2>
-      <p>四节短课，通过发音学会韩文字母：轻点字母听发音，再选出听到的那个。在能自己读出来之前，可以在每个韩语句子下方显示罗马字读音。</p>
+      <p>四节短课，通过发音学会韩文字母：轻点字母听发音，再选出听到的那个。在能自己读出来之前，可以在每个韩语句子下方显示罗马音。</p>
       <p>从烤肉店、便利店到 KTV、穿韩服逛古宫，10 篇脚本讲的都是在韩国的日常。每个句子都附有现成的讲解。</p>
       <p><a class="text-link" href="/korean-zh/">在网页上试着读韩文</a></p>
     </div>
@@ -94,16 +94,16 @@ page_id: home
     <h2 id="ways-title">可以这样用</h2>
     <div class="ways-grid">
       <div class="way">
-        <h3>去韩国旅行前两周</h3>
-        <p>导入旅行短句包，每天学一个场景，十句左右。路上听，晚上开口说一遍。</p>
+        <h3>用喜欢的电视剧和电影学</h3>
+        <p>导入手头的字幕文件，台词会按句拆开。从一场戏里挑五句左右，听一遍，跟着说出来，再回去看那场戏。</p>
       </div>
       <div class="way">
         <h3>从韩文字母学起</h3>
         <p>先用四节短课学会字母，再对照句子下方的罗马音学第一段对话。能读了，就把罗马音关掉。</p>
       </div>
       <div class="way">
-        <h3>每天十分钟</h3>
-        <p>打开“今天”标签页，照着上面的做：学几个新句子，再把当天该复习的复习完，就这么简单。</p>
+        <h3>去韩国旅行前两周</h3>
+        <p>导入<a href="/resources-zh/">旅行韩语示例脚本</a>，每天学一个场景，十句左右。路上听，晚上开口说一遍。</p>
       </div>
     </div>
     <p class="ways-more"><a class="text-link" href="/guide-zh/#ways">查看更多用法</a></p>

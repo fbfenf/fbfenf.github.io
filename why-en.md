@@ -23,7 +23,7 @@ The goal is to be the tool that makes Korean easiest to start and easiest to kee
 
 ## Still an app for many languages
 
-From the start, iScript has been an app for learning languages from scripts, and it will stay one. It remains the same tool for people learning English, Japanese, Chinese, Portuguese, Spanish and French, and new features work in all seven languages.
+From the start, iScript has been an app for learning languages from scripts, and it will stay one. It remains the same tool for people learning English, Japanese, Chinese, Portuguese, Spanish and French, and new features work in all seven languages, Korean included.
 
 ## Promises we keep
 

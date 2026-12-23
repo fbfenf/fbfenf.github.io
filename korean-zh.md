@@ -55,7 +55,7 @@ ko_href: /
 <h2>4. 两段对话</h2>
 <p>在韩国真正会遇到的小场景。点一下喇叭，就能逐句收听。</p>
 <h3>在烤肉店</h3>
-<p class="talk-summary">点五花肉、自己烤、用生菜包着吃，最后来份炒饭</p>
+<p class="talk-summary">点五花肉、烤肉、用生菜包着吃，最后来份炒饭</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="삼겹살 이 인분 주세요." aria-label="听: 삼겹살 이 인분 주세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">삼겹살 이 인분 주세요.</p><p class="talk-roman">samgyeopsal i inbun juseyo.</p><p class="talk-tr">来两份五花肉。</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="고기는 저희가 구워 드릴게요." aria-label="听: 고기는 저희가 구워 드릴게요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">고기는 저희가 구워 드릴게요.</p><p class="talk-roman">gogineun jeohuiga guwo deurilgeyo.</p><p class="talk-tr">肉我们来帮您烤。</p></div></li>
@@ -81,6 +81,6 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="听: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">加热二十秒就可以了。</p></div></li>
 </ol>
 <h2>在 App 里继续学</h2>
-<p>iScript 有带听音选择题的四节韩文字母课、每个韩语句子下方的罗马字读音、20 篇带讲解的脚本，还有口语练习。在 iPhone 和 iPad 上免费使用。</p>
+<p>iScript 有带听音选择题的四节韩文字母课、每个韩语句子下方的罗马音、20 篇带讲解的脚本，还有口语练习。在 iPhone 和 iPad 上免费使用。</p>
 <p><a class="button" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — Learn a language from scripts you love
-description: Listen, repeat, and meet each sentence again just before you forget it. A free iPhone and iPad app for learning Korean, English, Japanese, Chinese, Portuguese, Spanish and French from scripts.
+description: Listen, repeat, and meet each sentence again just before you forget it. A free iPhone and iPad app for learning Korean and six other languages from scripts.
 permalink: /index-en/
 locale: en_US
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>The lines you learn <br>become the things you say.</h1>
-      <p class="lead">Listen to a Korean conversation, say it out loud, and meet each sentence again just before you forget it. iScript is an iPhone app for learning Korean, English, Japanese, Chinese, Portuguese, Spanish or French from scripts.</p>
+      <p class="lead">Listen to a Korean conversation, say it out loud, and meet each sentence again just before you forget it. iScript is an iPhone app for learning Korean and six other languages from scripts.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/us/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Download on the App Store</a>
         <a class="text-link" href="/resources-en/">See sample scripts</a>
@@ -91,19 +91,19 @@ page_id: home
 
 <section class="ways" aria-labelledby="ways-title">
   <div class="site-shell">
-    <h2 id="ways-title">Ways to use it</h2>
+    <h2 id="ways-title">Ways to use iScript</h2>
     <div class="ways-grid">
       <div class="way">
+        <h3>A scene from a drama or movie you love</h3>
+        <p>Import a subtitle file you have, and its lines are split into sentences. Pick about five lines from one scene, listen, say them out loud, then watch the scene again.</p>
+      </div>
+      <div class="way">
+        <h3>Starting with Hangul</h3>
+        <p>Four short lessons on the letters, then your first script, with romanization under every sentence. Turn it off once you can read without it.</p>
+      </div>
+      <div class="way">
         <h3>Two weeks before a trip to Korea</h3>
-        <p>Import the travel phrase pack and learn one situation a day, about ten phrases. Listen on the way, and say them out loud in the evening.</p>
-      </div>
-      <div class="way">
-        <h3>Starting from Hangul</h3>
-        <p>Four short lessons on the letters, then your first conversation with romanization under every sentence. Turn it off once you can read without it.</p>
-      </div>
-      <div class="way">
-        <h3>Ten minutes a day</h3>
-        <p>Open the Today tab and do what is there: a few new sentences, then the reviews that are due. That is the whole routine.</p>
+        <p>Import the <a href="/resources-en/">Korean travel phrase pack</a> and work through one situation a day, about ten phrases. Listen on your commute, then say them out loud in the evening.</p>
       </div>
     </div>
     <p class="ways-more"><a class="text-link" href="/guide-en/#ways">More ways to use iScript</a></p>

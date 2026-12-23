@@ -23,7 +23,7 @@ O objetivo é ser a ferramenta que torna o coreano mais fácil de começar e de 
 
 ## Ainda é um app para muitos idiomas
 
-Desde o começo, o iScript é um app para aprender idiomas com roteiros, e continua sendo. Ele segue sendo a mesma ferramenta para quem aprende inglês, japonês, espanhol, francês e outros idiomas, e os recursos novos funcionam nos sete idiomas.
+Desde o começo, o iScript é um app para aprender idiomas com roteiros, e continua sendo. Ele segue sendo a mesma ferramenta para quem aprende inglês, japonês, espanhol, francês e outros idiomas, e os recursos novos funcionam nos sete idiomas do app.
 
 ## Compromissos que mantemos
 

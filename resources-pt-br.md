@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">Coreano para sua viagem à Coreia</h2>
-    <p>Estude primeiro a frase em coreano e depois confira o significado em inglês, japonês, chinês simplificado, espanhol ou francês.</p>
+    <p>Estude primeiro a frase em coreano e depois confira o significado em inglês, japonês, chinês simplificado, espanhol ou francês. Para estudar com tradução em português, use os roteiros incluídos do app.</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card is-featured">

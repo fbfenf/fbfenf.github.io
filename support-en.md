@@ -21,7 +21,7 @@ faq:
   - q: "Where are my speaking practice recordings kept?"
     a: "A recording stays on your iPhone for a moment and is deleted when you close practice. Turning speech into text is done by the iPhone; for a language the iPhone doesn't have, the audio is sent to Apple's speech recognition service. Nothing reaches the developer."
   - q: "How does the word list work? Can I use Anki?"
-    a: "Tap the star next to a word in an explanation and it is saved to the Words tab. Saved words can be reviewed on their own, and “Export for Anki” on the Words tab makes a file that Anki can open."
+    a: "Tap the star next to a word in an explanation and it is saved to the Vocab tab. Saved words can be reviewed on their own, and “Export for Anki” on the Vocab tab makes a file that Anki can open."
   - q: "How do I back up my data or move it to another device?"
     a: "Use “Create a backup file” in Settings and keep the file somewhere like iCloud Drive. On the new device, choose that file with “Restore from a backup”. There is no automatic sync between devices."
   - q: "My study records are gone."

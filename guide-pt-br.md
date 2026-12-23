@@ -44,65 +44,84 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
 2. Faça uma pausa curta e depois faça o segundo conjunto (6 a 10) do mesmo jeito.
 3. No final, diga os dois conjuntos em sequência.
 
-<h2 id="ways">Jeitos de usar</h2>
+<h2 id="ways">Jeitos de usar o iScript</h2>
 
-<p>Seis exemplos: o que entra e como fica o dia.</p>
+<p>Oito exemplos: que material usar e como fica o dia a dia.</p>
 
 <div class="ways-list">
   <article class="way">
-    <h3>Duas semanas antes de viajar à Coreia</h3>
+    <h3>Duas semanas antes de viajar para a Coreia</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
-      <dd>Os roteiros incluídos sobre viagem: aeroporto, hotel, restaurante, direções e transporte. Todos têm tradução em português.</dd>
-      <dt>No dia</dt>
-      <dd>Umas dez frases por dia, meio roteiro. Ouça no caminho e, à noite, confira com Falar.</dd>
+      <dt>Material</dt>
+      <dd>Quatro roteiros incluídos: “No aeroporto”, “No hotel”, “No restaurante” e “Direções e transporte”. Todos já vêm com tradução em português.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Umas dez frases por dia, meio roteiro. Ouça a caminho do trabalho ou da escola e, à noite, use Falar para conferir o quanto acertou.</dd>
     </dl>
   </article>
   <article class="way">
     <h3>Começando pelo hangul</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
-      <dd>Nada ainda. Aprender hangul tem quatro lições curtas, e o roteiro incluído “Primeiro encontro e cumprimentos” vem em seguida.</dd>
-      <dt>No dia</dt>
-      <dd>Uma lição e, depois, algumas frases com a romanização embaixo. Desligue a romanização quando conseguir ler sem ela.</dd>
+      <dt>Material</dt>
+      <dd>Nada ainda. Em “Aprender hangul”, na aba Biblioteca, há quatro lições curtas; depois vem o roteiro incluído “Primeiro encontro e cumprimentos”.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Uma lição por dia. Depois das quatro, algumas frases por dia, com a romanização embaixo. Desligue a romanização quando conseguir ler sem ela.</dd>
     </dl>
     <p class="way-link"><a href="/korean-pt-br/">Experimente ler hangul na web</a></p>
   </article>
   <article class="way">
+    <h3>Uma cena de uma série ou de um filme que você ama</h3>
+    <dl class="way-facts">
+      <dt>Material</dt>
+      <dd>Um arquivo de legendas (srt) que você tenha, ou as falas de uma cena que você mesmo digitou. As traduções que faltarem podem ser preenchidas antes de importar. Só para estudo pessoal.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Umas cinco falas de uma cena. Ouça, repita e toque em Explicar nas expressões que não conhecer. Depois, assista à cena de novo.</dd>
+    </dl>
+    <p class="way-link"><a href="/resources-pt-br/#video-guide-title">Veja como transformar legendas em roteiro (vídeo de 3 minutos)</a></p>
+  </article>
+  <article class="way">
     <h3>Depois da aula</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
-      <dd>O texto de hoje da aula ou do livro, ou suas próprias anotações. Cole o texto e ele é dividido em frases.</dd>
-      <dt>No dia</dt>
-      <dd>Repasse com Ditado e Lacunas. As frases que você concluir voltam na revisão alguns dias depois.</dd>
+      <dt>Material</dt>
+      <dd>O texto da aula de hoje ou do livro, ou as suas anotações. É só colar: o texto é dividido em frases.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Repasse com Ditado e Lacunas. As frases em que você tocar em Concluir voltam na revisão a partir do dia seguinte.</dd>
     </dl>
   </article>
   <article class="way">
-    <h3>Uma apresentação, uma entrevista, uma autoapresentação</h3>
+    <h3>Uma apresentação, uma entrevista ou a hora de se apresentar</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
-      <dd>O texto que você mesmo escreveu.</dd>
-      <dt>No dia</dt>
-      <dd>Falar mostra a porcentagem de acerto de cada frase, e você vê onde trava. Depois, diga as frases em Lembrar, com o texto escondido.</dd>
+      <dt>Material</dt>
+      <dd>O texto que você mesmo escreveu. Preencha as traduções ao importar para poder usar Lembrar.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Em Falar, você vê a porcentagem de acerto de cada frase e descobre onde trava. Depois, diga as frases em Lembrar, vendo só a tradução.</dd>
     </dl>
   </article>
   <article class="way">
     <h3>Professores e parceiros de estudo</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
+      <dt>Material</dt>
       <dd>Um arquivo do Excel: as frases para aprender na coluna A e as traduções na coluna B.</dd>
-      <dt>No dia</dt>
-      <dd>Envie o arquivo. Quem abrir no iScript estuda exatamente as mesmas frases.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Envie o arquivo. Quem importar no iScript estuda exatamente as mesmas frases.</dd>
     </dl>
     <p class="way-link"><a href="/resources-pt-br/#format-title">Como montar o arquivo</a></p>
   </article>
   <article class="way">
     <h3>No trajeto, só de ouvido</h3>
     <dl class="way-facts">
-      <dt>O que entra</dt>
-      <dd>Um roteiro que você já está estudando.</dd>
-      <dt>No dia</dt>
+      <dt>Material</dt>
+      <dd>Nada de novo. Use um roteiro que você já está estudando.</dd>
+      <dt>No dia a dia</dt>
       <dd>O botão de reprodução, na parte de baixo, lê em sequência a partir da frase escolhida. Nos ajustes de reprodução, aumente as repetições por frase para duas ou três e diminua a velocidade se estiver rápido demais.</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>Num dia corrido</h3>
+    <dl class="way-facts">
+      <dt>Material</dt>
+      <dd>Nada de novo. Qualquer roteiro que você já esteja estudando serve.</dd>
+      <dt>No dia a dia</dt>
+      <dd>Abra a aba Hoje e faça só o que estiver lá: as revisões do dia e, depois, algumas frases novas.</dd>
     </dl>
   </article>
 </div>

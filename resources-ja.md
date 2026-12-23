@@ -64,7 +64,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">韓国語 → スペイン語</span></div>
       <h3>スペイン語話者向け旅行韓国語</h3>
-      <p>移動、食事、困ったときに使う韓国語を、中南米のスペイン語訳と一緒に学べます。</p>
+      <p>移動、食事、困ったときに使う韓国語を、中南米で使われるスペイン語の訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Excelスクリプトをダウンロード</a>
     </article>

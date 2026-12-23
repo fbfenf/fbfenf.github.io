@@ -44,66 +44,85 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
 2. Take a short break, then do the second set (6 to 10) the same way.
 3. At the end, say both sets in a row.
 
-<h2 id="ways">Ways to use it</h2>
+<h2 id="ways">Ways to use iScript</h2>
 
-<p>Six examples: what goes in, and what a day looks like.</p>
+<p>Eight examples: what you add to the app, and what a day looks like.</p>
 
 <div class="ways-list">
   <article class="way">
     <h3>Two weeks before a trip to Korea</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>The travel phrase pack: 86 Korean phrases in eight situations, from the airport to restaurants and shops.</dd>
-      <dt>A day</dt>
-      <dd>One situation a day, about ten phrases. Listen on the way, then check yourself with Speak in the evening.</dd>
+      <dt>What you add</dt>
+      <dd>The travel phrase pack: 86 Korean phrases for eight situations, from the airport to restaurants and shops.</dd>
+      <dt>Each day</dt>
+      <dd>One situation, about ten phrases. Listen on your commute, then check yourself with Speak in the evening.</dd>
     </dl>
     <p class="way-link"><a href="/resources-en/">Get the phrase packs</a></p>
   </article>
   <article class="way">
-    <h3>Starting from Hangul</h3>
+    <h3>Starting with Hangul</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>Nothing yet. Learn Hangul has four short lessons, and the built-in script “First Meetings and Greetings” comes next.</dd>
-      <dt>A day</dt>
-      <dd>One lesson, then a few sentences with romanization under them. Turn romanization off once you can read without it.</dd>
+      <dt>What you add</dt>
+      <dd>Nothing yet. Start with the four short lessons in Learn Hangul, in the Library tab. The built-in script “First Meetings and Greetings” comes next.</dd>
+      <dt>Each day</dt>
+      <dd>One lesson a day. After the fourth, a few sentences a day with romanization under them. Turn romanization off once you can read without it.</dd>
     </dl>
     <p class="way-link"><a href="/korean-en/">Try reading Hangul on the web</a></p>
   </article>
   <article class="way">
+    <h3>A scene from a drama or movie you love</h3>
+    <dl class="way-facts">
+      <dt>What you add</dt>
+      <dd>A subtitle file (srt) you have, or the lines of a scene you typed out yourself. Missing translations can be filled in before importing. For your own study only.</dd>
+      <dt>Each day</dt>
+      <dd>About five lines from one scene. Listen, repeat, and check the expressions you don’t know in Explain. Then watch the scene again.</dd>
+    </dl>
+    <p class="way-link"><a href="/resources-en/#video-guide-title">How to make a script from subtitles (3-minute video)</a></p>
+  </article>
+  <article class="way">
     <h3>After class</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>Today’s text from your class or textbook, or your own notes. Paste it and it is split into sentences.</dd>
-      <dt>A day</dt>
-      <dd>Go over it once more with Dictation and Blanks. Sentences you mark Done come back in review a few days later.</dd>
+      <dt>What you add</dt>
+      <dd>Today’s reading or dialogue from class or your textbook, or your own notes. Paste it in and the app splits it into sentences.</dd>
+      <dt>Each day</dt>
+      <dd>Go over it once more with Dictation and Blanks. Sentences you mark Done come back for review, starting the next day.</dd>
     </dl>
   </article>
   <article class="way">
     <h3>A presentation, an interview, a self-introduction</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>The script you wrote yourself.</dd>
-      <dt>A day</dt>
-      <dd>Speak shows how much of each sentence matched, so you can see which ones trip you up. Then say them in Recall, with the text hidden.</dd>
+      <dt>What you add</dt>
+      <dd>The script you wrote yourself. Fill in the translations when you import it, so you can use Recall.</dd>
+      <dt>Each day</dt>
+      <dd>Use Speak to see how much of each sentence you got right and which ones trip you up. Then say them in Recall, from the meaning alone.</dd>
     </dl>
   </article>
   <article class="way">
     <h3>Teachers and language partners</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>One Excel file: the sentences to learn in column A, their translations in column B.</dd>
-      <dt>A day</dt>
-      <dd>Send the file. Whoever opens it in iScript studies exactly the same sentences.</dd>
+      <dt>What you add</dt>
+      <dd>One Excel file: the sentences to learn in Column A, their translations in Column B.</dd>
+      <dt>Each day</dt>
+      <dd>Send the file to your students or partner, and have everyone import it into iScript. Agree on the day’s sentences and you’re all studying the same ones.</dd>
     </dl>
     <p class="way-link"><a href="/resources-en/#format-title">How to make the file</a></p>
   </article>
   <article class="way">
     <h3>On your commute, by ear</h3>
     <dl class="way-facts">
-      <dt>What goes in</dt>
-      <dd>A script you are already studying.</dd>
-      <dt>A day</dt>
-      <dd>The play button at the bottom reads on from the sentence you pick. In Playback settings, have each sentence read two or three times, and lower the speed if it is too fast.</dd>
+      <dt>What you add</dt>
+      <dd>Nothing new. Use a script you’re already studying.</dd>
+      <dt>Each day</dt>
+      <dd>The play button at the bottom plays the script from the sentence you pick. Tap the speed (1×) next to it to open Playback settings, set each sentence to play two or three times, and lower the speed if it’s too fast.</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>On a busy day</h3>
+    <dl class="way-facts">
+      <dt>What you add</dt>
+      <dd>Nothing new. Any script you’re already studying will do.</dd>
+      <dt>Each day</dt>
+      <dd>Open the Today tab and do only what’s there: the reviews that are due, then a few new sentences. That’s all for the day.</dd>
     </dl>
   </article>
 </div>

@@ -71,7 +71,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">韩语 → 法语</span></div>
       <h3>法语使用者的旅行韩语</h3>
-      <p>学习住宿、餐厅、购物和观光中常用的韩语，并用法语确认意思。</p>
+      <p>学习住宿、用餐、购物和观光时常用的韩语，并用法语确认意思。</p>
       <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>下载 Excel 脚本</a>
     </article>

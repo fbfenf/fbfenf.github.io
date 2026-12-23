@@ -94,16 +94,16 @@ page_id: home
     <h2 id="ways-title">Jeitos de usar</h2>
     <div class="ways-grid">
       <div class="way">
-        <h3>Duas semanas antes de viajar à Coreia</h3>
-        <p>Escolha os roteiros incluídos de aeroporto, hotel e restaurante e aprenda umas dez frases por dia. Ouça no caminho e repita em voz alta à noite.</p>
+        <h3>Uma cena de uma série ou de um filme que você ama</h3>
+        <p>Importe um arquivo de legendas que você tenha, e as falas são divididas em frases. Escolha umas cinco falas de uma cena, ouça, repita em voz alta e depois assista à cena de novo.</p>
       </div>
       <div class="way">
         <h3>Começando pelo hangul</h3>
-        <p>Quatro lições curtas sobre as letras e, depois, sua primeira conversa com a romanização embaixo de cada frase. Desligue quando conseguir ler sem ela.</p>
+        <p>Quatro lições curtas sobre as letras e, depois, sua primeira conversa, com a romanização embaixo de cada frase. Quando conseguir ler sem ela, é só desligar.</p>
       </div>
       <div class="way">
-        <h3>Dez minutos por dia</h3>
-        <p>Abra a aba Hoje e faça o que estiver lá: algumas frases novas e as revisões do dia. A rotina é só isso.</p>
+        <h3>Duas semanas antes de viajar para a Coreia</h3>
+        <p>Escolha os roteiros de aeroporto, hotel e restaurante que já vêm no app e aprenda umas dez frases por dia. Ouça a caminho do trabalho ou da escola e repita em voz alta à noite.</p>
       </div>
     </div>
     <p class="ways-more"><a class="text-link" href="/guide-pt-br/#ways">Mais jeitos de usar o iScript</a></p>
