@@ -12,7 +12,7 @@ ko_href: /
 <p class="voice-note">El sonido viene de la voz en coreano de tu navegador. Si no oyes nada, agrega una voz en coreano en la configuración de tu dispositivo o prueba con otro navegador.</p>
 <h2>1. Las diez vocales básicas</h2>
 <p>El hangul es un alfabeto: cada bloque está formado por letras. Empieza por las vocales. Toca una para oírla.</p>
-<p>ㅓ (eo) y ㅡ (eu) no existen en español y cada una es un solo sonido: ㅓ se parece a una o abierta y ㅡ a una u, las dos dichas sin redondear los labios.</p>
+<p>ㅓ (eo) y ㅡ (eu) no existen en español. Aunque se escriban con dos letras latinas, cada una es un solo sonido: ㅓ se parece a una o abierta y ㅡ a una u, ambas sin redondear los labios.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Escuchar: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Escuchar: ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -27,7 +27,7 @@ ko_href: /
 </div>
 <h2>2. Las catorce consonantes básicas</h2>
 <p>Aquí cada consonante se lee seguida de ㅏ (a). La ㅇ es muda al principio de un bloque y suena como ng al final.</p>
-<p>En la romanización, la g nunca suena como en “gente” y la j no es la jota del español. La ㅎ (h) no es muda: es un soplo suave, como la h del inglés.</p>
+<p>En la romanización, la g nunca suena como en “gente”, sino como en “gato”, y la j no es la jota del español: se parece a una ch suave. La ㅎ (h) no es muda: es un soplo suave, como la h del inglés.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Escuchar: ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
   <button class="letter" type="button" data-say="나" aria-label="Escuchar: ㄴ, n"><b lang="ko">ㄴ</b><span>n</span></button>

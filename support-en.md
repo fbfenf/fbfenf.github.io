@@ -15,7 +15,7 @@ faq:
   - q: "What works on an iPhone that can’t use the AI features?"
     a: "Listening, the four kinds of practice (Speak, Dictation, Recall, Blanks), review and the word list all work. Some built-in scripts come with explanations that need no AI. With a Gemini key you also get explanations for the scripts you import. Example sentences, questions and Talk with AI work only with the iPhone’s AI."
   - q: "Do I need a Gemini key? Does it cost anything?"
-    a: "No. It is an option for people whose device can’t use the iPhone’s AI and who want sentence explanations, or who want to hear sentences in a Gemini voice. You get the key from Google AI Studio, and any charges follow Google’s terms. [AI setup](/api-en/) shows how."
+    a: "No. It is an option for people who want sentence explanations on a device that can’t use the iPhone’s AI, or who want to hear sentences in a Gemini voice. You get the key from Google AI Studio, and any charges follow Google’s terms. [AI setup](/api-en/) shows how."
   - q: "What can I import?"
     a: "Paste text you copied, or import a file: Excel (xlsx), CSV, plain text and subtitles (srt). Text and subtitles are split into sentences, and missing translations can be filled in while importing. There are also [sample scripts](/resources-en/) to try right away."
   - q: "Can I start without a script of my own?"
@@ -30,8 +30,8 @@ faq:
     a: "iScript stores your scripts and records only on the device, so deleting the app deletes your scripts and records. If you made a backup file earlier, “Restore from a backup” in Settings brings them back. Without a backup file they can’t be recovered."
   - q: "I can’t hear anything."
     a: "iScript plays sound even with the silent switch on. Check the volume, and make sure the iPhone isn’t sending sound to Bluetooth earphones. If there is still no sound, close the app completely and open it again."
-  - q: "Does it work on iPad? Offline?"
-    a: "It works on both iPhone and iPad. Listening (with the device voice), review, and Dictation and Blanks practice work offline. Speak and Recall may need the internet to turn speech into text, depending on the language. AI explanations and Talk with AI need the internet."
+  - q: "Does it work offline?"
+    a: "Listening (with the device voice), review, and Dictation and Blanks practice work offline. Speak and Recall may need the internet to turn speech into text, depending on the language. AI explanations and Talk with AI need the internet."
 after_faq: "## Contact\n\n**[hello@iscript.dev](mailto:hello@iscript.dev)**\n\n“Contact support” in the app’s Settings adds the app version and your device details to the email, which helps us answer sooner. If you write the email yourself, please include:\n\n- Your device and iOS version\n- The app version (at the bottom of Settings)\n- Which screen you were on, what you tapped and what happened, with a screenshot if you can\n\nWe answer within 24 hours on weekdays, and within 48 hours on weekends and holidays.\n\n## Related pages\n\n- [The 15-minute routine](/guide-en/)\n- [AI setup](/api-en/)\n- [Sample scripts](/resources-en/)\n- [Privacy policy](/privacy-en/)\n\n<p class=\"updated\">iScript Lab · Updated December 18, 2026 (for iScript 2.1)</p>\n"
 ---
 

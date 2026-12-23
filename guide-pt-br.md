@@ -15,7 +15,7 @@ Na aba **Biblioteca**, toque em **+**. Há três formas:
 
 - **Escolher um roteiro incluído**: ainda não tem nada pronto? Comece por um dos 20 roteiros que já vêm no app.
 - **Colar texto**: cole um texto que você copiou ou escreveu. O app divide o texto em frases.
-- **Importar de um arquivo**: escolha um arquivo do Excel, CSV, de texto ou de legendas (srt).
+- **Importar de um arquivo**: escolha um arquivo Excel, CSV, de texto ou de legendas (srt).
 
 Se faltar a tradução de alguma frase, dá para preenchê-la antes de importar.
 
@@ -84,7 +84,7 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
       <dt>Material</dt>
       <dd>Um arquivo de legendas (srt) que você tenha, ou as falas de uma cena que você mesmo digitou. As traduções que faltarem podem ser preenchidas antes de importar. Só para estudo pessoal.</dd>
       <dt>No dia a dia</dt>
-      <dd>Umas cinco falas de uma cena. Ouça, repita e toque em Explicar nas expressões que não conhecer. Quem lê as falas é a voz do iPhone, não os atores. Depois, assista à cena de novo.</dd>
+      <dd>Umas cinco falas de uma cena. Ouça, repita e toque em Explicar nas expressões que não conhecer. Depois, assista à cena de novo. No app, quem lê as falas é a voz do iPhone, não os atores.</dd>
     </dl>
     <p class="way-link"><a href="/resources-pt-br/#video-guide-title">Veja como transformar legendas em roteiro (vídeo curto, em coreano)</a></p>
   </article>
@@ -112,7 +112,7 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
       <dt>Material</dt>
       <dd>Um arquivo do Excel: as frases para aprender na coluna A e as traduções na coluna B.</dd>
       <dt>No dia a dia</dt>
-      <dd>Envie o arquivo por e-mail ou mensagem. Cada pessoa salva o arquivo no app Arquivos e depois importa: na Biblioteca, toque em + e escolha “Importar de um arquivo”. Assim, todos estudam exatamente as mesmas frases. O progresso fica só no dispositivo de cada um.</dd>
+      <dd>Envie o arquivo por e-mail ou mensagem. Cada pessoa salva o arquivo no app Arquivos e depois o importa no iScript: na Biblioteca, basta tocar em + e escolher “Importar de um arquivo”. Assim, todos estudam exatamente as mesmas frases. O progresso fica só no dispositivo de cada um.</dd>
     </dl>
     <p class="way-link"><a href="/resources-pt-br/#format-title">Como montar o arquivo</a></p>
   </article>

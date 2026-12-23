@@ -84,7 +84,7 @@ page_id: home
     </figure>
     <div>
       <h2>Dites la phrase à voix haute<br>et voyez où vous en êtes.</h2>
-      <p>Répétez une phrase : l’app vous indique à quel point vous l’avez bien dite. Les exercices « Dictée », « De mémoire » et « À trous » se trouvent au même endroit.</p>
+      <p>Répétez une phrase : l’app vous indique à quel point vous êtes proche de l’original. Les exercices « Dictée », « De mémoire » et « À trous » se trouvent au même endroit.</p>
       <p class="note">Vos scripts et votre progression restent sur votre iPhone.</p>
     </div>
   </div>

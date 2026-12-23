@@ -23,7 +23,7 @@ page_id: api
 | :-- | :-- | :-- |
 | Configuração | Nenhuma | Obter uma chave e inserir |
 | Explicações de frases | Sim | Sim |
-| Ouvir com uma voz do Gemini | — | Sim |
+| Ouvir com uma voz do Gemini | Não | Sim |
 | Exemplos, versões formal e informal, perguntas | Sim | Não |
 | Conversar com a IA | Sim | Não |
 

@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="Comment utiliser les fichiers">
-    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez quelle langue vous apprenez et laquelle sert de traduction. Pas besoin d’Excel : sur iPhone, le fichier arrive dans Téléchargements, dans l’app Fichiers.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez quelle langue vous apprenez et laquelle sert de traduction. Pas besoin d’Excel. Sur iPhone, le fichier est enregistré dans le dossier Téléchargements de l’app Fichiers.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>Importez-la dans iScript</strong><span>Dans l’onglet Bibliothèque, touchez +, choisissez « Importer depuis un fichier », puis sélectionnez le fichier téléchargé.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Travaillez situation par situation</strong><span>Avec les explications, les exercices et la révision, appropriez-vous chaque phrase.</span></div></div>
   </div>
@@ -77,7 +77,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="Situations de voyage incluses">
-    <li>Phrases de base 1–10</li><li>Aéroport et arrivée 11–20</li><li>Transports et itinéraires 21–34</li><li>Hébergement 35–44</li><li>Restaurants et cafés 45–60</li><li>Achats et paiement 61–70</li><li>Visites 71–76</li><li>Objets perdus et urgences 77–86</li>
+    <li>L’essentiel (phrases 1–10)</li><li>Aéroport et arrivée (11–20)</li><li>Transports et itinéraires (21–34)</li><li>Hébergement (35–44)</li><li>Restaurants et cafés (45–60)</li><li>Achats et paiement (61–70)</li><li>Visites (71–76)</li><li>Objets perdus et urgences (77–86)</li>
   </ul>
 </section>
 
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>Colonne A · Langue à apprendre</th><th>Colonne B · Traduction</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Vous pourriez me prendre en photo, s’il vous plaît ?</td></tr><tr><td>화장실은 어디예요?</td><td>Où sont les toilettes ?</td></tr></tbody>
   </table>
-  <p class="format-note">Enregistrez les fichiers Excel au format .xlsx. Vous pouvez indiquer le nom des deux langues sur la première ligne, mais ce n’est pas obligatoire. Excel n’est pas obligatoire : vous pouvez aussi coller un texte que vous avez copié, ou importer des fichiers CSV, texte ou de sous-titres (srt).</p>
+  <p class="format-note">Enregistrez les fichiers Excel au format .xlsx. Si vous le souhaitez, indiquez le nom des deux langues sur la première ligne. Excel n’est pas obligatoire : vous pouvez aussi coller un texte que vous avez copié, ou importer des fichiers CSV, texte ou de sous-titres (srt).</p>
 </section>

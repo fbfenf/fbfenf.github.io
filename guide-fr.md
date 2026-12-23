@@ -17,7 +17,7 @@ Dans l’onglet **Bibliothèque**, touchez **+**. Trois possibilités :
 - **Coller du texte** : collez un texte que vous avez copié ou écrit. L’app le découpe en phrases.
 - **Importer depuis un fichier** : choisissez un fichier Excel, CSV, texte ou de sous-titres (srt).
 
-S’il manque la traduction de certaines phrases, vous pouvez la faire compléter avant l’importation.
+S’il manque la traduction de certaines phrases, l’app peut l’ajouter avant l’importation.
 
 ## 1. Écoutez d’abord les phrases du jour
 
@@ -85,7 +85,7 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Un fichier de sous-titres (srt) que vous avez déjà, ou les répliques d’une scène que vous avez tapées vous-même. Les traductions manquantes peuvent être complétées avant l’importation. Uniquement pour votre apprentissage personnel.</dd>
       <dt>En pratique</dt>
-      <dd>Environ cinq répliques par jour, tirées d’une même scène. Écoutez, répétez, et regardez dans « Expliquer » les expressions que vous ne connaissez pas. Les répliques sont lues par la voix de votre iPhone, pas par les acteurs. Puis revoyez la scène.</dd>
+      <dd>Environ cinq répliques par jour, tirées d’une même scène. Écoutez, répétez, et regardez dans « Expliquer » les expressions que vous ne connaissez pas. Puis revoyez la scène. Dans l’app, les répliques sont lues par la voix de votre iPhone, pas par les acteurs.</dd>
     </dl>
     <p class="way-link"><a href="/resources-fr/#video-guide-title">Comment créer un script à partir de sous-titres (courte vidéo, en coréen)</a></p>
   </article>
@@ -113,7 +113,7 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Un seul fichier Excel : les phrases à apprendre dans la colonne A, leurs traductions dans la colonne B.</dd>
       <dt>En pratique</dt>
-      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie. Chacun l’enregistre dans l’app Fichiers, puis l’importe : dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ». Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
+      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie. Chacun l’enregistre dans l’app Fichiers, puis l’importe avec + → « Importer depuis un fichier », dans l’onglet Bibliothèque. Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
     </dl>
     <p class="way-link"><a href="/resources-fr/#format-title">Comment préparer le fichier</a></p>
   </article>

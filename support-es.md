@@ -9,7 +9,7 @@ faq:
   - q: "¿iScript es gratis? ¿Puedo quitar los anuncios?"
     a: "Todas las funciones son gratis. La app se mantiene con anuncios, y no hay nada que comprar para quitarlos. Quienes pagaron por la app o por Pro antes de que fuera gratuita siguen sin ver anuncios."
   - q: "¿En qué dispositivos funciona? ¿Hay versión para Android?"
-    a: "iScript funciona en el iPhone y el iPad con iOS 17 o posterior. Todavía no hay versión para Android. Cómo funcionan las explicaciones con IA depende de tu dispositivo: consulta [Configurar la IA](/api-es/)."
+    a: "iScript funciona en el iPhone y el iPad con iOS 17 o posterior. Todavía no hay versión para Android. Las explicaciones con IA funcionan de manera distinta según el dispositivo: consulta [Configurar la IA](/api-es/)."
   - q: "La explicación con IA no aparece."
     a: "Revisa lo siguiente, en este orden:\n\n1. Tu iPhone es compatible con Apple Intelligence y tiene iOS 27 o posterior\n2. Tienes conexión a Internet\n3. Si ya agotaste el límite del día, la app te dice cuándo podrás usar la IA de nuevo\n4. Si acabas de actualizar iOS, dale un poco de tiempo a Apple Intelligence para que termine de prepararse. Si aun así no funciona, revisa el idioma y la región del dispositivo y el espacio de almacenamiento disponible\n\nEn un dispositivo que no es compatible, puedes conectar una [clave de Gemini](/api-es/) para tener las explicaciones de las frases."
   - q: "¿Qué funciona en un iPhone que no puede usar las funciones de IA?"
@@ -30,8 +30,8 @@ faq:
     a: "iScript guarda tus guiones y tu historial solo en el dispositivo, así que al eliminar la app se eliminan también tus guiones y tu historial. Si antes creaste un archivo de respaldo, “Restaurar desde un respaldo”, en Configuración, los recupera. Sin un archivo de respaldo no se pueden recuperar."
   - q: "No se oye nada."
     a: "iScript reproduce el sonido aunque el iPhone esté en modo silencio. Revisa el volumen y asegúrate de que el iPhone no esté enviando el sonido a unos audífonos Bluetooth. Si sigue sin oírse nada, cierra la app por completo y ábrela de nuevo."
-  - q: "¿Funciona en el iPad? ¿Y sin conexión?"
-    a: "Funciona tanto en el iPhone como en el iPad. Escuchar (con la voz del dispositivo), el repaso y las prácticas “Dictado” y “Completar” funcionan sin conexión. “Repetir” y “Recordar” pueden necesitar Internet para convertir la voz en texto, según el idioma. Las explicaciones con IA y “Conversar con la IA” necesitan Internet."
+  - q: "¿Funciona sin conexión?"
+    a: "Escuchar (con la voz del dispositivo), el repaso y las prácticas “Dictado” y “Completar” funcionan sin conexión. “Repetir” y “Recordar” pueden necesitar Internet para convertir la voz en texto, según el idioma. Las explicaciones con IA y “Conversar con la IA” necesitan Internet."
 after_faq: "## Contacto\n\n**[hello@iscript.dev](mailto:hello@iscript.dev)**\n\n“Contáctanos”, en la Configuración de la app, agrega al correo la versión de la app y los datos de tu dispositivo, lo que nos ayuda a responder más rápido. Si escribes el correo por tu cuenta, incluye:\n\n- Tu dispositivo y la versión de iOS\n- La versión de la app (al final de Configuración)\n- En qué pantalla estabas, qué tocaste y qué pasó, con una captura de pantalla si puedes\n\nRespondemos en un plazo de 24 horas los días hábiles, y de 48 horas los fines de semana y días festivos.\n\n## Páginas relacionadas\n\n- [La rutina de 15 minutos](/guide-es/)\n- [Configurar la IA](/api-es/)\n- [Guiones de ejemplo](/resources-es/)\n- [Política de privacidad](/privacy-es/)\n\n<p class=\"updated\">iScript Lab · Actualizado el 18 de diciembre de 2026 (para iScript 2.1)</p>\n"
 ---
 

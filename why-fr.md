@@ -17,7 +17,7 @@ Partout dans le monde, de plus en plus de gens se mettent au coréen, attirés p
 iScript fait donc deux choses.
 
 - **Il rend les débuts plus faciles.** Quatre courtes leçons qui enseignent le hangeul par le son, et la romanisation sous les phrases en coréen.
-- **Il vous apprend ce que vous avez envie de dire.** Des conversations tirées de situations que vous vivrez vraiment en Corée (au barbecue coréen, à la supérette, à un concert), et les phrases que vous choisissez vous-même.
+- **Il vous fait travailler ce que vous avez envie de dire.** Des conversations tirées de situations que vous vivrez vraiment en Corée (au barbecue coréen, à la supérette, à un concert), et les phrases que vous choisissez vous-même.
 
 L’objectif : être l’outil avec lequel il est le plus facile de commencer le coréen, puis de continuer, et, à notre modeste échelle, aider le hangeul et le coréen à toucher plus de gens à travers le monde.
 

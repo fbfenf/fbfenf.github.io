@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="사용 방법">
-    <div class="resource-step"><b>1</b><div><strong>내게 맞는 대본 다운로드</strong><span>배울 언어와 번역 언어를 확인하세요. 엑셀 앱은 없어도 됩니다. iPhone에서는 받은 파일이 파일 앱의 “다운로드”에 들어갑니다.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>내게 맞는 대본 다운로드</strong><span>배울 언어와 번역 언어를 확인하세요. 엑셀 앱이 없어도 됩니다. iPhone에서는 받은 파일이 파일 앱의 “다운로드” 폴더에 저장됩니다.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>iScript로 가져오기</strong><span>서재에서 +를 누르고 “파일에서 가져오기”로 받은 파일을 고르세요.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>상황별 문장 반복 학습</strong><span>해설, 연습, 복습을 거쳐 내 문장으로 만드세요.</span></div></div>
   </div>
@@ -63,7 +63,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="포함된 여행 상황">
-    <li>기본 소통 1~10</li><li>공항·입국 11~20</li><li>교통·길 찾기 21~34</li><li>숙소 35~44</li><li>식당·카페 45~60</li><li>쇼핑·결제 61~70</li><li>관광지 71~76</li><li>분실·응급 77~86</li>
+    <li>기본 소통 1~10번</li><li>공항·입국 11~20번</li><li>교통·길 찾기 21~34번</li><li>숙소 35~44번</li><li>식당·카페 45~60번</li><li>쇼핑·결제 61~70번</li><li>관광지 71~76번</li><li>분실·응급 77~86번</li>
   </ul>
 </section>
 
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>A열 · 배울 문장</th><th>B열 · 번역</th></tr></thead>
     <tbody><tr><td>Could you take a photo for me?</td><td>사진을 찍어 주실 수 있나요?</td></tr><tr><td>Where is the restroom?</td><td>화장실은 어디예요?</td></tr></tbody>
   </table>
-  <p class="format-note">첫 번째 행에 각 열의 언어 이름을 적어도 되고, 적지 않아도 됩니다. 엑셀이 아니어도 됩니다. 복사한 글을 붙여 넣어도 되고, CSV, 텍스트, 자막(srt) 파일도 가져올 수 있습니다.</p>
+  <p class="format-note">첫 번째 행에 각 열의 언어 이름을 적어 두어도 되지만, 없어도 괜찮습니다. 엑셀 파일 말고도 CSV, 텍스트, 자막(srt) 파일을 가져오거나, 복사한 글을 붙여 넣을 수 있습니다.</p>
 </section>

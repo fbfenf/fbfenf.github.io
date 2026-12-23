@@ -23,7 +23,7 @@ page_id: api
 | :-- | :-- | :-- |
 | Setup | Nothing | Get a key and enter it |
 | Sentence explanations | Yes | Yes |
-| Listening with a Gemini voice | — | Yes |
+| Listening with a Gemini voice | No | Yes |
 | Examples, formal and casual versions, questions | Yes | No |
 | Talk with AI | Yes | No |
 

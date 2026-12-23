@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="Cómo usar los archivos">
-    <div class="resource-step"><b>1</b><div><strong>Descarga tu paquete de frases</strong><span>Fíjate en cuál es el idioma que aprendes y cuál es el de la traducción. No necesitas tener Excel: en el iPhone, el archivo queda en Descargas, dentro de la app Archivos.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Descarga tu paquete de frases</strong><span>Fíjate en cuál es el idioma que aprendes y cuál es el de la traducción. No necesitas tener Excel. En el iPhone, el archivo se guarda en la carpeta Descargas de la app Archivos.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>Impórtalo en iScript</strong><span>En la Biblioteca, toca +, elige “Importar desde un archivo” y selecciona el archivo que descargaste.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Practica por situación</strong><span>Usa las explicaciones, la práctica y el repaso para hacer tuya cada frase.</span></div></div>
   </div>
@@ -57,7 +57,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">Coreano → Japonés</span></div>
       <h3>Coreano para hablantes de japonés</h3>
-      <p>Frases esenciales en coreano formal para viajeros, con traducciones al japonés fáciles de seguir.</p>
+      <p>Frases esenciales en coreano cortés para viajeros, con traducciones al japonés fáciles de seguir.</p>
       <ul class="resource-meta"><li>86 frases</li><li>Principiante</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_japanese.xlsx" download>Descargar paquete en Excel</a>
     </article>
@@ -77,7 +77,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="Situaciones de viaje incluidas">
-    <li>Comunicación básica 1–10</li><li>Aeropuerto y llegada 11–20</li><li>Transporte e indicaciones 21–34</li><li>Alojamiento 35–44</li><li>Restaurantes y cafeterías 45–60</li><li>Compras y pagos 61–70</li><li>Turismo 71–76</li><li>Objetos perdidos y emergencias 77–86</li>
+    <li>Comunicación básica (frases 1–10)</li><li>Aeropuerto y llegada (11–20)</li><li>Transporte e indicaciones (21–34)</li><li>Alojamiento (35–44)</li><li>Restaurantes y cafeterías (45–60)</li><li>Compras y pagos (61–70)</li><li>Turismo (71–76)</li><li>Objetos perdidos y emergencias (77–86)</li>
   </ul>
 </section>
 
@@ -90,7 +90,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">Inglés → Coreano</span></div>
       <h3>Inglés esencial para viajar</h3>
-      <p>Inglés natural para la llegada, el hotel, los restaurantes, los pagos y para pedir ayuda en el extranjero.</p>
+      <p>Inglés natural para la llegada, el hotel, los restaurantes y los pagos, y para pedir ayuda en el extranjero.</p>
       <ul class="resource-meta"><li>86 frases</li><li>Principiante</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>Descargar paquete en Excel</a>
     </article>

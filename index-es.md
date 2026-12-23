@@ -72,7 +72,7 @@ page_id: home
     <div>
       <h2>La frase que no entiendes<br>se explica ahí mismo.</h2>
       <p>El significado de las palabras, la gramática y las situaciones en que se dice. Las palabras que eliges en una explicación se guardan en tu vocabulario.</p>
-      <p class="note">Cómo funcionan las explicaciones con IA depende de tu dispositivo. <a href="/api-es/">Configurar la IA</a></p>
+      <p class="note">Las explicaciones con IA funcionan de manera distinta según el dispositivo. <a href="/api-es/">Configurar la IA</a></p>
     </div>
   </div>
 </section>

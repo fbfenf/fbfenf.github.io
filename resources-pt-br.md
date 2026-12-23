@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="Como usar os arquivos">
-    <div class="resource-step"><b>1</b><div><strong>Baixe seu pacote</strong><span>Confira o idioma de estudo e o idioma da tradução. Não precisa ter o Excel: no iPhone, o arquivo fica em Downloads, no app Arquivos.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Baixe seu pacote</strong><span>Confira o idioma de estudo e o idioma da tradução. Não precisa ter o Excel. No iPhone, o arquivo fica na pasta Downloads do app Arquivos.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>Importe no iScript</strong><span>Na Biblioteca, toque em +, escolha “Importar de um arquivo” e selecione o arquivo que você baixou.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Pratique por situação</strong><span>Use as explicações, a prática e a revisão para tornar cada frase sua.</span></div></div>
   </div>
@@ -77,7 +77,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="Situações de viagem incluídas">
-    <li>Comunicação básica 1–10</li><li>Aeroporto e chegada 11–20</li><li>Transporte e direções 21–34</li><li>Hospedagem 35–44</li><li>Restaurantes e cafés 45–60</li><li>Compras e pagamentos 61–70</li><li>Passeios 71–76</li><li>Itens perdidos e emergências 77–86</li>
+    <li>Comunicação básica (frases 1–10)</li><li>Aeroporto e chegada (11–20)</li><li>Transporte e direções (21–34)</li><li>Hospedagem (35–44)</li><li>Restaurantes e cafés (45–60)</li><li>Compras e pagamentos (61–70)</li><li>Passeios (71–76)</li><li>Itens perdidos e emergências (77–86)</li>
   </ul>
 </section>
 
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>Coluna A · Idioma de estudo</th><th>Coluna B · Tradução</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Você poderia tirar uma foto para mim?</td></tr><tr><td>화장실은 어디예요?</td><td>Onde fica o banheiro?</td></tr></tbody>
   </table>
-  <p class="format-note">Salve os arquivos do Excel em .xlsx. Colocar os nomes dos dois idiomas na primeira linha é opcional. Não precisa ser Excel: você também pode colar um texto copiado ou importar arquivos CSV, de texto e de legendas (srt).</p>
+  <p class="format-note">Salve os arquivos do Excel em .xlsx. Se quiser, coloque os nomes dos dois idiomas na primeira linha. O arquivo não precisa ser do Excel: você também pode colar um texto copiado ou importar arquivos CSV, de texto e de legendas (srt).</p>
 </section>

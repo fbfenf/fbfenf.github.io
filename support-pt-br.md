@@ -30,8 +30,8 @@ faq:
     a: "O iScript salva os roteiros e o histórico apenas no dispositivo; por isso, apagar o app apaga também os roteiros e o histórico. Se você criou um arquivo de backup antes, “Restaurar de um backup”, em Ajustes, traz tudo de volta. Sem um arquivo de backup, não é possível recuperar os dados."
   - q: "Não sai nenhum som."
     a: "O iScript toca o som mesmo com o modo silencioso ativado. Verifique o volume e se o iPhone não está conectado a fones Bluetooth que estão em outro lugar. Se continuar sem som, feche o app completamente e abra de novo."
-  - q: "Funciona no iPad? E sem internet?"
-    a: "Funciona no iPhone e no iPad. Ouvir (com a voz do dispositivo), revisar e as práticas Ditado e Lacunas funcionam sem internet. Falar e Lembrar podem precisar de internet para converter a fala em texto, dependendo do idioma. As explicações com IA e o recurso Conversar com a IA precisam de internet."
+  - q: "Funciona sem internet?"
+    a: "Ouvir (com a voz do dispositivo), revisar e as práticas Ditado e Lacunas funcionam sem internet. Falar e Lembrar podem precisar de internet para converter a fala em texto, dependendo do idioma. As explicações com IA e o recurso Conversar com a IA precisam de internet."
 after_faq: "## Contato\n\n**[hello@iscript.dev](mailto:hello@iscript.dev)**\n\n“Entrar em contato”, nos Ajustes do app, abre um e-mail que já inclui a versão do app e as informações do seu dispositivo, o que nos ajuda a responder mais rápido. Se você mesmo escrever o e-mail, inclua:\n\n- O seu dispositivo e a versão do iOS\n- A versão do app (no fim da tela Ajustes)\n- Em que tela você estava, em que tocou e o que aconteceu, com uma captura de tela, se possível\n\nRespondemos em até 24 horas nos dias úteis e em até 48 horas nos fins de semana e feriados.\n\n## Páginas relacionadas\n\n- [A rotina de 15 minutos](/guide-pt-br/)\n- [Configuração de IA](/api-pt-br/)\n- [Roteiros de exemplo](/resources-pt-br/)\n- [Política de privacidade](/privacy-pt-br/)\n\n<p class=\"updated\">iScript Lab · Atualizado em 18 de dezembro de 2026 (para o iScript 2.1)</p>\n"
 ---
 

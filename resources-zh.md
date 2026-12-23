@@ -29,7 +29,7 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">制作自己的脚本</p>
     <h2 id="video-guide-title">将 Netflix 或 YouTube 字幕制作成 iScript 学习脚本。</h2>
-    <p>通过一段短视频（韩语），了解如何把喜欢的视频字幕整理成适合反复练习的学习脚本。如果手头已有字幕文件（srt），在“资料库”中轻点 +，选择“从文件导入”，就能直接导入。</p>
+    <p>通过一段短视频（韩语），了解如何把喜欢的视频字幕整理成适合反复练习的学习脚本。如果手头已有字幕文件（srt），可以直接导入：在“资料库”中轻点 +，选择“从文件导入”即可。</p>
   </div>
   <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="在新标签页中打开 YouTube，观看自制脚本视频指南">观看视频指南</a>
 </aside>
@@ -77,7 +77,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="包含的旅行场景">
-    <li>基础沟通 1～10</li><li>机场与入境 11～20</li><li>交通与问路 21～34</li><li>住宿 35～44</li><li>餐厅与咖啡馆 45～60</li><li>购物与付款 61～70</li><li>景点 71～76</li><li>遗失与紧急情况 77～86</li>
+    <li>基础沟通（第1～10句）</li><li>机场与入境（第11～20句）</li><li>交通与问路（第21～34句）</li><li>住宿（第35～44句）</li><li>餐厅与咖啡馆（第45～60句）</li><li>购物与付款（第61～70句）</li><li>景点（第71～76句）</li><li>遗失与紧急情况（第77～86句）</li>
   </ul>
 </section>
 
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>A 列 · 学习语言</th><th>B 列 · 译文</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>可以帮我拍张照片吗？</td></tr><tr><td>화장실은 어디예요?</td><td>洗手间在哪里？</td></tr></tbody>
   </table>
-  <p class="format-note">Excel 文件请保存为 .xlsx 格式。第一行可以填写两种语言的名称，也可以不填。不一定要用 Excel：也可以粘贴拷贝的文字，或导入 CSV、文本和字幕（srt）文件。</p>
+  <p class="format-note">Excel 文件请保存为 .xlsx 格式。第一行的语言名称可填可不填。不一定要用 Excel：也可以粘贴拷贝的文字，或导入 CSV、文本和字幕（srt）文件。</p>
 </section>

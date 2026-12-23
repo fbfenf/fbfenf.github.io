@@ -15,7 +15,7 @@ En la pestaña **Biblioteca**, toca **+**. Hay tres formas:
 
 - **Elegir un guion incluido**: ¿todavía no tienes nada preparado? Empieza con uno de los 20 guiones que vienen con la app.
 - **Pegar texto**: pega un texto que copiaste o que escribiste. La app lo divide en frases.
-- **Importar desde un archivo**: elige un archivo de Excel, CSV, de texto o de subtítulos (srt).
+- **Importar desde un archivo**: elige un archivo de Excel, CSV, texto o subtítulos (srt).
 
 Si a alguna frase le falta la traducción, puedes completarla antes de importar.
 
@@ -85,7 +85,7 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
       <dt>Qué necesitas</dt>
       <dd>Un archivo de subtítulos (srt) que ya tengas, o los diálogos de una escena que transcribiste por tu cuenta. Las traducciones que falten se pueden completar antes de importar. Solo para tu estudio personal.</dd>
       <dt>Qué hacer</dt>
-      <dd>Unas cinco frases de una escena cada día. Escúchalas, repítelas y revisa en “Explicar” las expresiones que no conozcas. Las frases las lee la voz de tu iPhone, no los actores. Después, vuelve a ver la escena.</dd>
+      <dd>Unas cinco frases de una escena cada día. Escúchalas, repítelas y revisa en “Explicar” las expresiones que no conozcas. Después, vuelve a ver la escena. En la app, las frases las lee la voz de tu iPhone, no los actores.</dd>
     </dl>
     <p class="way-link"><a href="/resources-es/#video-guide-title">Cómo crear un guion a partir de subtítulos (video corto, en coreano)</a></p>
   </article>
