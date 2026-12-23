@@ -43,3 +43,66 @@ page_id: guide
 1. 첫 묶음(1~5번 문장)을 끝냅니다.
 2. 잠시 쉬었다가 둘째 묶음(6~10번 문장)을 같은 순서로 익힙니다.
 3. 마지막에 두 묶음을 이어서 말해 봅니다.
+
+<h2 id="ways">이렇게 써 보세요</h2>
+
+<p>무엇을 넣고 하루에 어떻게 쓰는지, 여섯 가지 예입니다.</p>
+
+<div class="ways-list">
+  <article class="way">
+    <h3>해외여행 2주 전</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>여행 회화 샘플 대본. 영어·일본어·중국어가 있고, 공항에서 식당·쇼핑까지 여덟 상황 86문장입니다.</dd>
+      <dt>하루에</dt>
+      <dd>상황 하나씩, 열 문장쯤 익힙니다. 이동하는 동안 이어서 듣고, 저녁에 따라 말하기로 확인합니다.</dd>
+    </dl>
+    <p class="way-link"><a href="/resources/">샘플 대본 받기</a></p>
+  </article>
+  <article class="way">
+    <h3>수업이 끝난 뒤에</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>오늘 배운 본문이나 필기해 둔 문장. 붙여 넣으면 문장 단위로 나뉩니다.</dd>
+      <dt>하루에</dt>
+      <dd>받아쓰기와 빈칸으로 한 번 더 확인합니다. 완료한 문장은 며칠 뒤 복습에 다시 나옵니다.</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>발표·면접·자기소개</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>직접 쓴 원고.</dd>
+      <dt>하루에</dt>
+      <dd>따라 말하기의 일치율로 막히는 문장을 찾고, 떠올리기로 글을 가린 채 말해 봅니다.</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>선생님과 스터디 모임</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>엑셀 파일 하나. A열에 배울 문장, B열에 번역을 적습니다.</dd>
+      <dt>하루에</dt>
+      <dd>파일을 보내면 받은 사람이 그대로 가져와 같은 문장으로 공부합니다.</dd>
+    </dl>
+    <p class="way-link"><a href="/resources/#format-title">파일 만드는 법</a></p>
+  </article>
+  <article class="way">
+    <h3>출퇴근길에 귀로</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>이미 공부하고 있는 대본.</dd>
+      <dt>하루에</dt>
+      <dd>아래 재생 버튼으로 고른 문장부터 끝까지 이어 듣습니다. 재생 설정에서 문장마다 읽는 횟수를 두세 번으로 늘리고, 빠르면 속도를 낮춥니다.</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>하루 10분만</h3>
+    <dl class="way-facts">
+      <dt>넣는 것</dt>
+      <dd>대본 하나. 앱에 들어 있는 대본도 됩니다.</dd>
+      <dt>하루에</dt>
+      <dd><strong>오늘</strong> 탭에 나온 것만 합니다. 새 문장 몇 개를 익히고, 복습할 문장을 보면 끝입니다.</dd>
+    </dl>
+  </article>
+</div>

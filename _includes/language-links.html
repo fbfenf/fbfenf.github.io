@@ -1,10 +1,10 @@
 {%- comment -%}
-  The links to this page in the five languages, each under its own name. The language being
+  The links to this page in the seven languages, each under its own name. The language being
   read is marked. Uses lang_key from the layout.
 {%- endcomment -%}
-{%- assign language_keys = "ko|en|ja|zh|pt-BR" | split: "|" -%}
-{%- assign language_names = "한국어|English|日本語|中文|Português (Brasil)" | split: "|" -%}
-{%- assign language_suffixes = "ko|-en|-ja|-zh|-pt-br" | split: "|" -%}
+{%- assign language_keys = "ko|en|ja|zh|pt-BR|es|fr" | split: "|" -%}
+{%- assign language_names = "한국어|English|日本語|中文|Português (Brasil)|Español|Français" | split: "|" -%}
+{%- assign language_suffixes = "ko|-en|-ja|-zh|-pt-br|-es|-fr" | split: "|" -%}
 {%- for key in language_keys -%}
   {%- assign suffix = language_suffixes[forloop.index0] -%}
   {%- if key == "ko" -%}{%- assign suffix = "" -%}{%- endif -%}

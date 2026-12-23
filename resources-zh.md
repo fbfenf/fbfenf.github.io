@@ -15,7 +15,7 @@ page_id: resources
     <div class="resource-stats" aria-label="脚本内容">
       <div class="resource-stat"><strong>86</strong><span>实用表达</span></div>
       <div class="resource-stat"><strong>8</strong><span>旅行场景</span></div>
-      <div class="resource-stat"><strong>6</strong><span>免费脚本</span></div>
+      <div class="resource-stat"><strong>8</strong><span>免费脚本</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="使用方法">
@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">去韩国旅行用的韩语</h2>
-    <p>先学习韩语句子，再用英语、日语或简体中文确认意思。</p>
+    <p>先学习韩语句子，再用英语、日语、简体中文、西班牙语或法语确认意思。</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card">
@@ -60,6 +60,20 @@ page_id: resources
       <p>学习机场、交通、餐饮和购物中常用的韩语，并用简体中文确认意思。</p>
       <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>下载 Excel 脚本</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">韩语 → 西班牙语</span></div>
+      <h3>西班牙语使用者的旅行韩语</h3>
+      <p>学习出行、用餐和求助时常用的韩语，并用拉美西班牙语确认意思。</p>
+      <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>下载 Excel 脚本</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">韩语 → 法语</span></div>
+      <h3>法语使用者的旅行韩语</h3>
+      <p>学习住宿、餐厅、购物和观光中常用的韩语，并用法语确认意思。</p>
+      <ul class="resource-meta"><li>86句</li><li>初级</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>下载 Excel 脚本</a>
     </article>
   </div>
 </section>

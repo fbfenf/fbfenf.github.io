@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — Aprenda idiomas com os roteiros de que você gosta
-description: Ouça, repita e revise cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender coreano, inglês, japonês, chinês e português com roteiros.
+description: Ouça, repita e revise cada frase pouco antes de esquecê-la. Um app gratuito de iPhone e iPad para aprender coreano, inglês, japonês, chinês, português, espanhol e francês com roteiros.
 permalink: /index-pt-br/
 locale: pt_BR
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>As frases que você aprende <br>se tornam o que você diz.</h1>
-      <p class="lead">Ouça uma conversa em coreano, repita em voz alta e revise cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender coreano, inglês, japonês ou chinês com roteiros.</p>
+      <p class="lead">Ouça uma conversa em coreano, repita em voz alta e revise cada frase pouco antes de esquecê-la. O iScript é um app de iPhone para aprender coreano, inglês, japonês, chinês, espanhol ou francês com roteiros.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/br/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Baixar na App Store</a>
         <a class="text-link" href="/resources-pt-br/">Ver roteiros de exemplo</a>
@@ -20,7 +20,7 @@ page_id: home
         <li>Gratuito</li>
         <li>Sem conta</li>
         <li>iPhone · iPad</li>
-        <li>Coreano · Inglês · Japonês · Chinês · Português</li>
+        <li>Coreano · Inglês · Japonês · Chinês · Português · Espanhol · Francês</li>
       </ul>
     </div>
     <figure class="phone">
@@ -86,6 +86,27 @@ page_id: home
       <p>Repita uma frase e o app mostra o quanto você acertou. As práticas de ditado, de lembrar a frase e de preencher lacunas ficam no mesmo lugar.</p>
       <p class="note">Seus roteiros e seu histórico de estudo ficam salvos apenas no seu iPhone.</p>
     </div>
+  </div>
+</section>
+
+<section class="ways" aria-labelledby="ways-title">
+  <div class="site-shell">
+    <h2 id="ways-title">Jeitos de usar</h2>
+    <div class="ways-grid">
+      <div class="way">
+        <h3>Duas semanas antes de viajar à Coreia</h3>
+        <p>Escolha os roteiros incluídos de aeroporto, hotel e restaurante e aprenda umas dez frases por dia. Ouça no caminho e repita em voz alta à noite.</p>
+      </div>
+      <div class="way">
+        <h3>Começando pelo hangul</h3>
+        <p>Quatro lições curtas sobre as letras e, depois, sua primeira conversa com a romanização embaixo de cada frase. Desligue quando conseguir ler sem ela.</p>
+      </div>
+      <div class="way">
+        <h3>Dez minutos por dia</h3>
+        <p>Abra a aba Hoje e faça o que estiver lá: algumas frases novas e as revisões do dia. A rotina é só isso.</p>
+      </div>
+    </div>
+    <p class="ways-more"><a class="text-link" href="/guide-pt-br/#ways">Mais jeitos de usar o iScript</a></p>
   </div>
 </section>
 

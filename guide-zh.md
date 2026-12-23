@@ -43,3 +43,67 @@ page_id: guide
 1. 学完第一组（第1～5句）。
 2. 休息一会儿，再用同样的步骤学第二组（第6～10句）。
 3. 最后把两组连起来说一遍。
+
+<h2 id="ways">可以这样用</h2>
+
+<p>放进什么内容、一天怎么用，这里有六个例子。</p>
+
+<div class="ways-list">
+  <article class="way">
+    <h3>去韩国旅行前两周</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>旅行短句包：从机场到餐厅、购物，八个场景共 86 句韩语。</dd>
+      <dt>一天的安排</dt>
+      <dd>每天一个场景，十句左右。路上听，晚上用“跟读”检验。</dd>
+    </dl>
+    <p class="way-link"><a href="/resources-zh/">下载短句包</a></p>
+  </article>
+  <article class="way">
+    <h3>从韩文字母学起</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>什么都不用准备。“学习韩文字母”里有四节短课，接着学内置脚本“初次见面与问候”。</dd>
+      <dt>一天的安排</dt>
+      <dd>先学一节课，再对照罗马音学几个句子。能读了，就把罗马音关掉。</dd>
+    </dl>
+    <p class="way-link"><a href="/korean-zh/">在网页上试着读韩文</a></p>
+  </article>
+  <article class="way">
+    <h3>下课以后</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>当天课上或课本里的课文，或者自己的笔记。粘贴进去会自动分成句子。</dd>
+      <dt>一天的安排</dt>
+      <dd>用“听写”和“填空”再过一遍。标记为完成的句子，过几天会出现在复习里。</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>演讲、面试、自我介绍</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>自己写的稿子。</dd>
+      <dt>一天的安排</dt>
+      <dd>“跟读”会显示每句话说对了多少，哪几句卡壳一目了然。再用“回想”，把文字遮住说一遍。</dd>
+    </dl>
+  </article>
+  <article class="way">
+    <h3>老师和语伴</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>一个 Excel 文件：A 列是要学的句子，B 列是翻译。</dd>
+      <dt>一天的安排</dt>
+      <dd>把文件发过去就行。对方在 iScript 里打开，学的是完全相同的句子。</dd>
+    </dl>
+    <p class="way-link"><a href="/resources-zh/#format-title">文件怎么做</a></p>
+  </article>
+  <article class="way">
+    <h3>通勤路上用耳朵学</h3>
+    <dl class="way-facts">
+      <dt>放进去的内容</dt>
+      <dd>正在学的脚本。</dd>
+      <dt>一天的安排</dt>
+      <dd>点底部的播放按钮，从选中的句子开始连续播放。在播放设置里把每句播放次数调到两三遍，太快就把速度调慢。</dd>
+    </dl>
+  </article>
+</div>

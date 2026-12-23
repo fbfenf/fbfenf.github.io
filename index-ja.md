@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — スクリプトで外国語を学ぶiPhoneアプリ
-description: 好きなスクリプトを聞いて、まねして話し、忘れかけた頃にもう一度復習します。スクリプトで韓国語・英語・日本語・中国語・ポルトガル語を学ぶ、無料のiPhone・iPadアプリです。
+description: 好きなスクリプトを聞いて、まねして話し、忘れかけた頃にもう一度復習します。スクリプトで韓国語・英語・日本語・中国語・ポルトガル語・スペイン語・フランス語を学ぶ、無料のiPhone・iPadアプリです。
 permalink: /index-ja/
 locale: ja_JP
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>覚えた一文が、<br>自分の言葉になる。</h1>
-      <p class="lead">韓国語の会話を一文ずつ聞いて、声に出して、忘れかけた頃にその文ともう一度出会います。iScriptは、スクリプトで外国語を学ぶiPhoneアプリです。韓国語のほか、英語・中国語・ポルトガル語も学べます。</p>
+      <p class="lead">韓国語の会話を一文ずつ聞いて、声に出して、忘れかけた頃にその文ともう一度出会います。iScriptは、スクリプトで外国語を学ぶiPhoneアプリです。韓国語のほか、英語・中国語・ポルトガル語・スペイン語・フランス語も学べます。</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/jp/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">App Storeからダウンロード</a>
         <a class="text-link" href="/resources-ja/">サンプルスクリプトを見る</a>
@@ -20,7 +20,7 @@ page_id: home
         <li>無料</li>
         <li>アカウント不要</li>
         <li>iPhone · iPad</li>
-        <li>韓国語 · 英語 · 日本語 · 中国語 · ポルトガル語</li>
+        <li>韓国語 · 英語 · 日本語 · 中国語 · ポルトガル語 · スペイン語 · フランス語</li>
       </ul>
     </div>
     <figure class="phone">
@@ -86,6 +86,27 @@ page_id: home
       <p>文をまねして話すと、どのくらい合っていたかが表示されます。書き取り、思い出す、穴埋めの練習も同じ場所でできます。</p>
       <p class="note">スクリプトと学習記録は、自分のiPhoneにだけ保存されます。</p>
     </div>
+  </div>
+</section>
+
+<section class="ways" aria-labelledby="ways-title">
+  <div class="site-shell">
+    <h2 id="ways-title">こんな使い方ができます</h2>
+    <div class="ways-grid">
+      <div class="way">
+        <h3>韓国旅行の2週間前に</h3>
+        <p>旅行フレーズ集を読み込んで、1日に1つの場面、10フレーズほどを覚えます。移動中に聞いて、夜に声に出して確かめます。</p>
+      </div>
+      <div class="way">
+        <h3>ハングルから始める</h3>
+        <p>文字を覚える短いレッスンが4つ。そのあとは、文の下にローマ字を表示しながら最初の会話へ。読めるようになったらローマ字を消します。</p>
+      </div>
+      <div class="way">
+        <h3>1日10分だけ</h3>
+        <p>「今日」タブに出ているものだけをこなします。新しい文をいくつか覚えて、その日の復習を済ませたら終わりです。</p>
+      </div>
+    </div>
+    <p class="ways-more"><a class="text-link" href="/guide-ja/#ways">使い方の例をもっと見る</a></p>
   </div>
 </section>
 

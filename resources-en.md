@@ -15,7 +15,7 @@ page_id: resources
     <div class="resource-stats" aria-label="Pack contents">
       <div class="resource-stat"><strong>86</strong><span>practical phrases</span></div>
       <div class="resource-stat"><strong>8</strong><span>travel situations</span></div>
-      <div class="resource-stat"><strong>6</strong><span>free packs</span></div>
+      <div class="resource-stat"><strong>8</strong><span>free packs</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="How to use the files">
@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">Korean for your trip to Korea</h2>
-    <p>Study the Korean phrase first, then check its meaning in English, Japanese, or Simplified Chinese.</p>
+    <p>Study the Korean phrase first, then check its meaning in English, Japanese, Simplified Chinese, Spanish, or French.</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card is-featured">
@@ -60,6 +60,20 @@ page_id: resources
       <p>Useful Korean for airports, transportation, dining, and shopping, with Simplified Chinese translations.</p>
       <ul class="resource-meta"><li>86 phrases</li><li>Beginner</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>Download Excel pack</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">Korean → Spanish</span></div>
+      <h3>Korean for Spanish speakers</h3>
+      <p>Korean for getting around, eating out, and asking for help, with Latin American Spanish translations.</p>
+      <ul class="resource-meta"><li>86 phrases</li><li>Beginner</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Download Excel pack</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">Korean → French</span></div>
+      <h3>Korean for French speakers</h3>
+      <p>Korean for hotels, restaurants, shopping, and sightseeing, with French translations.</p>
+      <ul class="resource-meta"><li>86 phrases</li><li>Beginner</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Download Excel pack</a>
     </article>
   </div>
 </section>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — 대본으로 외국어를 공부하는 iPhone 앱
-description: 좋아하는 대본의 문장을 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 영어·일본어·중국어·포르투갈어·한국어를 공부하는 무료 iPhone·iPad 앱입니다.
+description: 좋아하는 대본의 문장을 듣고, 따라 말하고, 잊을 때쯤 다시 봅니다. 대본으로 영어·일본어·중국어·스페인어·프랑스어·포르투갈어·한국어를 공부하는 무료 iPhone·iPad 앱입니다.
 permalink: /
 locale: ko_KR
 page_id: home
@@ -20,7 +20,7 @@ page_id: home
         <li>무료</li>
         <li>가입 없이 바로 시작</li>
         <li>iPhone · iPad</li>
-        <li>영어 · 일본어 · 중국어 · 포르투갈어 · 한국어</li>
+        <li>영어 · 일본어 · 중국어 · 스페인어 · 프랑스어 · 포르투갈어 · 한국어</li>
       </ul>
     </div>
     <figure class="phone">
@@ -72,6 +72,27 @@ page_id: home
       <p>따라 말하면 얼마나 맞게 말했는지 보여 줍니다. 받아쓰기, 떠올리기, 빈칸 연습도 같은 화면에서 할 수 있습니다.</p>
       <p class="note">대본과 학습 기록은 내 iPhone에만 저장됩니다.</p>
     </div>
+  </div>
+</section>
+
+<section class="ways" aria-labelledby="ways-title">
+  <div class="site-shell">
+    <h2 id="ways-title">이렇게 써 보세요</h2>
+    <div class="ways-grid">
+      <div class="way">
+        <h3>발표나 면접을 앞두고</h3>
+        <p>직접 쓴 원고를 넣고 따라 말해 보세요. 문장마다 얼마나 맞게 말했는지 나오니, 어느 문장에서 막히는지 바로 알 수 있습니다.</p>
+      </div>
+      <div class="way">
+        <h3>수업이 끝난 뒤에</h3>
+        <p>오늘 배운 문장을 붙여 넣으면 문장 단위로 나뉩니다. 받아쓰기와 빈칸으로 한 번 더 확인하고, 며칠 뒤 복습에서 다시 만납니다.</p>
+      </div>
+      <div class="way">
+        <h3>출퇴근길에 귀로</h3>
+        <p>재생 버튼을 누르면 고른 문장부터 끝까지 이어서 읽어 줍니다. 문장마다 두세 번씩 읽게 해 두면 놓친 말을 다시 들을 수 있습니다.</p>
+      </div>
+    </div>
+    <p class="ways-more"><a class="text-link" href="/guide/#ways">활용 예 더 보기</a></p>
   </div>
 </section>
 

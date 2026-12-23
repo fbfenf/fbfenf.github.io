@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 {%- if page.url contains "-pt-br" -%}
   {%- assign lang_key = "pt-BR" -%}
+{%- elsif page.url contains "-es/" -%}
+  {%- assign lang_key = "es" -%}
+{%- elsif page.url contains "-fr/" -%}
+  {%- assign lang_key = "fr" -%}
 {%- elsif page.url contains "-en" -%}
   {%- assign lang_key = "en" -%}
 {%- elsif page.url contains "-ja" -%}
@@ -34,6 +38,48 @@
   {%- assign doc_kicker = "Guia do iScript" -%}
   {%- assign store_short = "App Store" -%}
   {%- assign lab_line = "Um app do iScript Lab" -%}
+{%- elsif lang_key == "es" -%}
+  {%- assign sfx = "-es" -%}
+  {%- assign home_url = "/index-es/" -%}
+  {%- assign nav_home = "Inicio" -%}
+  {%- assign nav_label = "Navegación principal" -%}
+  {%- assign nav_guide = "Cómo estudiar" -%}
+  {%- assign nav_korean = "Aprender coreano" -%}
+  {%- assign nav_api = "Configurar la IA" -%}
+  {%- assign nav_resources = "Ejemplos" -%}
+  {%- assign nav_support = "Ayuda" -%}
+  {%- assign nav_privacy = "Privacidad" -%}
+  {%- assign nav_why = "Por qué iScript" -%}
+  {%- assign language_name = "Español" -%}
+  {%- assign language_menu_label = "Idioma" -%}
+  {%- assign store_label = "Descargar en el App Store" -%}
+  {%- assign menu_label = "Menú" -%}
+  {%- assign skip_label = "Ir al contenido" -%}
+  {%- assign store_url = "https://apps.apple.com/mx/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" -%}
+  {%- assign doc_kicker = "Guía de iScript" -%}
+  {%- assign store_short = "App Store" -%}
+  {%- assign lab_line = "Una app de iScript Lab" -%}
+{%- elsif lang_key == "fr" -%}
+  {%- assign sfx = "-fr" -%}
+  {%- assign home_url = "/index-fr/" -%}
+  {%- assign nav_home = "Accueil" -%}
+  {%- assign nav_label = "Navigation principale" -%}
+  {%- assign nav_guide = "Méthode" -%}
+  {%- assign nav_korean = "Apprendre le coréen" -%}
+  {%- assign nav_api = "Réglages de l’IA" -%}
+  {%- assign nav_resources = "Exemples" -%}
+  {%- assign nav_support = "Assistance" -%}
+  {%- assign nav_privacy = "Confidentialité" -%}
+  {%- assign nav_why = "Pourquoi iScript" -%}
+  {%- assign language_name = "Français" -%}
+  {%- assign language_menu_label = "Langue" -%}
+  {%- assign store_label = "Télécharger dans l’App Store" -%}
+  {%- assign menu_label = "Menu" -%}
+  {%- assign skip_label = "Aller au contenu" -%}
+  {%- assign store_url = "https://apps.apple.com/fr/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" -%}
+  {%- assign doc_kicker = "Guide iScript" -%}
+  {%- assign store_short = "App Store" -%}
+  {%- assign lab_line = "Une app d’iScript Lab" -%}
 {%- elsif lang_key == "en" -%}
   {%- assign sfx = "-en" -%}
   {%- assign home_url = "/index-en/" -%}
@@ -167,7 +213,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{{ menu_label }}</button>
 
       <nav id="site-nav" class="site-nav" aria-label="{{ nav_label }}">
-        {%- comment -%} Learn Korean pages exist only for readers of the other four languages. {%- endcomment -%}
+        {%- comment -%} Learn Korean pages exist only for readers of the other six languages. {%- endcomment -%}
         {%- if nav_korean %}
         <a href="{{ '/korean' | append: sfx | append: '/' | relative_url }}"{% if page.page_id == 'korean' %} class="is-active" aria-current="page"{% endif %}>{{ nav_korean }}</a>
         {%- endif %}

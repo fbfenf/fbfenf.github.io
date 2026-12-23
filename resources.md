@@ -15,7 +15,7 @@ page_id: resources
     <div class="resource-stats" aria-label="대본 구성">
       <div class="resource-stat"><strong>86</strong><span>실전 표현</span></div>
       <div class="resource-stat"><strong>8</strong><span>여행 상황</span></div>
-      <div class="resource-stat"><strong>6</strong><span>무료 대본</span></div>
+      <div class="resource-stat"><strong>8</strong><span>무료 대본</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="사용 방법">
@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">한국을 여행하는 외국인을 위한 한국어</h2>
-    <p>한국어 문장을 먼저 보고 영어·일본어·중국어 번역으로 뜻을 확인합니다.</p>
+    <p>한국어 문장을 먼저 보고 영어·일본어·중국어·스페인어·프랑스어 번역으로 뜻을 확인합니다.</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card">
@@ -60,6 +60,20 @@ page_id: resources
       <p>공항, 교통, 식사, 쇼핑 상황에서 자주 쓰는 한국어를 간체 중국어 번역과 함께 담았습니다.</p>
       <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>엑셀 대본 다운로드</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">한국어 → 스페인어</span></div>
+      <h3>스페인어권 여행자를 위한 한국어</h3>
+      <p>이동, 식사, 도움 요청에 쓰는 한국어를 중남미 스페인어 번역과 함께 담았습니다.</p>
+      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>엑셀 대본 다운로드</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">한국어 → 프랑스어</span></div>
+      <h3>프랑스어권 여행자를 위한 한국어</h3>
+      <p>숙소, 식당, 쇼핑, 관광에서 쓰는 한국어를 프랑스어 번역과 함께 담았습니다.</p>
+      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>엑셀 대본 다운로드</a>
     </article>
   </div>
 </section>

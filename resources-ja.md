@@ -15,7 +15,7 @@ page_id: resources
     <div class="resource-stats" aria-label="スクリプトの内容">
       <div class="resource-stat"><strong>86</strong><span>実用フレーズ</span></div>
       <div class="resource-stat"><strong>8</strong><span>旅行シーン</span></div>
-      <div class="resource-stat"><strong>6</strong><span>無料スクリプト</span></div>
+      <div class="resource-stat"><strong>8</strong><span>無料スクリプト</span></div>
     </div>
   </div>
   <div class="resource-steps" aria-label="使い方">
@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">韓国を旅行する人のための韓国語</h2>
-    <p>韓国語を先に見て、英語・日本語・簡体字中国語の訳で意味を確認します。</p>
+    <p>韓国語を先に見て、英語・日本語・簡体字中国語・スペイン語・フランス語の訳で意味を確認します。</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card">
@@ -60,6 +60,20 @@ page_id: resources
       <p>空港、交通、食事、買い物でよく使う韓国語を簡体字中国語の訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>Excelスクリプトをダウンロード</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">韓国語 → スペイン語</span></div>
+      <h3>スペイン語話者向け旅行韓国語</h3>
+      <p>移動、食事、困ったときに使う韓国語を、中南米のスペイン語訳と一緒に学べます。</p>
+      <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Excelスクリプトをダウンロード</a>
+    </article>
+    <article class="resource-card">
+      <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">韓国語 → フランス語</span></div>
+      <h3>フランス語話者向け旅行韓国語</h3>
+      <p>宿泊、レストラン、買い物、観光で使う韓国語を、フランス語訳と一緒に学べます。</p>
+      <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Excelスクリプトをダウンロード</a>
     </article>
   </div>
 </section>

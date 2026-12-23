@@ -5,12 +5,16 @@
     {%- assign ja_path = "/index-ja/" -%}
     {%- assign zh_path = "/index-zh/" -%}
     {%- assign pt_br_path = "/index-pt-br/" -%}
+    {%- assign es_path = "/index-es/" -%}
+    {%- assign fr_path = "/index-fr/" -%}
   {%- else -%}
     {%- assign ko_path = "/" | append: page.page_id | append: "/" -%}
     {%- assign en_path = "/" | append: page.page_id | append: "-en/" -%}
     {%- assign ja_path = "/" | append: page.page_id | append: "-ja/" -%}
     {%- assign zh_path = "/" | append: page.page_id | append: "-zh/" -%}
     {%- assign pt_br_path = "/" | append: page.page_id | append: "-pt-br/" -%}
+    {%- assign es_path = "/" | append: page.page_id | append: "-es/" -%}
+    {%- assign fr_path = "/" | append: page.page_id | append: "-fr/" -%}
   {%- endif -%}
   {%- comment -%} Learn Korean pages have no Korean version (ko_href points elsewhere), so no ko alternate. {%- endcomment -%}
   {%- unless page.ko_href %}
@@ -20,5 +24,7 @@
   <link rel="alternate" hreflang="ja" href="{{ ja_path | absolute_url }}">
   <link rel="alternate" hreflang="zh-Hans" href="{{ zh_path | absolute_url }}">
   <link rel="alternate" hreflang="pt-BR" href="{{ pt_br_path | absolute_url }}">
+  <link rel="alternate" hreflang="es" href="{{ es_path | absolute_url }}">
+  <link rel="alternate" hreflang="fr" href="{{ fr_path | absolute_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ en_path | absolute_url }}">
 {%- endif -%}

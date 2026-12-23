@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — 用喜欢的脚本学外语
-description: 听一听，跟着说，在快要忘记时再看一遍。用脚本学习韩语、英语、日语、中文和葡萄牙语的免费 iPhone、iPad App。
+description: 听一听，跟着说，在快要忘记时再看一遍。用脚本学习韩语、英语、日语、中文、葡萄牙语、西班牙语和法语的免费 iPhone、iPad App。
 permalink: /index-zh/
 locale: zh_CN
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>背过的句子，<br>变成自己的话。</h1>
-      <p class="lead">听一段韩语对话，跟着说出来，在快要忘记时再看一遍。iScript 是一款用脚本学外语的 iPhone App，除了韩语，也能学英语、日语和葡萄牙语。</p>
+      <p class="lead">听一段韩语对话，跟着说出来，在快要忘记时再看一遍。iScript 是一款用脚本学外语的 iPhone App，除了韩语，也能学英语、日语、葡萄牙语、西班牙语和法语。</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
         <a class="text-link" href="/resources-zh/">查看示例脚本</a>
@@ -20,7 +20,7 @@ page_id: home
         <li>免费</li>
         <li>无需注册</li>
         <li>iPhone · iPad</li>
-        <li>韩语 · 英语 · 日语 · 中文 · 葡萄牙语</li>
+        <li>韩语 · 英语 · 日语 · 中文 · 葡萄牙语 · 西班牙语 · 法语</li>
       </ul>
     </div>
     <figure class="phone">
@@ -86,6 +86,27 @@ page_id: home
       <p>跟着说完一句，App 会显示匹配度。听写、回想和填空练习也在同一处。</p>
       <p class="note">脚本和学习记录只保存在你的 iPhone 上。</p>
     </div>
+  </div>
+</section>
+
+<section class="ways" aria-labelledby="ways-title">
+  <div class="site-shell">
+    <h2 id="ways-title">可以这样用</h2>
+    <div class="ways-grid">
+      <div class="way">
+        <h3>去韩国旅行前两周</h3>
+        <p>导入旅行短句包，每天学一个场景，十句左右。路上听，晚上开口说一遍。</p>
+      </div>
+      <div class="way">
+        <h3>从韩文字母学起</h3>
+        <p>先用四节短课学会字母，再对照句子下方的罗马音学第一段对话。能读了，就把罗马音关掉。</p>
+      </div>
+      <div class="way">
+        <h3>每天十分钟</h3>
+        <p>打开“今天”标签页，照着上面的做：学几个新句子，再把当天该复习的复习完，就这么简单。</p>
+      </div>
+    </div>
+    <p class="ways-more"><a class="text-link" href="/guide-zh/#ways">查看更多用法</a></p>
   </div>
 </section>
 
