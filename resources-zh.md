@@ -19,8 +19,8 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="使用方法">
-    <div class="resource-step"><b>1</b><div><strong>下载适合自己的脚本</strong><span>确认学习语言和译文语言的顺序。</span></div></div>
-    <div class="resource-step"><b>2</b><div><strong>在 iScript 中打开文件</strong><span>在“资料库”中轻点 +，然后选择“从文件导入”。</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>下载适合自己的脚本</strong><span>确认学习语言和译文语言的顺序。不需要安装 Excel；在 iPhone 上，文件会存到“文件”App 的“下载”文件夹里。</span></div></div>
+    <div class="resource-step"><b>2</b><div><strong>导入到 iScript</strong><span>在“资料库”中轻点 +，选择“从文件导入”，再选中刚下载的文件。</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>按场景反复练习</strong><span>通过讲解、练习和复习，把每个句子变成自己的话。</span></div></div>
   </div>
 </section>
@@ -29,9 +29,9 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">制作自己的脚本</p>
     <h2 id="video-guide-title">将 Netflix 或 YouTube 字幕制作成 iScript 学习脚本。</h2>
-    <p>通过3分钟视频，了解如何把喜欢的视频字幕整理成适合反复练习的学习脚本。</p>
+    <p>通过一段短视频（韩语），了解如何把喜欢的视频字幕整理成适合反复练习的学习脚本。如果手头已有字幕文件（srt），在“资料库”中轻点 +，选择“从文件导入”，就能直接导入。</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="在新标签页中打开 YouTube，观看3分钟自制脚本指南">观看3分钟视频指南</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="在新标签页中打开 YouTube，观看自制脚本视频指南">观看视频指南</a>
 </aside>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
@@ -76,6 +76,9 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>下载 Excel 脚本</a>
     </article>
   </div>
+  <ul class="resource-scenarios" aria-label="包含的旅行场景">
+    <li>基础沟通 1～10</li><li>机场与入境 11～20</li><li>交通与问路 21～34</li><li>住宿 35～44</li><li>餐厅与咖啡馆 45～60</li><li>购物与付款 61～70</li><li>景点 71～76</li><li>遗失与紧急情况 77～86</li>
+  </ul>
 </section>
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
@@ -106,9 +109,6 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>下载 Excel 脚本</a>
     </article>
   </div>
-  <ul class="resource-scenarios" aria-label="包含的旅行场景">
-    <li>基础沟通</li><li>机场与入境</li><li>交通与问路</li><li>住宿</li><li>餐厅与咖啡馆</li><li>购物与付款</li><li>景点</li><li>遗失与紧急情况</li>
-  </ul>
 </section>
 
 <section class="resource-safety" aria-labelledby="safety-title">
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>A 列 · 学习语言</th><th>B 列 · 译文</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>可以帮我拍张照片吗？</td></tr><tr><td>화장실은 어디예요?</td><td>洗手间在哪里？</td></tr></tbody>
   </table>
-  <p class="format-note">Excel 文件请保存为 .xlsx 格式，并在第一行填写两种语言的名称。不一定要用 Excel：也可以粘贴拷贝的文字，或导入 CSV、文本和字幕（srt）文件。</p>
+  <p class="format-note">Excel 文件请保存为 .xlsx 格式。第一行可以填写两种语言的名称，也可以不填。不一定要用 Excel：也可以粘贴拷贝的文字，或导入 CSV、文本和字幕（srt）文件。</p>
 </section>

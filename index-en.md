@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>Bring in a script</h3>
-      <p>Lines from a drama, lecture subtitles, sentences you wrote. Paste them or import a file.</p>
+      <p>Lines from a drama, lecture subtitles, sentences you wrote. Paste them or import a file. Nothing ready yet? Start with one of the 20 scripts that come with the app.</p>
     </div>
     <div class="step">
       <span class="num">02</span>

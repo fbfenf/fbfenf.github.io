@@ -67,4 +67,4 @@ iScriptは子どもを対象としたアプリではなく、14歳未満の子�
 
 ## 10. お問い合わせ
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

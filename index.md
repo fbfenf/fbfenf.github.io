@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>대본 가져오기</h3>
-      <p>드라마 대사, 강의 자막, 직접 쓴 문장을 붙여 넣거나 파일로 가져옵니다.</p>
+      <p>드라마 대사, 강의 자막, 직접 쓴 문장을 붙여 넣거나 파일로 가져옵니다. 준비한 글이 없으면 앱에 들어 있는 대본 20편으로 시작해도 됩니다.</p>
     </div>
     <div class="step">
       <span class="num">02</span>

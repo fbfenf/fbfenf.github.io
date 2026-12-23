@@ -9,6 +9,16 @@ page_id: guide
 
 > Una frase se vuelve tuya cuando tu boca la recuerda. De tres a cinco frases al día, quince minutos.
 
+## Antes de empezar: agrega un guion
+
+En la pestaña **Biblioteca**, toca **+**. Hay tres formas:
+
+- **Elegir un guion incluido**: ¿todavía no tienes nada preparado? Empieza con uno de los 20 guiones que vienen con la app.
+- **Pegar texto**: pega un texto que copiaste o que escribiste. La app lo divide en frases.
+- **Importar desde un archivo**: elige un archivo de Excel, CSV, de texto o de subtítulos (srt).
+
+Si a alguna frase le falta la traducción, puedes completarla antes de importar.
+
 ## 1. Primero, escucha las frases de hoy
 
 Escucha las frases de hoy (de tres a cinco) tres veces seguidas, sin mirar el texto. El botón de reproducción, en la parte de abajo de la pantalla del guion, lee de corrido desde la frase que elegiste. Solo fíjate en qué está pasando y en cómo se dice.
@@ -18,14 +28,14 @@ Escucha las frases de hoy (de tres a cinco) tres veces seguidas, sin mirar el te
 1. Toca una frase para abrirla. Aparecen su traducción y los botones.
 2. Si algo no te queda claro, revisa las palabras y la gramática en **Explicar**.
 3. Escucha solo esa frase con el botón de altavoz que tiene al lado y repítela unas diez veces, hasta que puedas decirla a la misma velocidad.
-4. En **Practicar**, usa Repetir para ver cuánto acertaste. Con Dictado, Recordar y Completar puedes practicarla una vez más.
+4. En **Practicar**, usa “Repetir” para ver cuánto acertaste. Con “Dictado”, “Recordar” y “Completar” puedes practicarla una vez más.
 5. Cuando te salga con naturalidad, toca **Listo** y pasa a la siguiente frase.
 
 ## 3. Dilas todas seguidas
 
 Di las tres, cuatro o cinco frases de corrido, sin mirar. Vuelve a abrir solo aquellas en las que te trabes.
 
-Después de que tocas Listo, la frase vuelve en el repaso de la pestaña **Hoy** cuando estás a punto de olvidarla. Haz solo lo que toque ese día.
+Después de que tocas “Listo”, la frase vuelve en el repaso de la pestaña **Hoy** cuando estás a punto de olvidarla. Haz solo lo que toque ese día.
 
 ## Los 15 minutos de hoy
 
@@ -75,9 +85,9 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
       <dt>Qué necesitas</dt>
       <dd>Un archivo de subtítulos (srt) que ya tengas, o los diálogos de una escena que transcribiste por tu cuenta. Las traducciones que falten se pueden completar antes de importar. Solo para tu estudio personal.</dd>
       <dt>Qué hacer</dt>
-      <dd>Unas cinco frases de una escena cada día. Escúchalas, repítelas y revisa en “Explicar” las expresiones que no conozcas. Después, vuelve a ver la escena.</dd>
+      <dd>Unas cinco frases de una escena cada día. Escúchalas, repítelas y revisa en “Explicar” las expresiones que no conozcas. Las frases las lee la voz de tu iPhone, no los actores. Después, vuelve a ver la escena.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-es/#video-guide-title">Cómo crear un guion a partir de subtítulos (video de 3 minutos)</a></p>
+    <p class="way-link"><a href="/resources-es/#video-guide-title">Cómo crear un guion a partir de subtítulos (video corto, en coreano)</a></p>
   </article>
   <article class="way">
     <h3>Después de clase</h3>
@@ -103,12 +113,12 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
       <dt>Qué necesitas</dt>
       <dd>Un archivo de Excel: las frases para aprender en la columna A y sus traducciones en la columna B.</dd>
       <dt>Qué hacer</dt>
-      <dd>Envía el archivo a tus alumnos o a tu compañero, y que cada uno lo importe en iScript con “Importar desde un archivo”. Acuerden las frases del día y todos estudiarán las mismas.</dd>
+      <dd>Envía el archivo a tus alumnos o a tu compañero por correo o por mensaje. Cada uno lo guarda en la app Archivos y luego lo importa: en la Biblioteca, toca + y elige “Importar desde un archivo”. Acuerden las frases del día y todos estudiarán las mismas. El progreso de cada persona se queda en su propio dispositivo.</dd>
     </dl>
     <p class="way-link"><a href="/resources-es/#format-title">Cómo preparar el archivo</a></p>
   </article>
   <article class="way">
-    <h3>En el trayecto diario, solo escuchando</h3>
+    <h3>De camino al trabajo o a clases, solo escuchando</h3>
     <dl class="way-facts">
       <dt>Qué necesitas</dt>
       <dd>Nada nuevo. Usa un guion que ya estés estudiando.</dd>

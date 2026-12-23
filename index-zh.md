@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>导入</h3>
-      <p>电视剧的台词、课程的字幕、自己写的句子。粘贴进来，或从文件导入。</p>
+      <p>电视剧的台词、课程的字幕、自己写的句子。粘贴进来，或从文件导入。手头没有材料，也可以从 App 自带的 20 篇脚本开始。</p>
     </div>
     <div class="step">
       <span class="num">02</span>

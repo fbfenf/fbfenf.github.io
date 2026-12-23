@@ -19,9 +19,9 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="Comment utiliser les fichiers">
-    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez quelle langue vous apprenez et laquelle sert de traduction.</span></div></div>
-    <div class="resource-step"><b>2</b><div><strong>Ouvrez-la dans iScript</strong><span>Dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ».</span></div></div>
-    <div class="resource-step"><b>3</b><div><strong>Travaillez situation par situation</strong><span>Avec les explications, les exercices et la révision, faites de chaque phrase la vôtre.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez quelle langue vous apprenez et laquelle sert de traduction. Pas besoin d’Excel : sur iPhone, le fichier arrive dans Téléchargements, dans l’app Fichiers.</span></div></div>
+    <div class="resource-step"><b>2</b><div><strong>Importez-la dans iScript</strong><span>Dans l’onglet Bibliothèque, touchez +, choisissez « Importer depuis un fichier », puis sélectionnez le fichier téléchargé.</span></div></div>
+    <div class="resource-step"><b>3</b><div><strong>Travaillez situation par situation</strong><span>Avec les explications, les exercices et la révision, appropriez-vous chaque phrase.</span></div></div>
   </div>
 </section>
 
@@ -29,9 +29,9 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">Créez votre propre script</p>
     <h2 id="video-guide-title">Transformez des sous-titres Netflix ou YouTube en script à étudier dans iScript.</h2>
-    <p>Cette vidéo de trois minutes vous montre comment préparer les sous-titres d’un contenu que vous aimez pour les travailler de près.</p>
+    <p>Cette courte vidéo (en coréen) vous montre comment préparer les sous-titres d’une série ou d’une émission que vous aimez pour les travailler de près. Si vous avez déjà un fichier de sous-titres (srt), vous pouvez l’importer tel quel : dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ».</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Regarder sur YouTube, dans un nouvel onglet, le guide de trois minutes pour créer votre propre script">Regarder le guide de 3 minutes</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Regarder sur YouTube, dans un nouvel onglet, le tutoriel vidéo pour créer votre propre script">Regarder le tutoriel</a>
 </aside>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
@@ -57,7 +57,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">Coréen → japonais</span></div>
       <h3>Le coréen pour les japonophones</h3>
-      <p>Les formules de politesse coréennes indispensables en voyage, avec une traduction en japonais facile à suivre.</p>
+      <p>Les phrases indispensables en voyage, dans le registre poli du coréen, avec une traduction en japonais facile à suivre.</p>
       <ul class="resource-meta"><li>86 phrases</li><li>Débutant</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_japanese.xlsx" download>Télécharger le fichier Excel</a>
     </article>
@@ -76,6 +76,9 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Télécharger le fichier Excel</a>
     </article>
   </div>
+  <ul class="resource-scenarios" aria-label="Situations de voyage incluses">
+    <li>Phrases de base 1–10</li><li>Aéroport et arrivée 11–20</li><li>Transports et itinéraires 21–34</li><li>Hébergement 35–44</li><li>Restaurants et cafés 45–60</li><li>Achats et paiement 61–70</li><li>Visites 71–76</li><li>Objets perdus et urgences 77–86</li>
+  </ul>
 </section>
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
@@ -106,15 +109,12 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Télécharger le fichier Excel</a>
     </article>
   </div>
-  <ul class="resource-scenarios" aria-label="Situations de voyage incluses">
-    <li>Phrases de base</li><li>Aéroport et arrivée</li><li>Transports et itinéraires</li><li>Hébergement</li><li>Restaurants et cafés</li><li>Achats et paiement</li><li>Visites</li><li>Objets perdus et urgences</li>
-  </ul>
 </section>
 
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">Si vous avez besoin d’aide en Corée</h2>
-    <p>Si des personnes ou des biens sont en danger, appelez d’abord le 112 ou le 119. Le 1330, le service de l’Office national du tourisme coréen, fournit des informations touristiques et une aide à l’interprétation. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Lire les consignes de sécurité officielles (en anglais)</a></p>
+    <p>Si des personnes ou des biens sont en danger, appelez d’abord le 112 ou le 119. Le 1330, la ligne d’assistance de l’Office national du tourisme coréen, fournit des informations touristiques et un service d’interprétation. <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">Lire les consignes de sécurité officielles (en anglais)</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>Police</span></div>
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>Colonne A · Langue à apprendre</th><th>Colonne B · Traduction</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Vous pourriez me prendre en photo, s’il vous plaît ?</td></tr><tr><td>화장실은 어디예요?</td><td>Où sont les toilettes ?</td></tr></tbody>
   </table>
-  <p class="format-note">Enregistrez les fichiers Excel au format .xlsx et indiquez le nom des deux langues sur la première ligne. Excel n’est pas obligatoire : vous pouvez aussi coller un texte que vous avez copié, ou importer des fichiers CSV, texte ou de sous-titres (srt).</p>
+  <p class="format-note">Enregistrez les fichiers Excel au format .xlsx. Vous pouvez indiquer le nom des deux langues sur la première ligne, mais ce n’est pas obligatoire. Excel n’est pas obligatoire : vous pouvez aussi coller un texte que vous avez copié, ou importer des fichiers CSV, texte ou de sous-titres (srt).</p>
 </section>

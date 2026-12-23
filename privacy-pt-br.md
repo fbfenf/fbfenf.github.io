@@ -67,4 +67,4 @@ Quando esta política mudar, a nova versão será publicada nesta página, com u
 
 ## 10. Contato
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

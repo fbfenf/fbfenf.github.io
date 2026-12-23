@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>Ajoutez un script</h3>
-      <p>Répliques d’une série, sous-titres d’un cours, phrases que vous avez écrites. Collez-les ou importez un fichier.</p>
+      <p>Répliques d’une série, sous-titres d’un cours, phrases que vous avez écrites. Collez-les ou importez un fichier. Rien sous la main pour l’instant ? Commencez par l’un des 20 scripts fournis avec l’app.</p>
     </div>
     <div class="step">
       <span class="num">02</span>
@@ -58,8 +58,8 @@ page_id: home
     <div>
       <h2>Vous débutez en coréen ?<br>Commencez par les lettres.</h2>
       <p>Quatre courtes leçons vous apprennent le hangeul par le son : touchez chaque lettre pour l’entendre, puis écoutez et choisissez celle que vous avez entendue. En attendant de savoir lire sans aide, vous pouvez afficher la romanisation sous chaque phrase en coréen.</p>
-      <p>Dix scripts suivent des moments de la vie quotidienne en Corée, du barbecue coréen et de la supérette au karaoké et à la visite d’un palais en hanbok. Chaque phrase est accompagnée d’une explication prête à lire.</p>
-      <p><a class="text-link" href="/korean-fr/">Essayez de lire le hangeul en ligne</a></p>
+      <p>Dix scripts mettent en scène des moments du quotidien en Corée, du barbecue coréen à la visite d’un palais en hanbok, en passant par la supérette et le karaoké. Chaque phrase est accompagnée d’une explication prête à lire.</p>
+      <p><a class="text-link" href="/korean-fr/">Essayer de lire le hangeul en ligne</a></p>
     </div>
   </div>
 </section>
@@ -83,8 +83,8 @@ page_id: home
       <img src="/assets/img/shots/fr/practice.webp" alt="Un exercice oral dans iScript" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>Dites la phrase à voix haute<br>et voyez si vous y étiez presque.</h2>
-      <p>Répétez une phrase : l’app vous indique votre taux de correspondance. La dictée, la phrase à redire de mémoire et l’exercice à trous se trouvent au même endroit.</p>
+      <h2>Dites la phrase à voix haute<br>et voyez où vous en êtes.</h2>
+      <p>Répétez une phrase : l’app vous indique à quel point vous l’avez bien dite. Les exercices « Dictée », « De mémoire » et « À trous » se trouvent au même endroit.</p>
       <p class="note">Vos scripts et votre progression restent sur votre iPhone.</p>
     </div>
   </div>
@@ -99,7 +99,7 @@ page_id: home
         <p>Importez un fichier de sous-titres que vous avez déjà : ses répliques sont découpées en phrases. Choisissez environ cinq répliques d’une même scène, écoutez-les, dites-les à voix haute, puis revoyez la scène.</p>
       </div>
       <div class="way">
-        <h3>En commençant par le hangeul</h3>
+        <h3>Le hangeul pour commencer</h3>
         <p>Quatre courtes leçons sur les lettres, puis votre premier script, avec la romanisation sous chaque phrase. Désactivez-la dès que vous savez lire sans elle.</p>
       </div>
       <div class="way">

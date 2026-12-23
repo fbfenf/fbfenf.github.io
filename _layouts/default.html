@@ -186,8 +186,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap">
   {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.asset_version | relative_url }}">
-  {%- comment -%} A front page's title already starts with the name, so the name is not added again after it. {%- endcomment -%}
-  {%- if page.page_id == 'home' %}
+  {%- comment -%} A title that already has the name in it (a front page, "Why iScript") does not get the name again after it. {%- endcomment -%}
+  {%- if page.title contains site.title %}
   <title>{{ page.title | escape }}</title>
   {% seo title=false %}
   {%- else %}
@@ -241,7 +241,7 @@
 
       <div class="header-actions">
         <details class="language-switcher">
-          <summary aria-label="{{ language_menu_label }}: {{ language_name }}">
+          <summary aria-label="{{ language_menu_label }}{% if lang_key == 'fr' %}&#160;{% endif %}: {{ language_name }}">
             <svg class="language-globe" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.1 3.3 4.6 3.3 7.5s-1.1 5.4-3.3 7.5c-2.2-2.1-3.3-4.6-3.3-7.5S7.8 4.6 10 2.5z"/></svg>
             <span>{{ language_name }}</span>
             <svg class="language-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
@@ -273,6 +273,10 @@
         {%- endif %}
         {%- if page.after_faq %}
         {{ page.after_faq | markdownify }}
+        {%- endif %}
+        {%- comment -%} On a phone the store button of the header is inside the menu, so the two pages people act on ended with nothing to tap. {%- endcomment -%}
+        {%- if page.page_id == 'guide' or page.page_id == 'resources' %}
+        <p class="doc-cta"><a class="button" href="{{ store_url }}" target="_blank" rel="noopener">{{ store_label }}</a></p>
         {%- endif %}
       </div>
     {% endif %}

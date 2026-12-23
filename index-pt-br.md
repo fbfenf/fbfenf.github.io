@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>Importe um roteiro</h3>
-      <p>Falas de uma série, legendas de uma aula, frases que você escreveu. Cole o texto ou importe um arquivo.</p>
+      <p>Falas de uma série, legendas de uma aula, frases que você escreveu. Cole o texto ou importe um arquivo. Ainda não tem nada pronto? Comece por um dos 20 roteiros que já vêm no app.</p>
     </div>
     <div class="step">
       <span class="num">02</span>

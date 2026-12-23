@@ -67,4 +67,4 @@ iScript 不是面向儿童的 App，我们不会在知情的情况下收集未�
 
 ## 10. 联系方式
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

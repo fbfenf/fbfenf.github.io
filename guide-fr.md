@@ -9,6 +9,16 @@ page_id: guide
 
 > Une phrase devient la vôtre quand votre bouche s’en souvient. Trois à cinq phrases par jour, quinze minutes.
 
+## Avant de commencer : ajoutez un script
+
+Dans l’onglet **Bibliothèque**, touchez **+**. Trois possibilités :
+
+- **Choisir un script inclus** : rien sous la main pour l’instant ? Commencez par l’un des 20 scripts fournis avec l’app.
+- **Coller du texte** : collez un texte que vous avez copié ou écrit. L’app le découpe en phrases.
+- **Importer depuis un fichier** : choisissez un fichier Excel, CSV, texte ou de sous-titres (srt).
+
+S’il manque la traduction de certaines phrases, vous pouvez la faire compléter avant l’importation.
+
 ## 1. Écoutez d’abord les phrases du jour
 
 Écoutez les trois à cinq phrases du jour trois fois de suite, sans regarder le texte. Le bouton de lecture, en bas de l’écran du script, lit les phrases à la suite à partir de celle que vous avez choisie. Cherchez seulement à saisir de quoi il est question et comment c’est dit.
@@ -31,9 +41,9 @@ Une phrase marquée « Terminé » revient dans la révision de l’onglet **A
 
 | Temps | À faire | Dans l’app |
 | :-- | :-- | :-- |
-| 2 min | Écouter les phrases du jour | Le bouton de lecture, en bas, trois fois |
-| 8 min | Une phrase à la fois | Écouter et répéter avec le haut-parleur, Expliquer, Exercices |
-| 5 min | Tout dire à la suite | Trois à cinq phrases, sans le texte |
+| 2 min | Écouter les phrases du jour | Le bouton de lecture, en bas, trois fois |
+| 8 min | Une phrase à la fois | Écouter et répéter avec le haut-parleur, Expliquer, Exercices |
+| 5 min | Tout dire à la suite | Trois à cinq phrases, sans le texte |
 | Le lendemain | Révision | Seulement les phrases de l’onglet Aujourd’hui |
 
 ## Si vous voulez en faire plus
@@ -60,14 +70,14 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
     <p class="way-link"><a href="/resources-fr/">Télécharger les listes de phrases</a></p>
   </article>
   <article class="way">
-    <h3>En commençant par le hangeul</h3>
+    <h3>Le hangeul pour commencer</h3>
     <dl class="way-facts">
       <dt>Ce que vous ajoutez</dt>
       <dd>Rien pour l’instant. Commencez par « Apprendre le hangeul », dans l’onglet Bibliothèque : quatre courtes leçons. Le script inclus « Première rencontre et salutations » vient ensuite.</dd>
       <dt>En pratique</dt>
       <dd>Une leçon par jour. Après la quatrième, quelques phrases par jour, avec la romanisation en dessous. Désactivez la romanisation dès que vous savez lire sans elle.</dd>
     </dl>
-    <p class="way-link"><a href="/korean-fr/">Essayez de lire le hangeul en ligne</a></p>
+    <p class="way-link"><a href="/korean-fr/">Essayer de lire le hangeul en ligne</a></p>
   </article>
   <article class="way">
     <h3>Une scène d’une série ou d’un film que vous aimez</h3>
@@ -75,9 +85,9 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Un fichier de sous-titres (srt) que vous avez déjà, ou les répliques d’une scène que vous avez tapées vous-même. Les traductions manquantes peuvent être complétées avant l’importation. Uniquement pour votre apprentissage personnel.</dd>
       <dt>En pratique</dt>
-      <dd>Environ cinq répliques par jour, tirées d’une même scène. Écoutez, répétez, et regardez dans « Expliquer » les expressions que vous ne connaissez pas. Puis revoyez la scène.</dd>
+      <dd>Environ cinq répliques par jour, tirées d’une même scène. Écoutez, répétez, et regardez dans « Expliquer » les expressions que vous ne connaissez pas. Les répliques sont lues par la voix de votre iPhone, pas par les acteurs. Puis revoyez la scène.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-fr/#video-guide-title">Comment créer un script à partir de sous-titres (vidéo de 3 minutes)</a></p>
+    <p class="way-link"><a href="/resources-fr/#video-guide-title">Comment créer un script à partir de sous-titres (courte vidéo, en coréen)</a></p>
   </article>
   <article class="way">
     <h3>Après le cours</h3>
@@ -103,7 +113,7 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Un seul fichier Excel : les phrases à apprendre dans la colonne A, leurs traductions dans la colonne B.</dd>
       <dt>En pratique</dt>
-      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, et demandez à chacun de l’importer dans iScript. Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes.</dd>
+      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie. Chacun l’enregistre dans l’app Fichiers, puis l’importe : dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ». Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
     </dl>
     <p class="way-link"><a href="/resources-fr/#format-title">Comment préparer le fichier</a></p>
   </article>

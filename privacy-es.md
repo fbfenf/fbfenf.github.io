@@ -35,7 +35,7 @@ Estas estadísticas no contienen ningún nombre, identificador del dispositivo n
 - **La IA de Apple (Private Cloud Compute)**: cuando usas las explicaciones de las frases, los ejemplos, las preguntas o la práctica de conversación, o cuando haces que la app complete las traducciones que faltan, la frase y lo que escribiste se envían al modelo de IA en los servidores de Apple. Apple declara que estos datos se usan únicamente para atender la solicitud, que no se almacenan y que Apple no puede acceder a ellos. El desarrollador no los recibe.
 - **Google Gemini (opcional)**: las frases se envían a la API de Gemini, de Google, para las explicaciones y la voz solo si ingresas tu propia clave de API de Gemini en Configuración. Ese tratamiento se rige por tu cuenta de Google y por las condiciones de Google. Si eliminas la clave, el envío se detiene.
 - **Reconocimiento de voz**: en la práctica oral, lo que graba el micrófono se guarda en el dispositivo por un momento y se borra cuando cierras la práctica. La conversión de la voz en texto se hace en el dispositivo; en los idiomas que el dispositivo no puede procesar, el audio se envía al servicio de reconocimiento de voz de Apple. El micrófono y el reconocimiento de voz se usan solo si tú lo permites.
-- **Anuncios (Google AdMob)**: la app muestra un anuncio de banner en la parte de abajo y, de vez en cuando, un anuncio a pantalla completa al terminar una sesión de estudio. Para mostrar anuncios, Google puede recopilar un identificador del dispositivo (el identificador de publicidad, si permites el rastreo), una ubicación aproximada obtenida a partir de tu dirección IP, información sobre los anuncios que ves y sobre cómo usas la app, e información de rendimiento y de fallos. Consulta la [Política de Privacidad de Google](https://policies.google.com/privacy).
+- **Anuncios (Google AdMob)**: la app muestra un anuncio de banner en la parte de abajo y, de vez en cuando, un anuncio a pantalla completa al terminar una sesión de estudio. Para mostrar anuncios, Google puede recopilar un identificador del dispositivo (el identificador de publicidad, si permites el rastreo), una ubicación aproximada obtenida a partir de tu dirección IP, información sobre los anuncios que ves y sobre cómo usas la app, e información de rendimiento y de fallos. Consulta la [política de privacidad de Google](https://policies.google.com/privacy).
 - **Correo de soporte**: “Contáctanos”, en Configuración, abre tu app de correo y agrega la versión de la app, el modelo del dispositivo y la versión de iOS para ayudar a resolver el problema. Puedes borrar estos datos antes de enviar el correo.
 - **Estadísticas de uso**: los números de la sección 1 se envían al servidor de estadísticas del desarrollador (stats.iscript.dev). El servidor funciona en Cloudflare, y las estadísticas se almacenan en una base de datos ubicada en la Unión Europea. Cloudflare procesa tu dirección IP mientras transmite la solicitud, pero el servidor del desarrollador no guarda direcciones IP.
 
@@ -55,11 +55,11 @@ El desarrollador conserva únicamente las estadísticas de uso de la sección 1 
 
 ## 7. Niños
 
-iScript no está dirigida a niños, y no recopilamos a sabiendas información personal de niños menores de 14 años.
+iScript no está dirigida a niños, y no recopilamos a sabiendas información personal de menores de 14 años.
 
 ## 8. Este sitio web
 
-Este sitio web (iscript.dev) usa Google Analytics para las estadísticas de visitas y carga el script de publicidad y las fuentes web de Google, además de una fuente web de jsDelivr en las páginas en coreano. Como resultado, es posible que se envíen a Google y a esos servicios cookies, tu dirección IP e información sobre las páginas que ves. Lo que estudias en la app no se vincula con este sitio web.
+Este sitio web (iscript.dev) usa Google Analytics para las estadísticas de visitas y carga el script de publicidad y las fuentes web de Google, además de una fuente web de jsDelivr en las páginas en coreano. Por eso, es posible que se envíen a Google y a esos servicios cookies, tu dirección IP e información sobre las páginas que ves. Lo que estudias en la app no se vincula con este sitio web.
 
 ## 9. Cambios
 
@@ -67,4 +67,4 @@ Cuando esta política cambie, la nueva versión se publicará en esta página co
 
 ## 10. Contacto
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

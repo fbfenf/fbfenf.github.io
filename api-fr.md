@@ -22,10 +22,10 @@ page_id: api
 | | L’IA de l’iPhone | Clé Gemini |
 | :-- | :-- | :-- |
 | Réglage | Aucun | Obtenir une clé et la saisir |
-| Explications de phrases | ○ | ○ |
-| Écoute avec une voix Gemini | - | ○ |
-| Exemples, versions formelle et familière, questions | ○ | × |
-| Discuter avec l’IA | ○ | × |
+| Explications de phrases | Oui | Oui |
+| Écoute avec une voix Gemini | — | Oui |
+| Exemples, versions formelle et familière, questions | Oui | Non |
+| Discuter avec l’IA | Oui | Non |
 
 ### L’IA de l’iPhone
 
@@ -45,7 +45,7 @@ Elle est facultative. En connecter une change deux choses.
 1. Ouvrez [Google AI Studio](https://aistudio.google.com/app/apikey) et connectez-vous avec votre compte Google.
 2. Touchez **Create API key**.
 3. Copiez la clé.
-4. Dans iScript, allez dans **Réglages** → **Clé Gemini**, collez la clé et enregistrez-la.
+4. Dans iScript, allez dans **Réglages** → **Clé Gemini (facultative)**, collez la clé et enregistrez-la.
 
 La clé est conservée uniquement dans le trousseau de votre iPhone. Elle ne figure ni dans les fichiers de sauvegarde ni dans les e-mails d’assistance, et ne parvient jamais au développeur. Si vous supprimez la clé, plus rien n’est envoyé à Google.
 
@@ -57,7 +57,7 @@ Google AI Studio propose une offre gratuite. Les limites et les tarifs sont fix�
 
 ### J’ai saisi une clé, mais je n’obtiens toujours pas d’explication.
 
-Vérifiez qu’aucun espace n’a été copié avant ou après la clé ; si cela ne suffit pas, créez une nouvelle clé. Quand la ligne « Clé Gemini » des Réglages indique « Connectée », la clé fonctionne.
+Vérifiez qu’aucun espace n’a été copié avant ou après la clé ; si cela ne suffit pas, créez une nouvelle clé. Quand la ligne « Clé Gemini (facultative) » des Réglages indique « Connectée », la clé fonctionne.
 
 ### Où mes phrases sont-elles envoyées ?
 

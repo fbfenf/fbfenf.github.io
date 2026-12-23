@@ -67,4 +67,4 @@ When this policy changes, the new version is posted on this page with a new effe
 
 ## 10. Contact
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

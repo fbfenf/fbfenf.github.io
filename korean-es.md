@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Empieza a aprender coreano
-description: Toca una letra para oírla y luego escucha dos conversaciones cortas de Corea. Todo en esta página es gratis y funciona en tu navegador.
+description: Toca una letra para oírla y luego escucha dos conversaciones cortas ambientadas en Corea. Todo en esta página es gratis y funciona en tu navegador.
 permalink: /korean-es/
 locale: es_LA
 page_id: korean
@@ -12,6 +12,7 @@ ko_href: /
 <p class="voice-note">El sonido viene de la voz en coreano de tu navegador. Si no oyes nada, agrega una voz en coreano en la configuración de tu dispositivo o prueba con otro navegador.</p>
 <h2>1. Las diez vocales básicas</h2>
 <p>El hangul es un alfabeto: cada bloque está formado por letras. Empieza por las vocales. Toca una para oírla.</p>
+<p>ㅓ (eo) y ㅡ (eu) no existen en español y cada una es un solo sonido: ㅓ se parece a una o abierta y ㅡ a una u, las dos dichas sin redondear los labios.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Escuchar: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Escuchar: ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -26,6 +27,7 @@ ko_href: /
 </div>
 <h2>2. Las catorce consonantes básicas</h2>
 <p>Aquí cada consonante se lee seguida de ㅏ (a). La ㅇ es muda al principio de un bloque y suena como ng al final.</p>
+<p>En la romanización, la g nunca suena como en “gente” y la j no es la jota del español. La ㅎ (h) no es muda: es un soplo suave, como la h del inglés.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Escuchar: ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
   <button class="letter" type="button" data-say="나" aria-label="Escuchar: ㄴ, n"><b lang="ko">ㄴ</b><span>n</span></button>
@@ -53,7 +55,7 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="Escuchar: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. Dos conversaciones</h2>
-<p>Escenas cortas que de verdad vas a encontrar en Corea. Toca el altavoz para oír cada frase.</p>
+<p>Escenas cortas que de verdad vas a vivir en Corea. Toca el altavoz para oír cada frase.</p>
 <h3>En el restaurante de parrilla coreana</h3>
 <p class="talk-summary">Pedir samgyeopsal, asar la carne, envolverla en lechuga y terminar con arroz frito</p>
 <ol class="talk">
@@ -81,6 +83,6 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="Escuchar: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">Solo tiene que calentarlo veinte segundos.</p></div></li>
 </ol>
 <h2>Continúa en la app</h2>
-<p>iScript tiene cuatro lecciones de hangul con ejercicios de escuchar y elegir, romanización debajo de cada frase en coreano, 20 guiones con explicaciones y práctica para repetir en voz alta. Gratis en iPhone y iPad.</p>
+<p>iScript tiene cuatro lecciones de hangul con ejercicios de escuchar y elegir, romanización debajo de cada frase en coreano, 20 guiones con explicaciones y práctica oral. Gratis en iPhone y iPad.</p>
 <p><a class="button" href="https://apps.apple.com/mx/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">Descargar en el App Store</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

@@ -9,6 +9,16 @@ page_id: guide
 
 > A sentence becomes yours once your mouth remembers it. Three to five sentences a day, fifteen minutes.
 
+## Before you start: add a script
+
+In the **Library** tab, tap **+**. There are three ways to add one:
+
+- **Choose a built-in script**: nothing ready yet? Start with one of the 20 scripts that come with the app.
+- **Paste text**: paste something you copied or wrote. The app splits it into sentences.
+- **Import from a file**: pick an Excel, CSV, plain-text or subtitle (srt) file.
+
+If some sentences have no translation, you can have it filled in before you import.
+
 ## 1. Listen to today’s sentences first
 
 Listen to today’s three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen reads on from the sentence you chose. Just catch what is going on and how it is said.
@@ -75,9 +85,9 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
       <dt>What you add</dt>
       <dd>A subtitle file (srt) you have, or the lines of a scene you typed out yourself. Missing translations can be filled in before importing. For your own study only.</dd>
       <dt>Each day</dt>
-      <dd>About five lines from one scene. Listen, repeat, and check the expressions you don’t know in Explain. Then watch the scene again.</dd>
+      <dd>About five lines from one scene. Listen, repeat, and check the expressions you don’t know in Explain. The lines are read in your iPhone’s voice, not the actors’. Then watch the scene again.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-en/#video-guide-title">How to make a script from subtitles (3-minute video)</a></p>
+    <p class="way-link"><a href="/resources-en/#video-guide-title">How to make a script from subtitles (short video, in Korean)</a></p>
   </article>
   <article class="way">
     <h3>After class</h3>
@@ -103,7 +113,7 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
       <dt>What you add</dt>
       <dd>One Excel file: the sentences to learn in Column A, their translations in Column B.</dd>
       <dt>Each day</dt>
-      <dd>Send the file to your students or partner, and have everyone import it into iScript. Agree on the day’s sentences and you’re all studying the same ones.</dd>
+      <dd>Send the file to your students or partner by email or messenger. Everyone saves it to the Files app, then imports it: in the Library, tap + and choose “Import from a file”. Agree on the day’s sentences and you’re all studying the same ones. Each person’s progress stays on their own device.</dd>
     </dl>
     <p class="way-link"><a href="/resources-en/#format-title">How to make the file</a></p>
   </article>

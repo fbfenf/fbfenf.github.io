@@ -12,6 +12,7 @@ ko_href: /
 <p class="voice-note">Le son provient de la voix coréenne de votre navigateur. Si vous n’entendez rien, ajoutez une voix coréenne dans les réglages de votre appareil ou essayez un autre navigateur.</p>
 <h2>1. Les dix voyelles de base</h2>
 <p>Le hangeul est un alphabet : chaque bloc est composé de lettres. Commencez par les voyelles. Touchez-en une pour l’entendre.</p>
+<p>Les lettres latines ne se lisent pas à la française : ㅜ (u) se dit « ou », ㅓ (eo) est un « o » ouvert comme dans « porte », et ㅡ (eu) se dit comme « ou », mais sans arrondir les lèvres.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Écouter : ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Écouter : ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -25,7 +26,8 @@ ko_href: /
   <button class="letter" type="button" data-say="이" aria-label="Écouter : ㅣ, i"><b lang="ko">ㅣ</b><span>i</span></button>
 </div>
 <h2>2. Les quatorze consonnes de base</h2>
-<p>Ici, chaque consonne est lue suivie de ㅏ (a). ㅇ est muet au début d’un bloc et se prononce ng à la fin.</p>
+<p>Ici, chaque consonne est lue avec la voyelle ㅏ (a). ㅇ est muet au début d’un bloc et se prononce ng à la fin.</p>
+<p>ㅈ (j) se lit « dj » et ㅊ (ch) « tch », jamais comme dans « jour » ou « chat ». ㅎ (h) se prononce : c’est un souffle, comme le h anglais.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Écouter : ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
   <button class="letter" type="button" data-say="나" aria-label="Écouter : ㄴ, n"><b lang="ko">ㄴ</b><span>n</span></button>

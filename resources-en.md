@@ -19,8 +19,8 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="How to use the files">
-    <div class="resource-step"><b>1</b><div><strong>Download your phrase pack</strong><span>Check which language you learn and which is the translation.</span></div></div>
-    <div class="resource-step"><b>2</b><div><strong>Open it in iScript</strong><span>In the Library, tap + and choose “Import from a file”.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Download your phrase pack</strong><span>Check which language you learn and which is the translation. You don’t need Excel: on an iPhone, the file goes to Downloads in the Files app.</span></div></div>
+    <div class="resource-step"><b>2</b><div><strong>Import it into iScript</strong><span>In the Library, tap + and choose “Import from a file”, then pick the file you downloaded.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Practice by situation</strong><span>Use explanations, practice and review to make each phrase yours.</span></div></div>
   </div>
 </section>
@@ -29,9 +29,9 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">Create your own script</p>
     <h2 id="video-guide-title">Turn Netflix or YouTube subtitles into an iScript study script.</h2>
-    <p>This three-minute video walks you through preparing subtitles from content you love for focused practice.</p>
+    <p>This short video (in Korean) walks you through preparing subtitles from content you love for focused practice. If you already have a subtitle file (srt), you can import it as it is: in the Library, tap + and choose “Import from a file”.</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Watch the three-minute create-your-own-script guide on YouTube in a new tab">Watch the 3-minute guide</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Watch the create-your-own-script video guide on YouTube in a new tab">Watch the video guide</a>
 </aside>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
@@ -76,6 +76,9 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Download Excel pack</a>
     </article>
   </div>
+  <ul class="resource-scenarios" aria-label="Included travel situations">
+    <li>Basic communication 1–10</li><li>Airport and arrival 11–20</li><li>Transportation and directions 21–34</li><li>Accommodation 35–44</li><li>Restaurants and cafés 45–60</li><li>Shopping and payment 61–70</li><li>Sightseeing 71–76</li><li>Lost items and emergencies 77–86</li>
+  </ul>
 </section>
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
@@ -106,9 +109,6 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Download Excel pack</a>
     </article>
   </div>
-  <ul class="resource-scenarios" aria-label="Included travel situations">
-    <li>Basic communication</li><li>Airport and arrival</li><li>Transportation and directions</li><li>Accommodation</li><li>Restaurants and cafés</li><li>Shopping and payment</li><li>Sightseeing</li><li>Lost items and emergencies</li>
-  </ul>
 </section>
 
 <section class="resource-safety" aria-labelledby="safety-title">
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>Column A · Language to learn</th><th>Column B · Translation</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>Could you take a photo for me?</td></tr><tr><td>화장실은 어디예요?</td><td>Where is the restroom?</td></tr></tbody>
   </table>
-  <p class="format-note">Save Excel files as .xlsx and put the two language names in the first row. It doesn’t have to be Excel: you can also paste text you copied, or import CSV, plain text and subtitle (srt) files.</p>
+  <p class="format-note">Save Excel files as .xlsx. A first row with the two language names is optional. It doesn’t have to be Excel: you can also paste text you copied, or import CSV, plain text and subtitle (srt) files.</p>
 </section>

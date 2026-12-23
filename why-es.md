@@ -12,12 +12,12 @@ kicker: iScript Lab
 
 ## Para quienes aprenden coreano
 
-En todo el mundo, cada vez más personas empiezan a aprender coreano por la comida, la música y las series de Corea, o por un viaje al país. Pero el primer obstáculo es más alto de lo que parece. No puedes empezar hasta que sepas leer hangul, y las frases de los libros de texto están lejos de lo que de verdad quieres decir.
+En todo el mundo, cada vez más personas empiezan a aprender coreano por la comida, la música y las series de Corea, o por un viaje al país. Pero la primera barrera es más alta de lo que parece. No puedes empezar hasta que sepas leer hangul, y las frases de los libros de texto están lejos de lo que de verdad quieres decir.
 
 Por eso iScript hace dos cosas.
 
-- **Hace más fácil empezar.** Cuatro lecciones cortas que enseñan el hangul por su sonido, y la romanización debajo de las frases en coreano.
-- **Te deja aprender lo que quieres decir.** Conversaciones de situaciones que de verdad vas a encontrar en Corea, como un restaurante de parrilla coreana, una tienda de conveniencia o un concierto, y las frases que tú elijas.
+- **Hace más fácil empezar.** Cuatro lecciones cortas que enseñan el hangul a partir de sus sonidos, y la romanización debajo de las frases en coreano.
+- **Te permite aprender lo que quieres decir.** Conversaciones en situaciones que de verdad te vas a encontrar en Corea, como un restaurante de parrilla coreana, una tienda de conveniencia o un concierto, y las frases que tú elijas.
 
 La meta es ser la herramienta con la que sea más fácil empezar a aprender coreano y más fácil continuar, y ayudar, aunque sea un poco, a que el hangul y el coreano lleguen a más personas en todo el mundo.
 

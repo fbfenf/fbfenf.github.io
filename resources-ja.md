@@ -19,8 +19,8 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="使い方">
-    <div class="resource-step"><b>1</b><div><strong>自分に合うスクリプトをダウンロード</strong><span>学ぶ言語と訳の言語の向きを確認します。</span></div></div>
-    <div class="resource-step"><b>2</b><div><strong>iScriptでファイルを開く</strong><span>ライブラリで＋をタップし、「ファイルから読み込む」を選びます。</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>自分に合うスクリプトをダウンロード</strong><span>学ぶ言語と訳の言語の向きを確認します。Excelアプリは不要です。iPhoneでは、ファイルは「ファイル」アプリの「ダウンロード」に保存されます。</span></div></div>
+    <div class="resource-step"><b>2</b><div><strong>iScriptに読み込む</strong><span>ライブラリで＋をタップし、「ファイルから読み込む」でダウンロードしたファイルを選びます。</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>シーン別に繰り返し学習</strong><span>解説、練習、復習で、一つひとつのフレーズを自分のものにします。</span></div></div>
   </div>
 </section>
@@ -29,9 +29,9 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">自分だけのスクリプトを作る</p>
     <h2 id="video-guide-title">Netflix・YouTubeの字幕をiScriptの学習用スクリプトにしてみましょう。</h2>
-    <p>好きなコンテンツの字幕を学習用に準備する手順を、3分の動画で確認できます。</p>
+    <p>好きなコンテンツの字幕を学習用に準備する手順を、短い動画（韓国語）で確認できます。字幕ファイル（srt）がすでにあるなら、ライブラリで＋をタップし、「ファイルから読み込む」でそのまま読み込めます。</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="自分だけのスクリプトを作る3分ガイドをYouTubeで見る（新しいタブ）">3分動画ガイドを見る</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="自分だけのスクリプトを作る動画ガイドをYouTubeで見る（新しいタブ）">動画ガイドを見る</a>
 </aside>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
@@ -76,6 +76,9 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Excelスクリプトをダウンロード</a>
     </article>
   </div>
+  <ul class="resource-scenarios" aria-label="収録されている旅行シーン">
+    <li>基本会話 1〜10</li><li>空港・入国 11〜20</li><li>交通・道案内 21〜34</li><li>宿泊 35〜44</li><li>飲食店・カフェ 45〜60</li><li>買い物・支払い 61〜70</li><li>観光 71〜76</li><li>紛失・緊急時 77〜86</li>
+  </ul>
 </section>
 
 <section class="resource-collection" aria-labelledby="overseas-trip-title">
@@ -106,9 +109,6 @@ page_id: resources
       <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Excelスクリプトをダウンロード</a>
     </article>
   </div>
-  <ul class="resource-scenarios" aria-label="収録されている旅行シーン">
-    <li>基本会話</li><li>空港・入国</li><li>交通・道案内</li><li>宿泊</li><li>飲食店・カフェ</li><li>買い物・支払い</li><li>観光</li><li>紛失・緊急時</li>
-  </ul>
 </section>
 
 <section class="resource-safety" aria-labelledby="safety-title">
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>A列 · 学ぶ文</th><th>B列 · 訳</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>写真を撮っていただけますか？</td></tr><tr><td>화장실은 어디예요?</td><td>トイレはどこですか？</td></tr></tbody>
   </table>
-  <p class="format-note">Excelファイルは.xlsx形式で保存し、1行目に2つの言語名を入力してください。Excelでなくてもかまいません。コピーした文章をペーストしたり、CSV、テキスト、字幕（srt）のファイルを読み込んだりすることもできます。</p>
+  <p class="format-note">Excelファイルは.xlsx形式で保存してください。1行目に2つの言語名を入れてもかまいませんが、入れなくても読み込めます。Excelでなくてもかまいません。コピーした文章をペーストしたり、CSV、テキスト、字幕（srt）のファイルを読み込んだりすることもできます。</p>
 </section>

@@ -19,8 +19,8 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="사용 방법">
-    <div class="resource-step"><b>1</b><div><strong>내게 맞는 대본 다운로드</strong><span>배울 언어와 번역 언어를 확인하세요.</span></div></div>
-    <div class="resource-step"><b>2</b><div><strong>iScript에서 파일 열기</strong><span>서재에서 +를 누르고 “파일에서 가져오기”를 고르세요.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>내게 맞는 대본 다운로드</strong><span>배울 언어와 번역 언어를 확인하세요. 엑셀 앱은 없어도 됩니다. iPhone에서는 받은 파일이 파일 앱의 “다운로드”에 들어갑니다.</span></div></div>
+    <div class="resource-step"><b>2</b><div><strong>iScript로 가져오기</strong><span>서재에서 +를 누르고 “파일에서 가져오기”로 받은 파일을 고르세요.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>상황별 문장 반복 학습</strong><span>해설, 연습, 복습을 거쳐 내 문장으로 만드세요.</span></div></div>
   </div>
 </section>
@@ -29,10 +29,43 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">나만의 대본 만들기</p>
     <h2 id="video-guide-title">넷플릭스·유튜브 자막을 iScript 대본으로 만들어 보세요.</h2>
-    <p>좋아하는 콘텐츠의 자막을 학습 대본으로 만드는 과정을 3분 영상으로 볼 수 있습니다.</p>
+    <p>좋아하는 콘텐츠의 자막을 학습 대본으로 만드는 과정을 짧은 영상으로 볼 수 있습니다. 자막 파일(srt)을 갖고 있다면 서재에서 +를 누르고 “파일에서 가져오기”로 바로 넣을 수도 있습니다.</p>
   </div>
-  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="나만의 대본 만들기 3분 영상 가이드 보기 (YouTube, 새 창)">3분 영상 가이드 보기</a>
+  <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="나만의 대본 만들기 영상 가이드 보기 (YouTube, 새 창)">영상 가이드 보기</a>
 </aside>
+
+<section class="resource-collection" aria-labelledby="overseas-trip-title">
+  <div class="resource-section-heading">
+    <h2 id="overseas-trip-title">한국인 학습자를 위한 해외여행 표현</h2>
+    <p>외국어 문장을 먼저 보고 한국어 번역으로 뜻을 확인합니다.</p>
+  </div>
+  <div class="resource-grid">
+    <article class="resource-card is-featured">
+      <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">영어 → 한국어</span></div>
+      <h3>여행 영어 필수 표현</h3>
+      <p>공항 입국부터 호텔 요청과 응급 상황까지, 짧고 자연스럽게 말할 수 있는 여행 영어입니다.</p>
+      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
+      <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>엑셀 대본 다운로드</a>
+    </article>
+    <article class="resource-card is-featured">
+      <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">일본어 → 한국어</span></div>
+      <h3>여행 일본어 필수 표현</h3>
+      <p>현지에서 예의 있게 질문하고 요청할 수 있도록 정중한 기본 표현을 중심으로 구성했습니다.</p>
+      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
+      <a class="resource-download" href="/assets/files/samples/travel_japanese_korean.xlsx" download>엑셀 대본 다운로드</a>
+    </article>
+    <article class="resource-card is-featured">
+      <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">중국어 → 한국어</span></div>
+      <h3>여행 중국어 필수 표현</h3>
+      <p>교통, 주문, 결제, 도움 요청처럼 중국 여행에서 바로 필요한 간체 중국어를 담았습니다.</p>
+      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
+      <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>엑셀 대본 다운로드</a>
+    </article>
+  </div>
+  <ul class="resource-scenarios" aria-label="포함된 여행 상황">
+    <li>기본 소통 1~10</li><li>공항·입국 11~20</li><li>교통·길 찾기 21~34</li><li>숙소 35~44</li><li>식당·카페 45~60</li><li>쇼핑·결제 61~70</li><li>관광지 71~76</li><li>분실·응급 77~86</li>
+  </ul>
+</section>
 
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
@@ -78,39 +111,6 @@ page_id: resources
   </div>
 </section>
 
-<section class="resource-collection" aria-labelledby="overseas-trip-title">
-  <div class="resource-section-heading">
-    <h2 id="overseas-trip-title">한국인 학습자를 위한 해외여행 표현</h2>
-    <p>외국어 문장을 먼저 보고 한국어 번역으로 뜻을 확인합니다.</p>
-  </div>
-  <div class="resource-grid">
-    <article class="resource-card is-featured">
-      <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">영어 → 한국어</span></div>
-      <h3>여행 영어 필수 표현</h3>
-      <p>공항 입국부터 호텔 요청과 응급 상황까지, 짧고 자연스럽게 말할 수 있는 여행 영어입니다.</p>
-      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>엑셀 대본 다운로드</a>
-    </article>
-    <article class="resource-card is-featured">
-      <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">일본어 → 한국어</span></div>
-      <h3>여행 일본어 필수 표현</h3>
-      <p>현지에서 예의 있게 질문하고 요청할 수 있도록 정중한 기본 표현을 중심으로 구성했습니다.</p>
-      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_japanese_korean.xlsx" download>엑셀 대본 다운로드</a>
-    </article>
-    <article class="resource-card is-featured">
-      <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">중국어 → 한국어</span></div>
-      <h3>여행 중국어 필수 표현</h3>
-      <p>교통, 주문, 결제, 도움 요청처럼 중국 여행에서 바로 필요한 간체 중국어를 담았습니다.</p>
-      <ul class="resource-meta"><li>86개 표현</li><li>초급</li><li>엑셀</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>엑셀 대본 다운로드</a>
-    </article>
-  </div>
-  <ul class="resource-scenarios" aria-label="포함된 여행 상황">
-    <li>기본 소통</li><li>공항·입국</li><li>교통·길 찾기</li><li>숙소</li><li>식당·카페</li><li>쇼핑·결제</li><li>관광지</li><li>분실·응급</li>
-  </ul>
-</section>
-
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">한국 여행 중 도움이 필요할 때</h2>
@@ -130,5 +130,5 @@ page_id: resources
     <thead><tr><th>A열 · 배울 문장</th><th>B열 · 번역</th></tr></thead>
     <tbody><tr><td>Could you take a photo for me?</td><td>사진을 찍어 주실 수 있나요?</td></tr><tr><td>Where is the restroom?</td><td>화장실은 어디예요?</td></tr></tbody>
   </table>
-  <p class="format-note">첫 번째 행에는 각 열의 언어 이름을 적으면 됩니다. 엑셀이 아니어도 됩니다. 복사한 글을 붙여 넣어도 되고, CSV, 텍스트, 자막(srt) 파일도 가져올 수 있습니다.</p>
+  <p class="format-note">첫 번째 행에 각 열의 언어 이름을 적어도 되고, 적지 않아도 됩니다. 엑셀이 아니어도 됩니다. 복사한 글을 붙여 넣어도 되고, CSV, 텍스트, 자막(srt) 파일도 가져올 수 있습니다.</p>
 </section>

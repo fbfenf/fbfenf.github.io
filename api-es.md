@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Configurar la IA
-description: Cómo funcionan las explicaciones con IA en iScript. En un iPhone compatible no hay nada que configurar; en otros dispositivos, una clave de Gemini te da las explicaciones de las frases.
+description: Cómo funcionan las explicaciones con IA en iScript. En un iPhone compatible no hay nada que configurar; en otros dispositivos, con una clave de Gemini obtienes las explicaciones de las frases.
 permalink: /api-es/
 locale: es_LA
 page_id: api
@@ -22,10 +22,10 @@ page_id: api
 | | La IA del iPhone | Clave de Gemini |
 | :-- | :-- | :-- |
 | Configuración | Ninguna | Obtener una clave e ingresarla |
-| Explicaciones de las frases | ○ | ○ |
-| Escuchar con una voz de Gemini | - | ○ |
-| Ejemplos, versiones formal e informal, preguntas | ○ | × |
-| Conversar con la IA | ○ | × |
+| Explicaciones de las frases | Sí | Sí |
+| Escuchar con una voz de Gemini | — | Sí |
+| Ejemplos, versiones formal e informal, preguntas | Sí | No |
+| Conversar con la IA | Sí | No |
 
 ### La IA del iPhone
 
@@ -53,11 +53,11 @@ La clave se guarda únicamente en el llavero (Keychain) de tu iPhone. No se incl
 
 ### ¿La clave de Gemini es gratis?
 
-Google AI Studio tiene un nivel gratuito. Los límites y los precios los fija Google, así que revisa lo que indica Google al crear la clave.
+Google AI Studio tiene un nivel gratuito. Los límites y los precios los fija Google, así que revisa sus condiciones al crear la clave.
 
 ### Ingresé una clave y la explicación sigue sin aparecer.
 
-Revisa que no se haya copiado un espacio antes o después de la clave; si eso no ayuda, crea una clave nueva. Cuando la fila “Clave de Gemini (opcional)”, en Configuración, dice “Conectada”, la clave está funcionando.
+Revisa que no se haya copiado un espacio antes o después de la clave; si con eso no se resuelve, crea una clave nueva. Cuando la fila “Clave de Gemini (opcional)”, en Configuración, dice “Conectada”, la clave está funcionando.
 
 ### ¿A dónde se envían mis frases?
 

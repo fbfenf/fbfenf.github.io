@@ -22,10 +22,10 @@ page_id: api
 | | The iPhone’s AI | Gemini key |
 | :-- | :-- | :-- |
 | Setup | Nothing | Get a key and enter it |
-| Sentence explanations | ○ | ○ |
-| Listening with a Gemini voice | - | ○ |
-| Examples, formal and casual versions, questions | ○ | × |
-| Talk with AI | ○ | × |
+| Sentence explanations | Yes | Yes |
+| Listening with a Gemini voice | — | Yes |
+| Examples, formal and casual versions, questions | Yes | No |
+| Talk with AI | Yes | No |
 
 ### The iPhone’s AI
 

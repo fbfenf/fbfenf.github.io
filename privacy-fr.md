@@ -21,7 +21,7 @@ Uniquement des statistiques d’utilisation anonymes. L’app iScript ne vous de
 - Pour chaque jour où vous étudiez : le nombre de nouvelles phrases apprises, le nombre de révisions, le temps d’étude en minutes et les types de fonctions que vous avez utilisées (écoute, explications, exercices, conversation, révision, révision des mots, apprentissage du hangeul, importation, scripts inclus)
 - Vos réponses sur les écrans du premier lancement : la langue à apprendre, si vous savez lire le hangeul, votre niveau, votre objectif quotidien et ce par quoi vous avez choisi de commencer
 
-Ces statistiques ne contiennent ni nom, ni identifiant de l’appareil, ni identifiant publicitaire, et rien ne les relie les unes aux autres : elles ne permettent donc pas de savoir de quel appareil elles proviennent. Vos scripts, vos phrases, vos explications et vos mots ne sont jamais envoyés. Si vous désactivez Réglages → Envoyer les statistiques, l’envoi s’arrête et tout ce qui attendait encore d’être envoyé est supprimé.
+Ces statistiques ne contiennent ni nom, ni identifiant de l’appareil, ni identifiant publicitaire, et rien ne les relie les unes aux autres : elles ne permettent donc pas de savoir de quel appareil elles proviennent. Vos scripts, vos phrases, vos explications et vos mots ne sont jamais envoyés. Si vous désactivez « Envoyer les statistiques » dans les Réglages, l’envoi s’arrête et tout ce qui attendait encore d’être envoyé est supprimé.
 
 ## 2. Ce qui est enregistré sur votre appareil
 
@@ -35,13 +35,13 @@ Ces statistiques ne contiennent ni nom, ni identifiant de l’appareil, ni ident
 - **L’IA d’Apple (Private Cloud Compute)** : quand vous utilisez les explications de phrases, les exemples, les questions ou la conversation, ou que vous demandez à l’app de compléter les traductions manquantes, la phrase et ce que vous avez saisi sont envoyés au modèle d’Apple hébergé sur ses serveurs. Apple indique que ces données servent uniquement à traiter la demande, qu’elles ne sont pas conservées et qu’Apple n’y a pas accès. Le développeur ne les reçoit pas.
 - **Google Gemini (facultatif)** : les phrases ne sont envoyées à l’API Gemini de Google, pour les explications et la voix, que si vous saisissez votre propre clé API Gemini dans les Réglages. Ce traitement est régi par votre compte Google et par les conditions de Google. Supprimer la clé y met fin.
 - **Reconnaissance vocale** : dans les exercices oraux, ce que le micro enregistre est conservé un instant sur l’appareil, puis supprimé quand vous fermez les exercices. La conversion de la parole en texte se fait sur l’appareil ; pour les langues que l’appareil ne peut pas traiter, l’audio est envoyé au service de reconnaissance vocale d’Apple. Le micro et la reconnaissance vocale ne sont utilisés que si vous les autorisez.
-- **Publicités (Google AdMob)** : l’app affiche une bannière publicitaire en bas de l’écran et, de temps en temps, une publicité en plein écran à la fin d’une session d’étude. Pour afficher des publicités, Google peut collecter un identifiant de l’appareil (l’identifiant publicitaire si vous autorisez le suivi), une position approximative déduite de votre adresse IP, des informations sur les publicités que vous voyez et sur la façon dont vous utilisez l’app, ainsi que des informations sur les performances et les plantages. Consultez les [Règles de confidentialité de Google](https://policies.google.com/privacy).
-- **E-mail d’assistance** : « Nous contacter », dans les Réglages, ouvre votre app de messagerie et ajoute la version de l’app, le modèle de l’appareil et la version d’iOS pour aider à résoudre le problème. Vous pouvez supprimer ces informations avant l’envoi.
+- **Publicités (Google AdMob)** : l’app affiche une bannière publicitaire en bas de l’écran et, de temps en temps, une publicité en plein écran à la fin d’une séance d’étude. Pour afficher des publicités, Google peut collecter un identifiant de l’appareil (l’identifiant publicitaire si vous autorisez le suivi), une position approximative déduite de votre adresse IP, des informations sur les publicités que vous voyez et sur la façon dont vous utilisez l’app, ainsi que des informations sur les performances et les plantages. Consultez les [Règles de confidentialité de Google](https://policies.google.com/privacy).
+- **E-mail d’assistance** : « Nous contacter », dans les Réglages, ouvre votre app de messagerie électronique et ajoute la version de l’app, le modèle de l’appareil et la version d’iOS pour aider à résoudre le problème. Vous pouvez supprimer ces informations avant l’envoi.
 - **Statistiques d’utilisation** : les chiffres de la section 1 sont envoyés au serveur de statistiques du développeur (stats.iscript.dev). Ce serveur fonctionne sur Cloudflare, et les statistiques sont stockées dans une base de données située dans l’Union européenne. Cloudflare traite votre adresse IP pendant qu’il transmet la requête, mais le serveur du développeur ne conserve pas les adresses IP.
 
 ## 4. Publicités personnalisées et suivi
 
-- Après votre première session d’étude, l’app vous demande si vous autorisez le suivi. Si vous refusez, l’app fonctionne de la même façon et l’identifiant publicitaire n’est alors pas utilisé. Vous pouvez modifier ce choix à tout moment dans les Réglages de l’iPhone → Confidentialité et sécurité → Suivi.
+- Après votre première séance d’étude, l’app vous demande si vous autorisez le suivi. Si vous refusez, l’app fonctionne de la même façon et l’identifiant publicitaire n’est alors pas utilisé. Vous pouvez modifier ce choix à tout moment dans les Réglages de l’iPhone → Confidentialité et sécurité → Suivi.
 - Là où le consentement est obligatoire, par exemple dans l’Espace économique européen, le formulaire de consentement de Google s’affiche avant toute demande de publicité, et vous pouvez modifier votre choix dans les Réglages de l’app → Confidentialité des publicités.
 - Les personnes qui ont payé l’app ou la version Pro avant que l’app devienne gratuite ne voient aucune publicité. Cette vérification se fait sur l’appareil, à partir de votre historique d’achats de l’App Store.
 
@@ -51,7 +51,7 @@ Les rappels de révision sont créés sur l’appareil et ne font intervenir auc
 
 ## 6. Conservation et suppression
 
-Le développeur ne conserve que les statistiques d’utilisation de la section 1 et les supprime au bout de 400 jours. Comme elles ne permettent pas de savoir de quel appareil elles proviennent, il est impossible d’isoler les statistiques d’une personne pour les supprimer ; si vous préférez ne pas les envoyer, désactivez-les dans les Réglages. Les informations enregistrées sur votre appareil sont supprimées quand vous supprimez un script dans l’app ou que vous supprimez l’app. Les données que Google collecte pour les publicités sont régies par les règles de Google.
+Le développeur ne conserve que les statistiques d’utilisation de la section 1 et les supprime au bout de 400 jours. Comme elles ne permettent pas de savoir de quel appareil elles proviennent, il est impossible d’isoler les statistiques d’une personne pour les supprimer ; si vous préférez ne pas les envoyer, désactivez leur envoi dans les Réglages. Les informations enregistrées sur votre appareil sont supprimées quand vous supprimez un script dans l’app ou que vous supprimez l’app. Les données que Google collecte pour les publicités sont régies par les règles de Google.
 
 ## 7. Enfants
 
@@ -67,4 +67,4 @@ Lorsque cette politique est modifiée, la nouvelle version est publiée sur cett
 
 ## 10. Contact
 
-hello@iscript.dev
+[hello@iscript.dev](mailto:hello@iscript.dev)

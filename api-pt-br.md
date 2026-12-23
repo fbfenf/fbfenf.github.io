@@ -22,10 +22,10 @@ page_id: api
 | | IA do iPhone | Chave do Gemini |
 | :-- | :-- | :-- |
 | Configuração | Nenhuma | Obter uma chave e inserir |
-| Explicações de frases | ○ | ○ |
-| Ouvir com uma voz do Gemini | - | ○ |
-| Exemplos, versões formal e informal, perguntas | ○ | × |
-| Conversar com a IA | ○ | × |
+| Explicações de frases | Sim | Sim |
+| Ouvir com uma voz do Gemini | — | Sim |
+| Exemplos, versões formal e informal, perguntas | Sim | Não |
+| Conversar com a IA | Sim | Não |
 
 ### IA do iPhone
 
