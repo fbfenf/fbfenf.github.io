@@ -27,7 +27,7 @@ ko_href: /
 </div>
 <h2>2. Mười bốn phụ âm cơ bản</h2>
 <p>Ở đây, mỗi phụ âm được đọc kèm với ㅏ (a). ㅇ là âm câm khi đứng đầu âm tiết và đọc là “ng” khi đứng cuối.</p>
-<p>ㄱ (g), ㄷ (d), ㅂ (b) ở đầu từ nghe gần như “c”, “t”, “p”; ở giữa hai nguyên âm, ㄷ gần với “đ” và ㅂ gần với “b”. ㄹ (r) nằm giữa “r” và “l”, đầu lưỡi chỉ chạm nhẹ một lần. ㅅ (s) gần với “x”, ㅈ (j) gần với “ch”, ㅌ (t) gần với “th”. ㅋ (k), ㅍ (p), ㅊ (ch) là “c”, “p”, “ch” bật hơi mạnh, không phải “kh” hay “ph”.</p>
+<p>ㄱ (g), ㄷ (d), ㅂ (b) ở đầu từ nghe gần như “c”, “t”, “p”; ở giữa hai nguyên âm, ㄱ giống “g” trong từ tiếng Anh “go”, ㄷ gần với “đ”, ㅂ gần với “b”. ㄹ (r) nằm giữa “r” và “l”, đầu lưỡi chỉ chạm nhẹ một lần. ㅅ (s) gần với “x”, ㅈ (j) gần với “ch”, ㅌ (t) gần với “th”. ㅋ (k), ㅍ (p), ㅊ (ch) là “c”, “p”, “ch” bật hơi mạnh, không phải “kh” hay “ph”.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Nghe: ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
   <button class="letter" type="button" data-say="나" aria-label="Nghe: ㄴ, n"><b lang="ko">ㄴ</b><span>n</span></button>
@@ -69,7 +69,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="마늘도 같이 구워 먹을까요?" aria-label="Nghe: 마늘도 같이 구워 먹을까요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">마늘도 같이 구워 먹을까요?</p><p class="talk-roman">maneuldo gachi guwo meogeulkkayo?</p><p class="talk-tr">Mình nướng thêm tỏi ăn cùng nhé?</p></div></li>
 </ol>
 <h3>Ở cửa hàng tiện lợi</h3>
-<p class="talk-summary">Mì ly, kimbap tam giác, khuyến mãi mua 1 tặng 1, nước nóng và lò vi sóng</p>
+<p class="talk-summary">Mì ly, kimbap tam giác, khuyến mãi mua&nbsp;1 tặng&nbsp;1, nước nóng và lò vi sóng</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="어서 오세요." aria-label="Nghe: 어서 오세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">어서 오세요.</p><p class="talk-roman">eoseo oseyo.</p><p class="talk-tr">Xin chào quý khách!</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="컵라면은 어디에 있어요?" aria-label="Nghe: 컵라면은 어디에 있어요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">컵라면은 어디에 있어요?</p><p class="talk-roman">keomnamyeoneun eodie isseoyo?</p><p class="talk-tr">Mì ly ở đâu ạ?</p></div></li>
@@ -83,7 +83,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="Nghe: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">Chỉ cần hâm nóng 20 giây là được ạ.</p></div></li>
 </ol>
 <h2>Học tiếp trong ứng dụng</h2>
-<p>iScript là ứng dụng học ngoại ngữ qua các đoạn hội thoại. Ứng dụng có bốn bài học Hangul kèm bài tập nghe, phiên âm Latinh dưới mỗi câu tiếng Hàn, 20 bài hội thoại kèm giải thích, cùng phần luyện nói. Miễn phí trên iPhone và iPad.</p>
-<p>Ứng dụng chưa hỗ trợ tiếng Việt. Nếu iPhone của bạn dùng tiếng Việt, giao diện, bản dịch của các câu và phần giải thích đều sẽ hiển thị bằng tiếng Anh.</p>
+<p>iScript là ứng dụng học ngoại ngữ qua hội thoại, có bốn bài học Hangul kèm bài tập nghe, phiên âm Latinh dưới mỗi câu tiếng Hàn, 20 bài hội thoại có giải thích, cùng phần luyện nói. Miễn phí trên iPhone và iPad.</p>
+<p>Ứng dụng chưa hỗ trợ tiếng Việt. Nếu iPhone của bạn dùng tiếng Việt thì giao diện, bản dịch của các câu và phần giải thích đều hiển thị bằng tiếng Anh.</p>
 <p><a class="button" href="https://apps.apple.com/vn/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">Tải về trên App Store</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

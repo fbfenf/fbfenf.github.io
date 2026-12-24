@@ -55,7 +55,7 @@ ko_href: /
 <h2>4. 两段对话</h2>
 <p>在韩国真正会遇到的小场景。点一下喇叭，就能逐句收听。</p>
 <h3>在烤肉店</h3>
-<p class="talk-summary">点五花肉、烤肉，再放点包饭酱用生菜包着吃</p>
+<p class="talk-summary">点五花肉，烤好后放点包饭酱，用生菜包着吃</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="삼겹살 이 인분 주세요." aria-label="听: 삼겹살 이 인분 주세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">삼겹살 이 인분 주세요.</p><p class="talk-roman">samgyeopsal i inbun juseyo.</p><p class="talk-tr">来两份五花肉。</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="고기는 저희가 구워 드릴게요." aria-label="听: 고기는 저희가 구워 드릴게요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">고기는 저희가 구워 드릴게요.</p><p class="talk-roman">gogineun jeohuiga guwo deurilgeyo.</p><p class="talk-tr">肉我们来帮您烤。</p></div></li>
