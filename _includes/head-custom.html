@@ -26,5 +26,8 @@
   <link rel="alternate" hreflang="pt-BR" href="{{ pt_br_path | absolute_url }}">
   <link rel="alternate" hreflang="es" href="{{ es_path | absolute_url }}">
   <link rel="alternate" hreflang="fr" href="{{ fr_path | absolute_url }}">
+  {%- if page.page_id == 'korean' %}
+  <link rel="alternate" hreflang="vi" href="{{ '/korean-vi/' | absolute_url }}">
+  {%- endif %}
   <link rel="alternate" hreflang="x-default" href="{{ en_path | absolute_url }}">
 {%- endif -%}

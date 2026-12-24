@@ -296,6 +296,8 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+// Sora has no Vietnamese letters.
+.lang-vi .eyebrow { font-family: inherit; }
 
 // Front page
 
@@ -749,6 +751,9 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   }
 
   .header-cta { display: none; }
+  // The Vietnamese page has no menu, so the store button stays in the header.
+  .lang-vi .header-inner { grid-template-columns: 1fr auto; }
+  .lang-vi .header-cta { display: inline-flex; }
 
   .hero { padding: 56px 0 64px; }
   .hero-grid { grid-template-columns: 1fr; }
