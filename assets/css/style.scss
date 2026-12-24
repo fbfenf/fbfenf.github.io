@@ -191,6 +191,8 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 .mobile-store-link { display: none; }
 
 .header-actions { display: flex; align-items: center; gap: 12px; }
+// The Vietnamese page has no menu between the name and the language list.
+.lang-vi .header-actions { grid-column: -2; }
 
 .language-switcher { position: relative; font-size: 15px; }
 
@@ -751,9 +753,6 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   }
 
   .header-cta { display: none; }
-  // The Vietnamese page has no menu, so the store button stays in the header.
-  .lang-vi .header-inner { grid-template-columns: 1fr auto; }
-  .lang-vi .header-cta { display: inline-flex; }
 
   .hero { padding: 56px 0 64px; }
   .hero-grid { grid-template-columns: 1fr; }

@@ -83,7 +83,10 @@
   {%- assign store_short = "App Store" -%}
   {%- assign lab_line = "Une app d’iScript Lab" -%}
 {%- elsif lang_key == "vi" -%}
-  {%- comment -%} Vietnamese has the Learn Korean page only: no menu, and the footer leads to the English pages. {%- endcomment -%}
+  {%- comment -%}
+    Vietnamese has the Learn Korean page only: no menu, and the footer leads to the English pages.
+    No store button at the top either: the app has no Vietnamese, and the page says so before its button.
+  {%- endcomment -%}
   {%- assign single_page = true -%}
   {%- assign sfx = "-en" -%}
   {%- assign home_url = "/index-en/" -%}
@@ -93,10 +96,7 @@
   {%- assign nav_privacy = "Quyền riêng tư (tiếng Anh)" -%}
   {%- assign language_name = "Tiếng Việt" -%}
   {%- assign language_menu_label = "Ngôn ngữ" -%}
-  {%- assign store_label = "Tải về trên App Store" -%}
   {%- assign skip_label = "Chuyển đến nội dung" -%}
-  {%- assign store_url = "https://apps.apple.com/vn/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" -%}
-  {%- assign store_short = "App Store" -%}
 {%- elsif lang_key == "en" -%}
   {%- assign sfx = "-en" -%}
   {%- assign home_url = "/index-en/" -%}
@@ -264,7 +264,9 @@
             {% include language-links.html %}
           </div>
         </details>
+        {%- unless single_page %}
         <a class="button header-cta" href="{{ store_url }}" target="_blank" rel="noopener" aria-label="{{ store_label }}">{{ store_short }}</a>
+        {%- endunless %}
       </div>
     </div>
   </header>

@@ -55,7 +55,7 @@ ko_href: /
 <h2>4. 二つの会話</h2>
 <p>韓国で実際に出会う短い場面です。スピーカーをタップすると、文を一つずつ聞けます。</p>
 <h3>焼肉店で</h3>
-<p class="talk-summary">サムギョプサルの注文から焼き方、サンチュで包む食べ方、ポックンパまで</p>
+<p class="talk-summary">サムギョプサルの注文から焼き方、サムジャンをのせてサンチュで包む食べ方まで</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="삼겹살 이 인분 주세요." aria-label="聞く: 삼겹살 이 인분 주세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">삼겹살 이 인분 주세요.</p><p class="talk-roman">samgyeopsal i inbun juseyo.</p><p class="talk-tr">サムギョプサルを2人前ください。</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="고기는 저희가 구워 드릴게요." aria-label="聞く: 고기는 저희가 구워 드릴게요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">고기는 저희가 구워 드릴게요.</p><p class="talk-roman">gogineun jeohuiga guwo deurilgeyo.</p><p class="talk-tr">お肉はこちらでお焼きしますね。</p></div></li>
@@ -67,7 +67,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="마늘도 같이 구워 먹을까요?" aria-label="聞く: 마늘도 같이 구워 먹을까요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">마늘도 같이 구워 먹을까요?</p><p class="talk-roman">maneuldo gachi guwo meogeulkkayo?</p><p class="talk-tr">にんにくも一緒に焼いて食べましょうか？</p></div></li>
 </ol>
 <h3>コンビニで</h3>
-<p class="talk-summary">カップラーメンとおにぎり、一つ買うともう一つもらえるセール、会計</p>
+<p class="talk-summary">カップラーメンとおにぎり、一つ買うともう一つもらえるセール、お湯と電子レンジ</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="어서 오세요." aria-label="聞く: 어서 오세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">어서 오세요.</p><p class="talk-roman">eoseo oseyo.</p><p class="talk-tr">いらっしゃいませ。</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="컵라면은 어디에 있어요?" aria-label="聞く: 컵라면은 어디에 있어요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">컵라면은 어디에 있어요?</p><p class="talk-roman">keomnamyeoneun eodie isseoyo?</p><p class="talk-tr">カップラーメンはどこにありますか？</p></div></li>
