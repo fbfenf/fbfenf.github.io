@@ -6,7 +6,8 @@
 {%- endcomment -%}
 <script>
   (function () {
-    var KEY = 'iscript-site-language';
+    var PICKED = 'iscript-site-language';
+    var CLOSED = 'iscript-language-line-closed';
     var TEXT = {
       ko: ['이 페이지를 한국어로 보기', '닫기'],
       en: ['Read this page in English', 'Close'],
@@ -15,36 +16,46 @@
       'zh-Hant': ['閱讀本頁的簡體中文版', '關閉'],
       'pt-BR': ['Ler esta página em português', 'Fechar'],
       es: ['Leer esta página en español', 'Cerrar'],
-      fr: ['Lire cette page en français', 'Fermer']
+      fr: ['Lire cette page en français', 'Fermer'],
+      vi: ['Xem trang này bằng tiếng Việt', 'Đóng']
     };
     var hint = document.getElementById('language-hint');
     var links = document.querySelectorAll('.language-menu a');
     if (!hint || !links.length) return;
 
-    // A language chosen in the menu, or the page's own when the line is closed.
-    var read = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
-    var save = function (key) { try { localStorage.setItem(KEY, key); } catch (e) { /* asked again next time */ } };
+    // Two things are remembered, apart: the language picked in the menu, which the reader can
+    // read, and the languages of the pages where the line was closed, which only stay quiet.
+    var read = function (name) { try { return localStorage.getItem(name); } catch (e) { return null; } };
+    var save = function (name, value) { try { localStorage.setItem(name, value); } catch (e) { /* asked again next time */ } };
     links.forEach(function (link) {
-      link.addEventListener('click', function () { save(link.lang); });
+      link.addEventListener('click', function () { save(PICKED, link.lang); });
     });
 
+    var here = document.documentElement.lang;
+    var closedPages = function () { return (read(CLOSED) || '').split(' ').filter(Boolean); };
+    var isClosed = function () { return closedPages().indexOf(here) !== -1; };
+    if (isClosed()) return;
+
+    var linkTo = function (key) {
+      return Array.prototype.filter.call(links, function (link) { return link.lang === key; })[0];
+    };
+    // The language of ours a browser's language is served by, if this page exists in it.
     var pageOf = function (tag) {
       var primary = String(tag).toLowerCase().split('-')[0];
-      if (primary === 'pt') return 'pt-BR';
-      return TEXT[primary] ? primary : null;
+      var key = primary === 'pt' ? 'pt-BR' : primary;
+      return TEXT[key] && linkTo(key) ? key : null;
     };
-    var here = document.documentElement.lang;
-    var tags = [read()].concat(navigator.languages || [navigator.language]).filter(Boolean);
+    var tags = [read(PICKED)].concat(navigator.languages || [navigator.language]).filter(Boolean);
     var known = tags.filter(pageOf);
     if (known.some(function (tag) { return pageOf(tag) === here; })) return;
 
     var tag = known[0] || 'en';
     var target = pageOf(tag);
-    var menuLink = Array.prototype.filter.call(links, function (link) { return link.lang === target; })[0];
+    var menuLink = linkTo(target);
     if (target === here || !menuLink || menuLink.hasAttribute('data-other-page')) return;
 
     // The Chinese pages are in simplified characters: readers of traditional ones are told so.
-    var written = target === 'zh' && /hant|-tw|-hk|-mo/i.test(tag) ? 'zh-Hant' : target;
+    var written = target === 'zh' && /^zh-(hant|tw|hk|mo)/i.test(tag) ? 'zh-Hant' : target;
     var link = document.createElement('a');
     link.href = menuLink.href;
     link.textContent = TEXT[written][0];
@@ -53,12 +64,16 @@
     close.setAttribute('aria-label', TEXT[written][1]);
     close.innerHTML = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 3l10 10M13 3 3 13"/></svg>';
     close.addEventListener('click', function () {
-      save(here);
+      save(CLOSED, closedPages().concat(here).join(' '));
       hint.hidden = true;
     });
     hint.lang = written;
     hint.appendChild(link);
     hint.appendChild(close);
     hint.hidden = false;
+    // Going back can bring this page up as it was before the line was closed on another one.
+    window.addEventListener('pageshow', function (event) {
+      if (event.persisted && isClosed()) hint.hidden = true;
+    });
   }());
 </script>
