@@ -102,6 +102,10 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 
 .language-hint[hidden] { display: none; }
 
+// The fonts of the page may hold only part of these characters; the device's own has them all.
+.language-hint:lang(ja),
+.language-hint:lang(zh) { font-family: system-ui, sans-serif; }
+
 .language-hint a {
   display: inline-flex;
   align-items: center;
@@ -783,6 +787,9 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   .language-name, .language-arrow { display: none; }
   .language-switcher summary { justify-content: center; width: 44px; height: 44px; padding: 0; color: var(--ink); }
   .language-globe { width: 20px; height: 20px; }
+  // The icon, not its tap area, lines up with the edge of the text below.
+  .language-switcher { margin-right: -12px; }
+  .language-menu { right: 12px; }
   .wordmark { height: 31px; }
 
   .hero { padding-top: 44px; }
