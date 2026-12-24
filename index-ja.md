@@ -10,7 +10,7 @@ page_id: home
 <section class="hero">
   <div class="site-shell hero-grid">
     <div class="hero-copy">
-      <h1>覚えた一文が、<br>自分の言葉になる。</h1>
+      <h1>覚えた一文が、<br>自分の言葉に。</h1>
       <p class="lead">韓国語の会話を一文ずつ聞いて、声に出し、忘れかけた頃にもう一度復習します。iScriptは、スクリプトで外国語を学ぶiPhoneアプリです。韓国語のほか、英語・中国語・ポルトガル語・スペイン語・フランス語も学べます。</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/jp/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">App Storeからダウンロード</a>
@@ -83,7 +83,7 @@ page_id: home
       <img src="/assets/img/shots/ja/practice.webp" alt="iScriptの話す練習の画面" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>声に出したら、<br>正しく言えたかをすぐに確認。</h2>
+      <h2>正しく言えたか、<br>声に出してすぐ確認。</h2>
       <p>文をまねして話すと、どのくらい合っていたかが表示されます。「書き取り」「思い出す」「穴埋め」の練習も、同じ画面でできます。</p>
       <p class="note">スクリプトと学習記録は、お使いのiPhoneにだけ保存されます。</p>
     </div>

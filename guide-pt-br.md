@@ -76,7 +76,7 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
       <dt>No dia a dia</dt>
       <dd>Uma lição por dia. Depois das quatro, algumas frases por dia, com a romanização embaixo. Desligue a romanização quando conseguir ler sem ela.</dd>
     </dl>
-    <p class="way-link"><a href="/korean-pt-br/">Experimente ler hangul na web</a></p>
+    <p class="way-link"><a href="/korean-pt-br/">Experimente ler hangul no navegador</a></p>
   </article>
   <article class="way">
     <h3>Uma cena de uma série ou de um filme que você ama</h3>

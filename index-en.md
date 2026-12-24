@@ -18,7 +18,7 @@ page_id: home
       </div>
       <ul class="facts">
         <li>Free</li>
-        <li>No account</li>
+        <li>No sign-up</li>
         <li>iPhone · iPad</li>
         <li>Korean · English · Japanese · Chinese · Portuguese · Spanish · French</li>
       </ul>
@@ -70,7 +70,7 @@ page_id: home
       <img src="/assets/img/shots/en/explain.webp" alt="An explanation of a sentence: its words and grammar" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>Stuck on a sentence?<br>The explanation is right there.</h2>
+      <h2>Stuck on a sentence?<br>Help is right there.</h2>
       <p>See what the words mean, how the grammar works, and when people say it. Words you save from an explanation go into your word list.</p>
       <p class="note">How AI explanations work depends on your device. <a href="/api-en/">See AI setup</a></p>
     </div>
@@ -83,7 +83,7 @@ page_id: home
       <img src="/assets/img/shots/en/practice.webp" alt="Speaking practice in iScript" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>Say it out loud<br>and see how close you get.</h2>
+      <h2>Say it out loud.<br>See how close you get.</h2>
       <p>Repeat a sentence and the app shows you how much of it you got right. Dictation, recall and fill-in-the-blank practice are in the same place.</p>
       <p class="note">Your scripts and study history stay on your iPhone.</p>
     </div>

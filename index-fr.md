@@ -18,7 +18,7 @@ page_id: home
       </div>
       <ul class="facts">
         <li>Gratuit</li>
-        <li>Sans compte</li>
+        <li>Sans inscription</li>
         <li>iPhone · iPad</li>
         <li>Coréen · anglais · japonais · chinois · portugais · espagnol · français</li>
       </ul>

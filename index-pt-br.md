@@ -59,7 +59,7 @@ page_id: home
       <h2>Começando no coreano?<br>Comece pelas letras.</h2>
       <p>Quatro lições curtas ensinam o hangul pelo som: toque em cada letra para ouvir e depois escolha a letra que você ouviu. Até você conseguir ler sozinho, dá para mostrar a romanização embaixo de cada frase em coreano.</p>
       <p>Dez roteiros acompanham momentos do dia a dia na Coreia, do churrasco coreano e da loja de conveniência ao karaokê e a um passeio de hanbok no palácio. Cada frase já vem com uma explicação pronta para ler.</p>
-      <p><a class="text-link" href="/korean-pt-br/">Experimente ler hangul na web</a></p>
+      <p><a class="text-link" href="/korean-pt-br/">Experimente ler hangul no navegador</a></p>
     </div>
   </div>
 </section>
