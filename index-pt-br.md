@@ -18,7 +18,7 @@ page_id: home
       </div>
       <ul class="facts">
         <li>Gratuito</li>
-        <li>Sem conta</li>
+        <li>Sem cadastro</li>
         <li>iPhone · iPad</li>
         <li>Coreano · Inglês · Japonês · Chinês · Português · Espanhol · Francês</li>
       </ul>
@@ -40,7 +40,7 @@ page_id: home
     <div class="step">
       <span class="num">02</span>
       <h3>Ouça e fale</h3>
-      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e lembre a frase sem olhar o texto.</p>
+      <p>Uma frase por vez: ouça, repita, escreva o que ouviu e diga de memória, sem olhar o texto.</p>
     </div>
     <div class="step">
       <span class="num">03</span>
@@ -71,7 +71,7 @@ page_id: home
     </figure>
     <div>
       <h2>A frase que você não entende<br>é explicada ali mesmo.</h2>
-      <p>O significado das palavras, a gramática e as situações em que a frase é usada. As palavras que você escolhe em uma explicação ficam salvas no vocabulário.</p>
+      <p>O app mostra o significado das palavras, a gramática e as situações em que a frase é usada. As palavras que você escolhe em uma explicação ficam salvas no vocabulário.</p>
       <p class="note">A forma de usar as explicações com IA depende do dispositivo. <a href="/api-pt-br/">Configuração de IA</a></p>
     </div>
   </div>
@@ -84,7 +84,7 @@ page_id: home
     </figure>
     <div>
       <h2>Fale em voz alta<br>e confira na hora.</h2>
-      <p>Repita uma frase e o app mostra o quanto você acertou. As práticas de ditado, de lembrar a frase e de preencher lacunas ficam no mesmo lugar.</p>
+      <p>Repita uma frase e o app mostra o quanto você acertou. Os exercícios de ditado, de memória e de lacunas ficam no mesmo lugar.</p>
       <p class="note">Seus roteiros e seu histórico de estudo ficam salvos apenas no seu iPhone.</p>
     </div>
   </div>
@@ -96,7 +96,7 @@ page_id: home
     <div class="ways-grid">
       <div class="way">
         <h3>Uma cena de uma série ou de um filme que você ama</h3>
-        <p>Importe um arquivo de legendas que você tenha, e as falas são divididas em frases. Escolha umas cinco falas de uma cena, ouça, repita em voz alta e depois assista à cena de novo.</p>
+        <p>Importe um arquivo de legendas que você tenha, e o app divide as falas em frases. Escolha umas cinco falas de uma cena, ouça, repita em voz alta e depois assista à cena de novo.</p>
       </div>
       <div class="way">
         <h3>Começando pelo hangul</h3>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Pacotes de frases essenciais para viagens
-description: Baixe 86 frases práticas em coreano para visitantes e frases essenciais em inglês, japonês e chinês para viajantes coreanos.
+description: Baixe 86 frases práticas em coreano para quem vai visitar a Coreia e frases essenciais em inglês, japonês e chinês para viajantes coreanos.
 permalink: /resources-pt-br/
 locale: pt_BR
 page_id: resources
@@ -29,7 +29,7 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">Crie seu próprio roteiro</p>
     <h2 id="video-guide-title">Transforme legendas da Netflix ou do YouTube em um roteiro de estudo para o iScript.</h2>
-    <p>Este vídeo curto (em coreano) mostra como preparar legendas de um conteúdo de que você gosta para uma prática focada. Se você já tem um arquivo de legendas (srt), pode importá-lo direto: na Biblioteca, toque em + e escolha “Importar de um arquivo”.</p>
+    <p>Este vídeo curto (em coreano) mostra como transformar em material de estudo as legendas de uma série ou de um vídeo de que você gosta. Se você já tem um arquivo de legendas (srt), pode importá-lo direto: na Biblioteca, toque em + e escolha “Importar de um arquivo”.</p>
   </div>
   <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Assistir no YouTube, em uma nova aba, ao guia em vídeo para criar roteiros">Assistir ao guia em vídeo</a>
 </aside>
@@ -37,7 +37,7 @@ page_id: resources
 <section class="resource-collection" aria-labelledby="korea-trip-title">
   <div class="resource-section-heading">
     <h2 id="korea-trip-title">Coreano para sua viagem à Coreia</h2>
-    <p>Estude primeiro a frase em coreano e depois confira o significado em inglês, japonês, chinês simplificado, espanhol ou francês. Para estudar com tradução em português, use os roteiros incluídos do app.</p>
+    <p>Estude primeiro a frase em coreano e depois confira o significado em inglês, japonês, chinês simplificado, espanhol ou francês. Para estudar com tradução em português, use os roteiros incluídos no app.</p>
   </div>
   <div class="resource-grid">
     <article class="resource-card is-featured">
@@ -77,7 +77,7 @@ page_id: resources
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="Situações de viagem incluídas">
-    <li>Comunicação básica (frases 1–10)</li><li>Aeroporto e chegada (11–20)</li><li>Transporte e direções (21–34)</li><li>Hospedagem (35–44)</li><li>Restaurantes e cafés (45–60)</li><li>Compras e pagamentos (61–70)</li><li>Passeios (71–76)</li><li>Itens perdidos e emergências (77–86)</li>
+    <li>Comunicação básica (frases 1–10)</li><li>Aeroporto e chegada (11–20)</li><li>Transporte e direções (21–34)</li><li>Hospedagem (35–44)</li><li>Restaurantes e cafés (45–60)</li><li>Compras e pagamentos (61–70)</li><li>Passeios (71–76)</li><li>Objetos perdidos e emergências (77–86)</li>
   </ul>
 </section>
 
@@ -90,7 +90,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">Inglês → Coreano</span></div>
       <h3>Inglês essencial para viagens</h3>
-      <p>Inglês natural para chegada, pedidos em hotéis e restaurantes, pagamentos e situações em que você precisa de ajuda.</p>
+      <p>Inglês natural para a chegada, os pedidos em hotéis e restaurantes, os pagamentos e as situações em que você precisa de ajuda.</p>
       <ul class="resource-meta"><li>86 frases</li><li>Iniciante</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>Baixar pacote em Excel</a>
     </article>
@@ -119,7 +119,7 @@ page_id: resources
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>Polícia</span></div>
     <div class="resource-safety-item"><strong>119</strong><span>Bombeiros e ambulância</span></div>
-    <div class="resource-safety-item"><strong>1330</strong><span>Informações turísticas e interpretação</span></div>
+    <div class="resource-safety-item"><strong>1330</strong><span>Informações turísticas e intérprete</span></div>
   </div>
 </section>
 

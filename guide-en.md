@@ -7,27 +7,27 @@ locale: en_US
 page_id: guide
 ---
 
-> A sentence becomes yours once your mouth remembers it. Three to five sentences a day, fifteen minutes.
+> A sentence is really yours once you can say it without thinking. All it takes is three to five sentences, fifteen minutes a day.
 
 ## Before you start: add a script
 
 In the **Library** tab, tap **+**. There are three ways to add a script:
 
-- **Choose a built-in script**: nothing ready yet? Start with one of the 20 scripts that come with the app.
+- **Choose a built-in script**: if you don’t have anything ready, start with one of the 20 scripts that come with the app.
 - **Paste text**: paste something you copied or wrote. The app splits it into sentences.
 - **Import from a file**: pick an Excel, CSV, plain-text or subtitle (srt) file.
 
-If some sentences have no translation, you can have the missing ones filled in before you import.
+If any translations are missing, the app can fill them in before you import.
 
 ## 1. Listen to today’s sentences first
 
-Listen to today’s three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen reads on from the sentence you chose. Just catch what is going on and how it is said.
+Listen to today’s three to five sentences three times in a row without looking at the text. The play button at the bottom of the script screen starts with the sentence you’ve selected and keeps going. Don’t worry about the details yet: just get the gist and the tone.
 
 ## 2. Learn one sentence at a time
 
 1. Tap a sentence to open it. Its translation and buttons appear.
 2. If something is unclear, check the words and the grammar in **Explain**.
-3. Listen to that one sentence with the speaker button next to it, and repeat it about ten times, until you can say it at the same speed.
+3. Tap the speaker button next to the sentence to hear just that one, and repeat it about ten times, until you can say it at the same speed.
 4. In **Practice**, use Speak to see how much of it you got right. Dictation, Recall and Blanks let you go over it once more.
 5. When it comes out naturally, tap **Done** and move on to the next sentence.
 
@@ -35,7 +35,7 @@ Listen to today’s three to five sentences three times in a row without looking
 
 Say the three to five sentences in a row without looking. Reopen only the ones you get stuck on.
 
-A sentence you marked Done comes back in the review on the **Today** tab when you’re about to forget it. Do only what is due that day.
+Sentences you’ve marked Done come back for review on the **Today** tab when you’re about to forget them. You only need to do the ones due that day.
 
 ## Today’s 15 minutes
 
@@ -48,7 +48,7 @@ A sentence you marked Done comes back in the review on the **Today** tab when yo
 
 ## If you want to do more
 
-Ten sentences in one go is too many: you stop paying attention to the later ones. Work in sets of five.
+Ten sentences at once is too many: it’s hard to stay focused on the later ones. Work in sets of five.
 
 1. Finish the first set (sentences 1 to 5).
 2. Take a short break, then do the second set (6 to 10) the same way.
@@ -77,7 +77,7 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
       <dt>Each day</dt>
       <dd>One lesson a day. After the fourth, a few sentences a day with romanization under them. Turn romanization off once you can read without it.</dd>
     </dl>
-    <p class="way-link"><a href="/korean-en/">Try reading Hangul on the web</a></p>
+    <p class="way-link"><a href="/korean-en/">Try reading Hangul in your browser</a></p>
   </article>
   <article class="way">
     <h3>A scene from a drama or movie you love</h3>
@@ -85,7 +85,7 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
       <dt>What you add</dt>
       <dd>A subtitle file (srt) you have, or the lines of a scene you typed out yourself. Missing translations can be filled in before importing. For your own study only.</dd>
       <dt>Each day</dt>
-      <dd>About five lines from one scene. Listen, repeat, and check the expressions you don’t know in Explain. Then watch the scene again. In the app, the lines are read by your iPhone’s voice, not the actors’.</dd>
+      <dd>About five lines from one scene. Listen, repeat, and use Explain for any expressions you don’t know. Then watch the scene again. In the app, you’ll hear the lines in your iPhone’s voice, not the actors’ voices.</dd>
     </dl>
     <p class="way-link"><a href="/resources-en/#video-guide-title">How to make a script from subtitles (short video, in Korean)</a></p>
   </article>
@@ -99,12 +99,12 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
     </dl>
   </article>
   <article class="way">
-    <h3>A presentation, an interview, a self-introduction</h3>
+    <h3>Presentations, interviews and introductions</h3>
     <dl class="way-facts">
       <dt>What you add</dt>
       <dd>The script you wrote yourself. Fill in the translations when you import it, so you can use Recall.</dd>
       <dt>Each day</dt>
-      <dd>Use Speak to see how much of each sentence you got right and which ones trip you up. Then say them in Recall, from the meaning alone.</dd>
+      <dd>Use Speak to see how much of each sentence you got right and which ones trip you up. Then switch to Recall and say them with only the translation to go by.</dd>
     </dl>
   </article>
   <article class="way">
@@ -113,12 +113,12 @@ Ten sentences in one go is too many: you stop paying attention to the later ones
       <dt>What you add</dt>
       <dd>One Excel file: the sentences to learn in Column A, their translations in Column B.</dd>
       <dt>Each day</dt>
-      <dd>Send the file to your students or partner by email or in a messaging app. Everyone saves it to the Files app, then imports it: in the Library, tap + and choose “Import from a file”. Agree on the day’s sentences and you’re all studying the same ones. Each person’s progress stays on their own device.</dd>
+      <dd>Send the file to your students or partner by email or in a messaging app. Everyone saves it to the Files app, then imports it: in the Library, tap + and choose “Import from a file.” Agree on the day’s sentences, and you’ll all be studying the same ones. Each person’s progress stays on their own device.</dd>
     </dl>
     <p class="way-link"><a href="/resources-en/#format-title">How to make the file</a></p>
   </article>
   <article class="way">
-    <h3>On your commute, by ear</h3>
+    <h3>Just listening on your commute</h3>
     <dl class="way-facts">
       <dt>What you add</dt>
       <dd>Nothing new. Use a script you’re already studying.</dd>

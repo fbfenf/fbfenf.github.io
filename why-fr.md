@@ -29,6 +29,6 @@ Depuis le début, iScript est une app pour apprendre des langues à partir de sc
 
 - Une app entièrement gratuite, financée par la publicité.
 - Pas de compte. Vos scripts et votre progression sont enregistrés uniquement sur votre appareil. ([Politique de confidentialité](/privacy-fr/))
-- Ni paroles de chansons ni répliques de séries dans l’app ou dans sa promotion. Les scripts inclus sont écrits spécialement pour l’app.
+- Les scripts inclus ont été écrits spécialement pour l’app. Vous n’y trouverez ni paroles de chansons ni répliques de séries, et nous n’en utilisons pas non plus dans notre communication.
 
 iScript est conçu par iScript Lab. Pour une suggestion ou une proposition de collaboration, écrivez à [hello@iscript.dev](mailto:hello@iscript.dev).

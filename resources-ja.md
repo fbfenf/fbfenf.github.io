@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 旅行で使える必須フレーズ集
-description: 韓国を旅行する人と海外旅行を準備する韓国人のための、実用的な86フレーズを、無料のExcelスクリプトとしてダウンロードできます。
+description: 韓国を旅行する人と、海外を旅行する韓国人のための実用フレーズ集です。86フレーズ入りのExcelファイルを、無料でダウンロードできます。
 permalink: /resources-ja/
 locale: ja_JP
 page_id: resources
@@ -9,7 +9,7 @@ page_id: resources
 
 <section class="resource-intro">
   <div class="resource-intro-copy">
-    <p class="eyebrow">無料 iScript スクリプト</p>
+    <p class="eyebrow">iScript用の無料スクリプト</p>
     <h2>旅先で本当に使うフレーズだけを集めました。</h2>
     <p>空港到着から移動、ホテル、食事、買い物、緊急時まで。短く丁寧な表現を実際の旅行の流れに沿って学べます。</p>
     <div class="resource-stats" aria-label="スクリプトの内容">
@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="使い方">
-    <div class="resource-step"><b>1</b><div><strong>自分に合うスクリプトをダウンロード</strong><span>学ぶ言語と訳の言語の向きを確認します。Excelアプリは不要です。iPhoneでは、「ファイル」アプリの「ダウンロード」フォルダに保存されます。</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>自分に合うスクリプトをダウンロード</strong><span>学ぶ言語と訳の言語を確認します。Excelアプリは不要です。iPhoneでは、「ファイル」アプリの「ダウンロード」フォルダに保存されます。</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>iScriptに読み込む</strong><span>ライブラリで＋をタップし、「ファイルから読み込む」でダウンロードしたファイルを選びます。</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>シーン別に繰り返し学習</strong><span>解説、練習、復習で、一つひとつのフレーズを自分のものにします。</span></div></div>
   </div>
@@ -45,35 +45,35 @@ page_id: resources
       <h3>英語話者向け旅行韓国語</h3>
       <p>韓国でそのまま話したり見せたりできる丁寧な韓国語と、自然な英訳を収録しました。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_english.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_english.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card is-featured">
       <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">韓国語 → 日本語</span></div>
       <h3>日本語話者向け旅行韓国語</h3>
       <p>旅行中に必要な韓国語の敬語表現を、わかりやすい日本語訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_japanese.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_japanese.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">韓国語 → 中国語</span></div>
       <h3>中国語話者向け旅行韓国語</h3>
       <p>空港、交通、食事、買い物でよく使う韓国語を簡体字中国語の訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_chinese.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Español</span><span class="resource-direction">韓国語 → スペイン語</span></div>
       <h3>スペイン語話者向け旅行韓国語</h3>
       <p>移動、食事、困ったときに使う韓国語を、中南米で使われるスペイン語の訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_spanish.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">Français</span><span class="resource-direction">韓国語 → フランス語</span></div>
       <h3>フランス語話者向け旅行韓国語</h3>
       <p>宿泊、レストラン、買い物、観光で使う韓国語を、フランス語訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/korea_travel_korean_french.xlsx" download>Excelファイルをダウンロード</a>
     </article>
   </div>
   <ul class="resource-scenarios" aria-label="収録されている旅行シーン">
@@ -92,21 +92,21 @@ page_id: resources
       <h3>旅行英語 必須フレーズ</h3>
       <p>入国、ホテルでの依頼、食事、支払い、助けを求める場面で使える自然な英語です。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">日本語</span><span class="resource-direction">日本語 → 韓国語</span></div>
       <h3>旅行日本語 必須フレーズ</h3>
       <p>旅先で丁寧に質問や依頼ができるよう、よく使う表現を韓国語訳と一緒にまとめました。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_japanese_korean.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/travel_japanese_korean.xlsx" download>Excelファイルをダウンロード</a>
     </article>
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">简体中文</span><span class="resource-direction">中国語 → 韓国語</span></div>
       <h3>旅行中国語 必須フレーズ</h3>
       <p>移動、注文、支払い、緊急時に使える簡体字中国語を韓国語訳と一緒に学べます。</p>
       <ul class="resource-meta"><li>86フレーズ</li><li>初級</li><li>Excel</li></ul>
-      <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Excelスクリプトをダウンロード</a>
+      <a class="resource-download" href="/assets/files/samples/travel_chinese_korean.xlsx" download>Excelファイルをダウンロード</a>
     </article>
   </div>
 </section>
@@ -114,7 +114,7 @@ page_id: resources
 <section class="resource-safety" aria-labelledby="safety-title">
   <div>
     <h2 id="safety-title">韓国旅行中に助けが必要なとき</h2>
-    <p>生命や財産に危険がある場合は、まず112または119へ連絡してください。韓国観光公社の1330では、観光案内と通訳サポートを利用できます。<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">公式の安全案内を見る</a></p>
+    <p>生命や財産に危険がある場合は、まず112または119へ連絡してください。韓国観光公社の1330では、観光案内と通訳サポートを利用できます。<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248145" target="_blank" rel="noopener">公式の安全情報を見る</a></p>
   </div>
   <div class="resource-safety-list">
     <div class="resource-safety-item"><strong>112</strong><span>警察</span></div>
@@ -124,8 +124,8 @@ page_id: resources
 </section>
 
 <section class="resource-format" aria-labelledby="format-title">
-  <h2 id="format-title">自分のiScriptスクリプトも同じ形式で作れます</h2>
-  <p>A列に学ぶ文、B列に自分が理解できる言語の訳を入力し、Excelブックとして保存してください。</p>
+  <h2 id="format-title">自分用のスクリプトも同じ形式で作れます</h2>
+  <p>A列に学ぶ文、B列にその訳を入力し、Excelブックとして保存してください。</p>
   <table>
     <thead><tr><th>A列 · 学ぶ文</th><th>B列 · 訳</th></tr></thead>
     <tbody><tr><td>사진을 찍어 주실 수 있나요?</td><td>写真を撮っていただけますか？</td></tr><tr><td>화장실은 어디예요?</td><td>トイレはどこですか？</td></tr></tbody>

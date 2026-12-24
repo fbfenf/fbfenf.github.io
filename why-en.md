@@ -16,19 +16,19 @@ All over the world, more and more people are starting to learn Korean because of
 
 So iScript does two things.
 
-- **It lowers the barrier to entry.** Four short lessons that teach Hangul by sound, and romanization under Korean sentences.
-- **It lets you learn what you want to say.** Conversations from situations you’ll actually run into in Korea, such as a Korean BBQ restaurant, a convenience store or a concert, and the sentences you choose yourself.
+- **It makes it easier to start.** Four short lessons teach you the Hangul letters and their sounds, and you can see romanization under Korean sentences.
+- **It lets you learn what you want to say.** The app comes with conversations set in places you’ll actually go in Korea, such as a Korean BBQ restaurant, a convenience store or a concert, and you can add sentences of your own.
 
-The goal is to be the tool that makes Korean easiest to start and easiest to keep going with, and, in a small way, to help Hangul and Korean reach more people around the world.
+The goal is to make Korean as easy as possible to start and to stick with. In a small way, we also hope to help Hangul and the Korean language reach more people around the world.
 
 ## Still an app for many languages
 
-From the start, iScript has been an app for learning languages from scripts, and it will stay one. It remains the same tool for people learning English, Japanese, Chinese, Portuguese, Spanish and French, and new features work in all seven languages, Korean included.
+From the start, iScript has been an app for learning languages from scripts, and it will stay one. It works just as well for people learning English, Japanese, Chinese, Portuguese, Spanish or French, and new features are built to work in all seven languages, Korean included.
 
 ## Promises we keep
 
 - Completely free, supported by ads.
-- No account. Your scripts and study records are stored only on your device. ([Privacy policy](/privacy-en/))
-- No song lyrics or drama lines in the app or its promotion. The built-in scripts are written from scratch.
+- No account. Your scripts and study history are stored only on your device. ([Privacy policy](/privacy-en/))
+- Original scripts. Every script that comes with the app was written for iScript, and we don’t use song lyrics or lines from TV dramas in the app or to promote it.
 
-iScript is made by iScript Lab. For suggestions or collaboration, write to [hello@iscript.dev](mailto:hello@iscript.dev).
+iScript is made by iScript Lab. If you have a suggestion or would like to work with us, write to [hello@iscript.dev](mailto:hello@iscript.dev).

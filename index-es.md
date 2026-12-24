@@ -10,7 +10,7 @@ page_id: home
 <section class="hero">
   <div class="site-shell hero-grid">
     <div class="hero-copy">
-      <h1>Las frases que aprendes <br>se vuelven tus palabras.</h1>
+      <h1>Las frases que aprendes <br>se vuelven tuyas.</h1>
       <p class="lead">Escucha una conversación en coreano, repítela en voz alta y repasa cada frase justo antes de que se te olvide. iScript es una app de iPhone para aprender coreano y otros seis idiomas con guiones.</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/mx/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">Descargar en el App Store</a>
@@ -40,7 +40,7 @@ page_id: home
     <div class="step">
       <span class="num">02</span>
       <h3>Escucha y habla</h3>
-      <p>Una frase a la vez: escúchala, dila en voz alta, escríbela y recuérdala con el texto oculto.</p>
+      <p>Una frase a la vez: escúchala, dila en voz alta, escríbela y trata de recordarla sin ver el texto.</p>
     </div>
     <div class="step">
       <span class="num">03</span>
@@ -57,9 +57,9 @@ page_id: home
     </figure>
     <div>
       <h2>¿Empiezas con el coreano?<br>Comienza por las letras.</h2>
-      <p>Cuatro lecciones cortas te enseñan el hangul a partir de sus sonidos: tocas cada letra para oírla y después escuchas y eliges la letra que oíste. Hasta que logres leer sin ayuda, puedes mostrar la romanización debajo de cada frase en coreano.</p>
-      <p>Diez guiones recorren momentos de la vida diaria en Corea, desde la parrilla coreana y la tienda de conveniencia hasta el karaoke y una visita al palacio en hanbok. Cada frase viene con su explicación, lista para leer.</p>
-      <p><a class="text-link" href="/korean-es/">Intenta leer hangul en la web</a></p>
+      <p>Cuatro lecciones cortas te enseñan el hangul a partir de sus sonidos: primero tocas cada letra para oírla; después escuchas un sonido y eliges la letra correcta. Hasta que logres leer sin ayuda, puedes ver la romanización (la pronunciación en letras latinas) debajo de cada frase en coreano.</p>
+      <p>Diez guiones recorren momentos de la vida diaria en Corea, desde la parrilla coreana y la tienda de conveniencia hasta el karaoke y un paseo en hanbok (el traje tradicional) por un palacio. Cada frase viene con su explicación, lista para leer.</p>
+      <p><a class="text-link" href="/korean-es/">Empieza a leer hangul en tu navegador</a></p>
     </div>
   </div>
 </section>
@@ -70,8 +70,8 @@ page_id: home
       <img src="/assets/img/shots/es/explain.webp" alt="La explicación de una frase: sus palabras y su gramática" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>La frase que no entiendes<br>se explica ahí mismo.</h2>
-      <p>El significado de las palabras, la gramática y las situaciones en que se dice. Las palabras que eliges en una explicación se guardan en tu vocabulario.</p>
+      <h2>¿No entiendes una frase?<br>Ahí mismo tienes la explicación.</h2>
+      <p>Cada explicación incluye el significado de las palabras, la gramática y las situaciones en que se usa la frase. Las palabras que eliges en una explicación se guardan en tu vocabulario.</p>
       <p class="note">Las explicaciones con IA funcionan de manera distinta según el dispositivo. <a href="/api-es/">Configurar la IA</a></p>
     </div>
   </div>
@@ -84,7 +84,7 @@ page_id: home
     </figure>
     <div>
       <h2>Dilo en voz alta<br>y mira qué tan cerca estuviste.</h2>
-      <p>Repite una frase y la app te muestra cuánto coincidió con la original. En el mismo lugar puedes practicar el dictado, recordar la frase y completar los espacios en blanco.</p>
+      <p>Repite una frase y la app te muestra cuánto coincide lo que dijiste con la original. En la misma pantalla también puedes hacer un dictado, decir la frase de memoria o completar espacios en blanco.</p>
       <p class="note">Tus guiones y tu historial de estudio se quedan en tu iPhone.</p>
     </div>
   </div>

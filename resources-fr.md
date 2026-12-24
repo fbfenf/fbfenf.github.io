@@ -19,7 +19,7 @@ page_id: resources
     </div>
   </div>
   <div class="resource-steps" aria-label="Comment utiliser les fichiers">
-    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez quelle langue vous apprenez et laquelle sert de traduction. Pas besoin d’Excel. Sur iPhone, le fichier est enregistré dans le dossier Téléchargements de l’app Fichiers.</span></div></div>
+    <div class="resource-step"><b>1</b><div><strong>Téléchargez votre liste</strong><span>Vérifiez la langue à apprendre et la langue de traduction. Pas besoin d’Excel. Sur iPhone, le fichier est enregistré dans le dossier Téléchargements de l’app Fichiers.</span></div></div>
     <div class="resource-step"><b>2</b><div><strong>Importez-la dans iScript</strong><span>Dans l’onglet Bibliothèque, touchez +, choisissez « Importer depuis un fichier », puis sélectionnez le fichier téléchargé.</span></div></div>
     <div class="resource-step"><b>3</b><div><strong>Travaillez situation par situation</strong><span>Avec les explications, les exercices et la révision, appropriez-vous chaque phrase.</span></div></div>
   </div>
@@ -29,7 +29,7 @@ page_id: resources
   <div>
     <p class="resource-video-kicker">Créez votre propre script</p>
     <h2 id="video-guide-title">Transformez des sous-titres Netflix ou YouTube en script à étudier dans iScript.</h2>
-    <p>Cette courte vidéo (en coréen) vous montre comment préparer les sous-titres d’une série ou d’une émission que vous aimez pour les travailler de près. Si vous avez déjà un fichier de sous-titres (srt), vous pouvez l’importer tel quel : dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ».</p>
+    <p>Cette courte vidéo (en coréen) vous montre comment préparer les sous-titres d’une série ou d’une émission que vous aimez, pour les étudier de près. Si vous avez déjà un fichier de sous-titres (srt), vous pouvez l’importer tel quel : dans l’onglet Bibliothèque, touchez + et choisissez « Importer depuis un fichier ».</p>
   </div>
   <a class="button resource-video-link" href="https://youtu.be/3XBsYnaatcw" target="_blank" rel="noopener" aria-label="Regarder sur YouTube, dans un nouvel onglet, le tutoriel vidéo pour créer votre propre script">Regarder le tutoriel</a>
 </aside>
@@ -90,7 +90,7 @@ page_id: resources
     <article class="resource-card">
       <div class="resource-card-top"><span class="resource-language">English</span><span class="resource-direction">Anglais → coréen</span></div>
       <h3>L’anglais indispensable en voyage</h3>
-      <p>Un anglais naturel pour l’arrivée, les demandes à l’hôtel, les commandes au restaurant, les paiements et les demandes d’aide à l’étranger.</p>
+      <p>Un anglais naturel pour l’arrivée, l’hôtel, les commandes au restaurant, les paiements et les demandes d’aide à l’étranger.</p>
       <ul class="resource-meta"><li>86 phrases</li><li>Débutant</li><li>Excel</li></ul>
       <a class="resource-download" href="/assets/files/samples/travel_english_korean.xlsx" download>Télécharger le fichier Excel</a>
     </article>

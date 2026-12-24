@@ -11,7 +11,7 @@ ko_href: /
 
 <p class="voice-note">El sonido viene de la voz en coreano de tu navegador. Si no oyes nada, agrega una voz en coreano en la configuración de tu dispositivo o prueba con otro navegador.</p>
 <h2>1. Las diez vocales básicas</h2>
-<p>El hangul es un alfabeto: cada bloque está formado por letras. Empieza por las vocales. Toca una para oírla.</p>
+<p>El hangul es un alfabeto: cada sílaba se escribe como un bloque de letras. Empieza por las vocales. Toca una para oírla.</p>
 <p>ㅓ (eo) y ㅡ (eu) no existen en español. Aunque se escriban con dos letras latinas, cada una es un solo sonido: ㅓ se parece a una o abierta y ㅡ a una u, ambas sin redondear los labios.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Escuchar: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>

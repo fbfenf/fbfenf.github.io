@@ -7,7 +7,7 @@ locale: fr_FR
 page_id: guide
 ---
 
-> Une phrase devient la vôtre quand votre bouche s’en souvient. Trois à cinq phrases par jour, quinze minutes.
+> Une phrase devient la vôtre quand elle vous vient aux lèvres sans effort. Trois à cinq phrases par jour, quinze minutes.
 
 ## Avant de commencer : ajoutez un script
 
@@ -27,8 +27,8 @@ S’il manque la traduction de certaines phrases, l’app peut l’ajouter avant
 
 1. Touchez une phrase pour l’ouvrir. Sa traduction et ses boutons apparaissent.
 2. Si quelque chose n’est pas clair, regardez les mots et la grammaire dans **Expliquer**.
-3. Écoutez cette phrase seule avec le haut-parleur placé à côté d’elle, et répétez-la une dizaine de fois, jusqu’à la dire à la même vitesse.
-4. Dans **Exercices**, utilisez « Répéter » pour voir quelle part de la phrase vous avez bien dite. « Dictée », « De mémoire » et « À trous » permettent d’y revenir encore une fois.
+3. Touchez le haut-parleur à côté de la phrase pour n’écouter que celle-ci, et répétez-la une dizaine de fois, jusqu’à pouvoir la dire à la même vitesse.
+4. Dans **Exercices**, utilisez « Répéter » pour voir à quel point vous êtes proche de l’original. « Dictée », « De mémoire » et « À trous » permettent de retravailler la phrase.
 5. Quand elle vous vient naturellement, touchez **Terminé** et passez à la phrase suivante.
 
 ## 3. Dites-les toutes à la suite
@@ -75,15 +75,15 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Rien pour l’instant. Commencez par « Apprendre le hangeul », dans l’onglet Bibliothèque : quatre courtes leçons. Le script inclus « Première rencontre et salutations » vient ensuite.</dd>
       <dt>En pratique</dt>
-      <dd>Une leçon par jour. Après la quatrième, quelques phrases par jour, avec la romanisation en dessous. Désactivez la romanisation dès que vous savez lire sans elle.</dd>
+      <dd>Une leçon par jour. Après la quatrième, quelques phrases par jour, avec la romanisation en dessous. Désactivez-la dès que vous pourrez vous en passer.</dd>
     </dl>
-    <p class="way-link"><a href="/korean-fr/">Essayer de lire le hangeul en ligne</a></p>
+    <p class="way-link"><a href="/korean-fr/">S’initier au hangeul en ligne</a></p>
   </article>
   <article class="way">
     <h3>Une scène d’une série ou d’un film que vous aimez</h3>
     <dl class="way-facts">
       <dt>Ce que vous ajoutez</dt>
-      <dd>Un fichier de sous-titres (srt) que vous avez déjà, ou les répliques d’une scène que vous avez tapées vous-même. Les traductions manquantes peuvent être complétées avant l’importation. Uniquement pour votre apprentissage personnel.</dd>
+      <dd>Un fichier de sous-titres (srt) que vous avez déjà, ou les répliques d’une scène que vous avez tapées vous-même. Les traductions manquantes peuvent être complétées avant l’importation. À utiliser uniquement pour votre apprentissage personnel.</dd>
       <dt>En pratique</dt>
       <dd>Environ cinq répliques par jour, tirées d’une même scène. Écoutez, répétez, et regardez dans « Expliquer » les expressions que vous ne connaissez pas. Puis revoyez la scène. Dans l’app, les répliques sont lues par la voix de votre iPhone, pas par les acteurs.</dd>
     </dl>
@@ -104,7 +104,7 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Le texte que vous avez écrit vous-même. Complétez les traductions au moment de l’importer, pour pouvoir utiliser « De mémoire ».</dd>
       <dt>En pratique</dt>
-      <dd>Tous les jours, voyez avec « Répéter » quelle part de chaque phrase vous avez bien dite, et sur lesquelles vous butez. Dites-les ensuite dans « De mémoire », à partir de leur seule traduction.</dd>
+      <dd>Tous les jours, vérifiez avec « Répéter » que vous dites bien chaque phrase, et repérez celles sur lesquelles vous butez. Travaillez-les ensuite avec « De mémoire », à partir de leur seule traduction.</dd>
     </dl>
   </article>
   <article class="way">
@@ -113,12 +113,12 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
       <dt>Ce que vous ajoutez</dt>
       <dd>Un seul fichier Excel : les phrases à apprendre dans la colonne A, leurs traductions dans la colonne B.</dd>
       <dt>En pratique</dt>
-      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie. Chacun l’enregistre dans l’app Fichiers, puis l’importe avec + → « Importer depuis un fichier », dans l’onglet Bibliothèque. Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
+      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie instantanée. Chacun l’enregistre dans l’app Fichiers, puis, dans l’onglet Bibliothèque, touche + et choisit « Importer depuis un fichier ». Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
     </dl>
     <p class="way-link"><a href="/resources-fr/#format-title">Comment préparer le fichier</a></p>
   </article>
   <article class="way">
-    <h3>Dans les transports, à l’oreille</h3>
+    <h3>Dans les transports, rien qu’en écoutant</h3>
     <dl class="way-facts">
       <dt>Ce que vous ajoutez</dt>
       <dd>Rien de nouveau. Prenez un script que vous étudiez déjà.</dd>

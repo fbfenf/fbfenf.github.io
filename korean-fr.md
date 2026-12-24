@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Commencez à apprendre le coréen
-description: Touchez une lettre pour l’entendre, puis écoutez deux courtes conversations de la vie en Corée. Sur cette page, tout est gratuit et fonctionne dans votre navigateur.
+description: Touchez une lettre pour l’entendre, puis écoutez deux courtes conversations de la vie quotidienne en Corée. Sur cette page, tout est gratuit et fonctionne dans votre navigateur.
 permalink: /korean-fr/
 locale: fr_FR
 page_id: korean
@@ -12,7 +12,7 @@ ko_href: /
 <p class="voice-note">Le son provient de la voix coréenne de votre navigateur. Si vous n’entendez rien, ajoutez une voix coréenne dans les réglages de votre appareil ou essayez un autre navigateur.</p>
 <h2>1. Les dix voyelles de base</h2>
 <p>Le hangeul est un alphabet : chaque bloc est composé de lettres. Commencez par les voyelles. Touchez-en une pour l’entendre.</p>
-<p>Les lettres latines ne se lisent pas toujours à la française : ㅜ (u) se dit « ou », ㅓ (eo) est un « o » ouvert comme dans « porte », et ㅡ (eu) se dit comme « ou », mais sans arrondir les lèvres.</p>
+<p>Les lettres latines ne se lisent pas toujours à la française : ㅜ (u) se dit « ou », ㅓ (eo) est proche du « o » ouvert de « porte » et ㅡ (eu) de « ou », mais ces deux dernières voyelles se disent sans arrondir les lèvres.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Écouter : ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Écouter : ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>

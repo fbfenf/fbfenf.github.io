@@ -1,7 +1,7 @@
 ---
 layout: default
 title: iScript — 用喜欢的脚本学外语
-description: 听一听，跟着说，在快要忘记时再看一遍。用脚本学习韩语、英语、日语、中文、葡萄牙语、西班牙语和法语的免费 iPhone、iPad App。
+description: 听一句，跟着说一句，快要忘记时再复习一遍。iScript 是一款免费的 iPhone 和 iPad App，帮你用脚本学习韩语、英语、日语、中文、葡萄牙语、西班牙语和法语。
 permalink: /index-zh/
 locale: zh_CN
 page_id: home
@@ -11,7 +11,7 @@ page_id: home
   <div class="site-shell hero-grid">
     <div class="hero-copy">
       <h1>背过的句子，<br>变成自己的话。</h1>
-      <p class="lead">听一段韩语对话，跟着说出来，在快要忘记时再看一遍。iScript 是一款用脚本学外语的 iPhone App，除了韩语，也能学英语、日语、葡萄牙语、西班牙语和法语。</p>
+      <p class="lead">听一段韩语对话，跟着说出来，快要忘记时再复习一遍。iScript 是一款用脚本（对话、台词等）学外语的 iPhone App，除了韩语，也能学英语、日语、葡萄牙语、西班牙语和法语。</p>
       <div class="hero-actions">
         <a class="button" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
         <a class="text-link" href="/resources-zh/">查看示例脚本</a>
@@ -35,7 +35,7 @@ page_id: home
     <div class="step">
       <span class="num">01</span>
       <h3>导入</h3>
-      <p>电视剧的台词、课程的字幕、自己写的句子。粘贴进来，或从文件导入。手头没有材料，也可以从 App 自带的 20 篇脚本开始。</p>
+      <p>电视剧台词、课程字幕、自己写的句子，粘贴进来或从文件导入都可以。手头没有材料，就从 App 自带的20篇脚本开始。</p>
     </div>
     <div class="step">
       <span class="num">02</span>
@@ -44,7 +44,7 @@ page_id: home
     </div>
     <div class="step">
       <span class="num">03</span>
-      <h3>再次相遇</h3>
+      <h3>复习</h3>
       <p>学会的句子会在快要忘记时再次出现。每天几分钟就够了。</p>
     </div>
   </div>
@@ -57,8 +57,8 @@ page_id: home
     </figure>
     <div>
       <h2>刚开始学韩语？<br>先从字母学起。</h2>
-      <p>四节短课，通过发音学会韩文字母：轻点字母听发音，再选出听到的那个。在能自己读出来之前，可以在每个韩语句子下方显示罗马音。</p>
-      <p>从烤肉店、便利店到 KTV、穿韩服逛古宫，10 篇脚本讲的都是在韩国的日常。每个句子都附有现成的讲解。</p>
+      <p>四节短课，边听边学韩文字母：轻点字母听发音，再选出听到的是哪一个。在学会自己读之前，每个韩语句子下方都可以显示罗马音。</p>
+      <p>从吃烤肉、逛便利店，到去 KTV 唱歌、穿韩服逛古宫，10篇脚本都取材于韩国的日常生活。每个句子都配有现成的讲解。</p>
       <p><a class="text-link" href="/korean-zh/">在网页上试着读韩文</a></p>
     </div>
   </div>
@@ -71,7 +71,7 @@ page_id: home
     </figure>
     <div>
       <h2>看不懂的句子，<br>当场为你讲解。</h2>
-      <p>单词的意思、语法，还有这句话用在什么场合。在讲解中选的单词会收进生词本。</p>
+      <p>单词的意思、语法，还有这句话用在什么场合，都会讲清楚。在讲解中选中的单词会收进生词本。</p>
       <p class="note">AI 讲解的使用方式因设备而异。<a href="/api-zh/">查看 AI 设置</a></p>
     </div>
   </div>
@@ -83,8 +83,8 @@ page_id: home
       <img src="/assets/img/shots/zh/practice.webp" alt="iScript 的跟读练习界面" width="640" height="1391" loading="lazy">
     </figure>
     <div>
-      <h2>开口说出来，<br>马上看看说对了多少。</h2>
-      <p>跟着说完一句，App 会显示匹配度。听写、回想和填空练习也在同一处。</p>
+      <h2>开口说出来，<br>马上知道说对了多少。</h2>
+      <p>跟着说完一句，App 会显示匹配度。听写、回想和填空练习也在同一个界面里。</p>
       <p class="note">脚本和学习记录只保存在你的 iPhone 上。</p>
     </div>
   </div>
@@ -95,7 +95,7 @@ page_id: home
     <h2 id="ways-title">可以这样用</h2>
     <div class="ways-grid">
       <div class="way">
-        <h3>用喜欢的电视剧和电影学</h3>
+        <h3>跟着喜欢的电视剧和电影学</h3>
         <p>导入手头的字幕文件，台词会按句拆开。从一场戏里挑五句左右，听一遍，跟着说出来，再回去看那场戏。</p>
       </div>
       <div class="way">
@@ -113,7 +113,7 @@ page_id: home
 
 <section class="closing">
   <div class="site-shell closing-inner">
-    <h2>今天一句就够了。</h2>
+    <h2>今天，学一句就够了。</h2>
     <a class="button button-light" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=home&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
   </div>
 </section>

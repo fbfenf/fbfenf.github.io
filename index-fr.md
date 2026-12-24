@@ -59,7 +59,7 @@ page_id: home
       <h2>Vous débutez en coréen ?<br>Commencez par les lettres.</h2>
       <p>Quatre courtes leçons vous apprennent le hangeul par le son : touchez chaque lettre pour l’entendre, puis écoutez et choisissez celle que vous avez entendue. En attendant de savoir lire sans aide, vous pouvez afficher la romanisation sous chaque phrase en coréen.</p>
       <p>Dix scripts mettent en scène des moments du quotidien en Corée, du barbecue coréen à la visite d’un palais en hanbok, en passant par la supérette et le karaoké. Chaque phrase est accompagnée d’une explication prête à lire.</p>
-      <p><a class="text-link" href="/korean-fr/">Essayer de lire le hangeul en ligne</a></p>
+      <p><a class="text-link" href="/korean-fr/">S’initier au hangeul en ligne</a></p>
     </div>
   </div>
 </section>
@@ -72,7 +72,7 @@ page_id: home
     <div>
       <h2>Une phrase vous échappe ?<br>L’explication est juste là.</h2>
       <p>Le sens des mots, la grammaire et les situations où la phrase s’emploie. Les mots que vous choisissez dans une explication sont enregistrés dans votre vocabulaire.</p>
-      <p class="note">Le fonctionnement des explications par IA dépend de votre appareil. <a href="/api-fr/">Réglages de l’IA</a></p>
+      <p class="note">Les explications par IA ne fonctionnent pas de la même façon sur tous les appareils. <a href="/api-fr/">Réglages de l’IA</a></p>
     </div>
   </div>
 </section>
@@ -96,11 +96,11 @@ page_id: home
     <div class="ways-grid">
       <div class="way">
         <h3>Une scène d’une série ou d’un film que vous aimez</h3>
-        <p>Importez un fichier de sous-titres que vous avez déjà : ses répliques sont découpées en phrases. Choisissez environ cinq répliques d’une même scène, écoutez-les, dites-les à voix haute, puis revoyez la scène.</p>
+        <p>Importez un fichier de sous-titres que vous avez déjà : l’app le découpe en phrases. Choisissez environ cinq répliques d’une même scène, écoutez-les, dites-les à voix haute, puis revoyez la scène.</p>
       </div>
       <div class="way">
         <h3>Le hangeul pour commencer</h3>
-        <p>Quatre courtes leçons sur les lettres, puis votre premier script, avec la romanisation sous chaque phrase. Désactivez-la dès que vous savez lire sans elle.</p>
+        <p>Quatre courtes leçons sur les lettres, puis votre premier script, avec la romanisation sous chaque phrase. Désactivez-la dès que vous pourrez vous en passer.</p>
       </div>
       <div class="way">
         <h3>Deux semaines avant un voyage en Corée</h3>

@@ -1,17 +1,17 @@
 ---
 layout: default
 title: Start learning Korean
-description: Tap a letter to hear it, then listen to two short conversations from Korea. Everything on this page is free and works in your browser.
+description: Tap a letter to hear it, then listen to two short conversations set in Korea. Everything on this page is free and works in your browser.
 permalink: /korean-en/
 locale: en_US
 page_id: korean
-kicker: Korean, from zero
+kicker: Korean from scratch
 ko_href: /
 ---
 
-<p class="voice-note">Sound comes from your browser&#x27;s Korean voice. If you hear nothing, add a Korean voice in your device&#x27;s settings, or try another browser.</p>
+<p class="voice-note">The audio comes from your browser’s Korean voice. If you don’t hear anything, add a Korean voice in your device’s settings or try another browser.</p>
 <h2>1. The ten basic vowels</h2>
-<p>Hangul is an alphabet: each block is made of letters. Start with the vowels. Tap one to hear it.</p>
+<p>Hangul is the Korean alphabet. Its letters are grouped into blocks, one block per syllable. Start with the vowels: tap one to hear it.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Listen: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Listen: ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -53,9 +53,9 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="Listen: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. Two conversations</h2>
-<p>Short scenes you’ll actually run into in Korea. Tap the speaker to hear each sentence.</p>
+<p>Short exchanges from situations you’ll actually run into in Korea. Tap the speaker to hear each sentence.</p>
 <h3>At the Korean BBQ Restaurant</h3>
-<p class="talk-summary">Ordering samgyeopsal, grilling it, and wrapping it in lettuce with ssamjang</p>
+<p class="talk-summary">Ordering samgyeopsal (pork belly), grilling it, and wrapping it in lettuce with ssamjang, a spicy soybean paste</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="삼겹살 이 인분 주세요." aria-label="Listen: 삼겹살 이 인분 주세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">삼겹살 이 인분 주세요.</p><p class="talk-roman">samgyeopsal i inbun juseyo.</p><p class="talk-tr">Two orders of samgyeopsal, please.</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="고기는 저희가 구워 드릴게요." aria-label="Listen: 고기는 저희가 구워 드릴게요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">고기는 저희가 구워 드릴게요.</p><p class="talk-roman">gogineun jeohuiga guwo deurilgeyo.</p><p class="talk-tr">We&#x27;ll grill the meat for you.</p></div></li>
@@ -67,7 +67,7 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="마늘도 같이 구워 먹을까요?" aria-label="Listen: 마늘도 같이 구워 먹을까요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">마늘도 같이 구워 먹을까요?</p><p class="talk-roman">maneuldo gachi guwo meogeulkkayo?</p><p class="talk-tr">Should we grill some garlic, too?</p></div></li>
 </ol>
 <h3>At the Convenience Store</h3>
-<p class="talk-summary">Cup noodles, triangle kimbap, a buy-one-get-one deal, hot water and the microwave</p>
+<p class="talk-summary">Finding the cup noodles, choosing a triangle kimbap, getting a buy-one-get-one deal, and asking about hot water and the microwave</p>
 <ol class="talk">
   <li class="talk-line"><button class="say" type="button" data-say="어서 오세요." aria-label="Listen: 어서 오세요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">어서 오세요.</p><p class="talk-roman">eoseo oseyo.</p><p class="talk-tr">Hi, welcome!</p></div></li>
   <li class="talk-line"><button class="say" type="button" data-say="컵라면은 어디에 있어요?" aria-label="Listen: 컵라면은 어디에 있어요?"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">컵라면은 어디에 있어요?</p><p class="talk-roman">keomnamyeoneun eodie isseoyo?</p><p class="talk-tr">Where are the cup noodles?</p></div></li>

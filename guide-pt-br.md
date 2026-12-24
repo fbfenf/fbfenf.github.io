@@ -7,21 +7,21 @@ locale: pt_BR
 page_id: guide
 ---
 
-> Uma frase passa a ser sua quando a sua boca se lembra dela. Três a cinco frases por dia, quinze minutos.
+> Uma frase só passa a ser sua de verdade quando sai da boca sem esforço. Três a cinco frases por dia, quinze minutos.
 
 ## Antes de começar: adicione um roteiro
 
-Na aba **Biblioteca**, toque em **+**. Há três formas:
+Na aba **Biblioteca**, toque em **+**. Há três opções:
 
 - **Escolher um roteiro incluído**: ainda não tem nada pronto? Comece por um dos 20 roteiros que já vêm no app.
 - **Colar texto**: cole um texto que você copiou ou escreveu. O app divide o texto em frases.
 - **Importar de um arquivo**: escolha um arquivo Excel, CSV, de texto ou de legendas (srt).
 
-Se faltar a tradução de alguma frase, dá para preenchê-la antes de importar.
+Se faltar a tradução de alguma frase, dá para preenchê-la com a tradução automática antes de importar.
 
 ## 1. Primeiro, ouça as frases de hoje
 
-Ouça as três a cinco frases de hoje três vezes seguidas, sem olhar o texto. O botão de reprodução, na parte de baixo da tela do roteiro, lê em sequência a partir da frase que você escolheu. Basta captar do que se trata e como é dito.
+Escolha de três a cinco frases para hoje e ouça-as três vezes seguidas, sem olhar o texto. Com o botão de reprodução, na parte de baixo da tela do roteiro, o app lê tudo em sequência a partir da frase selecionada. Basta entender do que se trata e em que tom as frases são ditas.
 
 ## 2. Aprenda uma frase por vez
 
@@ -33,22 +33,22 @@ Ouça as três a cinco frases de hoje três vezes seguidas, sem olhar o texto. O
 
 ## 3. Diga todas em sequência
 
-Diga as três a cinco frases em sequência, sem olhar. Abra de novo só aquelas em que você travar.
+Diga todas as frases de hoje em sequência, sem olhar o texto. Abra de novo só aquelas em que você travar.
 
-Uma frase em que você tocou em Concluir volta na revisão da aba **Hoje** quando você está prestes a esquecê-la. Faça só o que aparecer naquele dia.
+Depois que você toca em Concluir, a frase volta na revisão da aba **Hoje** quando você está prestes a esquecê-la. Faça só o que aparecer no dia.
 
 ## Os 15 minutos de hoje
 
 | Tempo | O que fazer | No app |
 | :-- | :-- | :-- |
-| 2 min | Ouvir as frases de hoje | O botão de reprodução embaixo, três vezes |
+| 2 min | Ouvir as frases de hoje | Botão de reprodução, na parte de baixo da tela, três vezes |
 | 8 min | Uma frase por vez | Ouvir e repetir com o botão de alto-falante, Explicar, Praticar |
 | 5 min | Dizer todas em sequência | Três a cinco frases, sem o texto |
 | No dia seguinte | Revisão | Só as frases da aba Hoje |
 
 ## Se quiser fazer mais
 
-Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. Vá somando de cinco em cinco.
+Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. Vá de cinco em cinco.
 
 1. Termine o primeiro conjunto (frases 1 a 5).
 2. Faça uma pausa curta e depois faça o segundo conjunto (6 a 10) do mesmo jeito.
@@ -82,7 +82,7 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
     <h3>Uma cena de uma série ou de um filme que você ama</h3>
     <dl class="way-facts">
       <dt>Material</dt>
-      <dd>Um arquivo de legendas (srt) que você tenha, ou as falas de uma cena que você mesmo digitou. As traduções que faltarem podem ser preenchidas antes de importar. Só para estudo pessoal.</dd>
+      <dd>Um arquivo de legendas (srt) que você tenha, ou as falas de uma cena, digitadas por você. As traduções que faltarem podem ser preenchidas antes de importar. Só para estudo pessoal.</dd>
       <dt>No dia a dia</dt>
       <dd>Umas cinco falas de uma cena. Ouça, repita e toque em Explicar nas expressões que não conhecer. Depois, assista à cena de novo. No app, quem lê as falas é a voz do iPhone, não os atores.</dd>
     </dl>
@@ -94,11 +94,11 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
       <dt>Material</dt>
       <dd>O texto da aula de hoje ou do livro, ou as suas anotações. É só colar: o texto é dividido em frases.</dd>
       <dt>No dia a dia</dt>
-      <dd>Repasse com Ditado e Lacunas. As frases em que você tocar em Concluir voltam na revisão a partir do dia seguinte.</dd>
+      <dd>Repasse tudo com Ditado e Lacunas. As frases que você concluir voltam na revisão a partir do dia seguinte.</dd>
     </dl>
   </article>
   <article class="way">
-    <h3>Uma apresentação, uma entrevista ou a hora de se apresentar</h3>
+    <h3>Para uma apresentação, para uma entrevista ou para falar sobre você</h3>
     <dl class="way-facts">
       <dt>Material</dt>
       <dd>O texto que você mesmo escreveu. Preencha as traduções ao importar para poder usar Lembrar.</dd>
@@ -117,12 +117,12 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
     <p class="way-link"><a href="/resources-pt-br/#format-title">Como montar o arquivo</a></p>
   </article>
   <article class="way">
-    <h3>No trajeto, só de ouvido</h3>
+    <h3>No trajeto, só ouvindo</h3>
     <dl class="way-facts">
       <dt>Material</dt>
       <dd>Nada de novo. Use um roteiro que você já está estudando.</dd>
       <dt>No dia a dia</dt>
-      <dd>O botão de reprodução, na parte de baixo, lê em sequência a partir da frase escolhida. Nos ajustes de reprodução, aumente as repetições por frase para duas ou três e diminua a velocidade se estiver rápido demais.</dd>
+      <dd>Com o botão de reprodução, na parte de baixo da tela, o app lê tudo em sequência a partir da frase escolhida. Toque na velocidade (1×), ao lado do botão, para abrir “Ajustes de reprodução”: aumente as repetições por frase para duas ou três e, se a leitura estiver rápida demais, diminua a velocidade.</dd>
     </dl>
   </article>
   <article class="way">

@@ -35,10 +35,10 @@ La limite d’utilisation quotidienne est fixée par Apple. Quand vous l’attei
 
 ### Une clé Gemini
 
-Elle est facultative. En connecter une change deux choses.
+La clé est facultative. Si vous la connectez, deux choses changent :
 
 - Les phrases sont lues avec une voix Gemini, plus naturelle que la voix de l’appareil.
-- Quand l’IA de l’iPhone ne peut pas être utilisée, c’est Gemini qui rédige les explications de phrases : sur un iPhone non compatible, ou une fois la limite du jour atteinte.
+- Quand l’IA de l’iPhone n’est pas disponible (iPhone non compatible ou limite du jour atteinte), c’est Gemini qui rédige les explications de phrases.
 
 ## Obtenir une clé Gemini (facultatif)
 
@@ -47,13 +47,13 @@ Elle est facultative. En connecter une change deux choses.
 3. Copiez la clé.
 4. Dans iScript, allez dans **Réglages** → **Clé Gemini (facultative)**, collez la clé et enregistrez-la.
 
-La clé est conservée uniquement dans le trousseau de votre iPhone. Elle ne figure ni dans les fichiers de sauvegarde ni dans les e-mails d’assistance, et ne parvient jamais au développeur. Si vous supprimez la clé, plus rien n’est envoyé à Google.
+La clé est conservée uniquement dans le trousseau de votre iPhone. Elle ne figure ni dans les fichiers de sauvegarde ni dans les e-mails d’assistance, et ne parvient jamais au développeur. Si vous supprimez la clé, plus aucune phrase n’est envoyée à Google.
 
 ## Questions
 
 ### La clé Gemini est-elle gratuite ?
 
-Google AI Studio propose une offre gratuite. Les limites et les tarifs sont fixés par Google : vérifiez ce qu’indique Google au moment de créer la clé.
+Google AI Studio propose une offre gratuite. Les limites et les tarifs sont fixés par Google : consultez-les au moment de créer la clé.
 
 ### J’ai saisi une clé, mais je n’obtiens toujours pas d’explication.
 

@@ -15,9 +15,9 @@ Esta página explica qué información maneja la app y en qué casos algo sale d
 
 ## 1. Qué recopila el desarrollador
 
-Solo estadísticas de uso anónimas. La app iScript no te pide tu nombre, tu correo electrónico ni tus contactos. Para mejorar la app, envía únicamente estos números al servidor de estadísticas del desarrollador:
+Solo estadísticas de uso anónimas. La app iScript no te pide tu nombre, tu correo electrónico ni tus contactos. Para mejorar la app, envía únicamente estos datos al servidor de estadísticas del desarrollador:
 
-- Por cada día en que abres la app: los idiomas que aprendes, el idioma de la app, tu nivel, la versión de la app, cuántos días han pasado desde que abriste la app por primera vez (hasta 90) y si la instalaste después de que se agregó esta función
+- Por cada día en que abres la app: los idiomas que aprendes, el idioma de la app, tu nivel, la versión de la app, cuántos días han pasado desde que abriste la app por primera vez (hasta 90) y si la instalaste después de que se agregaron estas estadísticas
 - Por cada día en que estudias: el número de frases nuevas aprendidas, el número de repasos, el tiempo de estudio en minutos y qué tipos de funciones usaste (escuchar, explicaciones, práctica, conversación, repaso, repaso de palabras, aprender hangul, importar, guiones incluidos)
 - Tus respuestas en las pantallas de configuración inicial: el idioma que vas a aprender, si sabes leer hangul, tu nivel, tu meta diaria y con qué elegiste empezar
 
@@ -33,11 +33,11 @@ Estas estadísticas no contienen ningún nombre, identificador del dispositivo n
 ## 3. Cuándo sale algo de tu dispositivo
 
 - **La IA de Apple (Private Cloud Compute)**: cuando usas las explicaciones de las frases, los ejemplos, las preguntas o la práctica de conversación, o cuando haces que la app complete las traducciones que faltan, la frase y lo que escribiste se envían al modelo de IA en los servidores de Apple. Apple declara que estos datos se usan únicamente para atender la solicitud, que no se almacenan y que Apple no puede acceder a ellos. El desarrollador no los recibe.
-- **Google Gemini (opcional)**: las frases se envían a la API de Gemini, de Google, para las explicaciones y la voz solo si ingresas tu propia clave de API de Gemini en Configuración. Ese tratamiento se rige por tu cuenta de Google y por las condiciones de Google. Si eliminas la clave, el envío se detiene.
-- **Reconocimiento de voz**: en la práctica oral, lo que graba el micrófono se guarda en el dispositivo por un momento y se borra cuando cierras la práctica. La conversión de la voz en texto se hace en el dispositivo; en los idiomas que el dispositivo no puede procesar, el audio se envía al servicio de reconocimiento de voz de Apple. El micrófono y el reconocimiento de voz se usan solo si tú lo permites.
+- **Google Gemini (opcional)**: las frases se envían a la API de Gemini, de Google, para las explicaciones y la voz solo si ingresas tu propia clave de API de Gemini en Configuración. Ese tratamiento se realiza con tu cuenta de Google y se rige por las condiciones de Google. Si eliminas la clave, el envío se detiene.
+- **Reconocimiento de voz**: en la práctica oral, lo que graba el micrófono se guarda temporalmente en el dispositivo y se borra cuando cierras la práctica. La conversión de la voz en texto se hace en el dispositivo; en los idiomas que el dispositivo no puede procesar, el audio se envía al servicio de reconocimiento de voz de Apple. El micrófono y el reconocimiento de voz se usan solo si tú lo permites.
 - **Anuncios (Google AdMob)**: la app muestra un anuncio de banner en la parte de abajo y, de vez en cuando, un anuncio a pantalla completa al terminar una sesión de estudio. Para mostrar anuncios, Google puede recopilar un identificador del dispositivo (el identificador de publicidad, si permites el rastreo), una ubicación aproximada obtenida a partir de tu dirección IP, información sobre los anuncios que ves y sobre cómo usas la app, e información de rendimiento y de fallos. Consulta la [política de privacidad de Google](https://policies.google.com/privacy).
 - **Correo de soporte**: “Contáctanos”, en Configuración, abre tu app de correo y agrega la versión de la app, el modelo del dispositivo y la versión de iOS para ayudar a resolver el problema. Puedes borrar estos datos antes de enviar el correo.
-- **Estadísticas de uso**: los números de la sección 1 se envían al servidor de estadísticas del desarrollador (stats.iscript.dev). El servidor funciona en Cloudflare, y las estadísticas se almacenan en una base de datos ubicada en la Unión Europea. Cloudflare procesa tu dirección IP mientras transmite la solicitud, pero el servidor del desarrollador no guarda direcciones IP.
+- **Estadísticas de uso**: los datos de la sección 1 se envían al servidor de estadísticas del desarrollador (stats.iscript.dev). El servidor funciona en Cloudflare, y las estadísticas se almacenan en una base de datos ubicada en la Unión Europea. Cloudflare procesa tu dirección IP mientras transmite la solicitud, pero el servidor del desarrollador no guarda direcciones IP.
 
 ## 4. Anuncios personalizados y rastreo
 

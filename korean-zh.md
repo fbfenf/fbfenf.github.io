@@ -1,11 +1,11 @@
 ---
 layout: default
 title: 开始学韩语
-description: 点一下字母听发音，再听两段在韩国常遇到的对话。本页完全免费，在浏览器里就能用。
+description: 点一下字母听发音，再听两段韩国生活中常用的对话。本页内容全部免费，用浏览器就能学。
 permalink: /korean-zh/
 locale: zh_CN
 page_id: korean
-kicker: 从零开始的韩语
+kicker: 零基础学韩语
 ko_href: /
 ---
 
@@ -53,7 +53,7 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="听: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. 两段对话</h2>
-<p>在韩国真正会遇到的小场景。点一下喇叭，就能逐句收听。</p>
+<p>都是在韩国会遇到的日常场景。点一下句子旁的喇叭，就能听到那一句。</p>
 <h3>在烤肉店</h3>
 <p class="talk-summary">点五花肉，烤好后放点包饭酱，用生菜包着吃</p>
 <ol class="talk">
@@ -81,6 +81,6 @@ ko_href: /
   <li class="talk-line"><button class="say" type="button" data-say="이십 초만 데우시면 돼요." aria-label="听: 이십 초만 데우시면 돼요."><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M13.5 7.2a4 4 0 0 1 0 5.6M15.8 5a7 7 0 0 1 0 10"/></svg></button><div><p class="talk-ko" lang="ko">이십 초만 데우시면 돼요.</p><p class="talk-roman">isip choman de-usimyeon dwaeyo.</p><p class="talk-tr">加热二十秒就可以了。</p></div></li>
 </ol>
 <h2>在 App 里继续学</h2>
-<p>iScript 有带听音选择题的四节韩文字母课、每个韩语句子下方的罗马音、20 篇带讲解的脚本，还有口语练习。在 iPhone 和 iPad 上免费使用。</p>
+<p>iScript 里有四节韩文字母课和听音选字练习，每个韩语句子下方都能显示罗马音，还有20篇带讲解的脚本和口语练习。在 iPhone 和 iPad 上都可以免费使用。</p>
 <p><a class="button" href="https://apps.apple.com/cn/app/iscript/id6758364468?pt=128486718&amp;ct=learn-korean&amp;mt=8" target="_blank" rel="noopener">在 App Store 下载</a></p>
 <script src="/assets/js/korean-voice.js?v={{ site.asset_version }}" defer></script>

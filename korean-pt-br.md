@@ -12,6 +12,7 @@ ko_href: /
 <p class="voice-note">O som vem da voz em coreano do seu navegador. Se não ouvir nada, adicione uma voz em coreano nos ajustes do dispositivo ou tente outro navegador.</p>
 <h2>1. As dez vogais básicas</h2>
 <p>O hangul é um alfabeto: cada bloco é formado por letras. Comece pelas vogais. Toque numa delas para ouvir.</p>
+<p>ㅓ (eo) e ㅡ (eu) não se leem como em português: cada uma é um som só. ㅓ lembra o “ó” de “avó” e ㅡ lembra um “u”, as duas sem arredondar os lábios.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="아" aria-label="Ouvir: ㅏ, a"><b lang="ko">ㅏ</b><span>a</span></button>
   <button class="letter" type="button" data-say="야" aria-label="Ouvir: ㅑ, ya"><b lang="ko">ㅑ</b><span>ya</span></button>
@@ -25,7 +26,8 @@ ko_href: /
   <button class="letter" type="button" data-say="이" aria-label="Ouvir: ㅣ, i"><b lang="ko">ㅣ</b><span>i</span></button>
 </div>
 <h2>2. As catorze consoantes básicas</h2>
-<p>Aqui cada consoante é lida com ㅏ (a) depois dela. O ㅇ é mudo no começo de um bloco e soa como ng no final.</p>
+<p>Aqui, cada consoante é lida junto com a vogal ㅏ (a). O ㅇ é mudo no começo de um bloco e soa como ng no final.</p>
+<p>As letras latinas nem sempre têm o som do português. O ㅈ (j) fica entre “dj” e “tch”, e o ㅊ (ch) é um “tch” com um sopro de ar: nunca o “j” de “já” nem o “ch” de “chá”. O ㄹ (r) soa como o “r” de “caro”, e o ㅎ (h) não é mudo: é um sopro leve, como o h do inglês.</p>
 <div class="letter-grid">
   <button class="letter" type="button" data-say="가" aria-label="Ouvir: ㄱ, g"><b lang="ko">ㄱ</b><span>g</span></button>
   <button class="letter" type="button" data-say="나" aria-label="Ouvir: ㄴ, n"><b lang="ko">ㄴ</b><span>n</span></button>
@@ -53,7 +55,7 @@ ko_href: /
   <button class="letter" type="button" data-say="한국어" aria-label="Ouvir: 한국어, hangugeo"><b lang="ko">한국어</b><span>hangugeo</span></button>
 </div>
 <h2>4. Duas conversas</h2>
-<p>Cenas curtas que você vai encontrar de verdade na Coreia. Toque no alto-falante para ouvir cada frase.</p>
+<p>Cenas curtas, daquelas que você vai viver de verdade na Coreia. Toque no alto-falante para ouvir cada frase.</p>
 <h3>No churrasco coreano</h3>
 <p class="talk-summary">Do pedido de samgyeopsal até a carne grelhada, enrolada na alface com ssamjang</p>
 <ol class="talk">

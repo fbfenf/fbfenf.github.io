@@ -7,13 +7,13 @@ locale: es_LA
 page_id: api
 ---
 
-> Escuchar, practicar, repasar y el vocabulario no necesitan IA. Algunos guiones incluidos también traen explicaciones ya escritas.
+> No necesitas la IA para escuchar, practicar ni repasar las frases, ni para usar el vocabulario. Además, algunos de los guiones que trae la app ya incluyen explicaciones escritas.
 
-## Qué agrega la IA
+## Qué puedes hacer con la IA
 
-- Explicaciones de las frases (palabras, gramática, en qué situaciones se dicen)
-- Ejemplos parecidos y versiones formal e informal
-- Preguntas sobre una frase
+- Ver explicaciones de las frases (palabras, gramática, en qué situaciones se usan)
+- Ver ejemplos parecidos y las versiones formal e informal de una frase
+- Hacer preguntas sobre una frase
 - Conversar con la IA: un juego de roles en la situación de tu guion, con correcciones al final
 - Completar las traducciones de un guion que importas
 
@@ -38,7 +38,7 @@ Apple fija cuánto puedes usarla al día. Cuando llegas al límite, la app te di
 Es opcional. Si conectas una, cambian dos cosas.
 
 - Las frases se leen con una voz de Gemini, que suena más natural que la voz del dispositivo.
-- Cuando no se puede usar la IA del iPhone, Gemini escribe las explicaciones de las frases: en un iPhone que no es compatible o cuando ya se agotó el límite del día.
+- Cuando no puedes usar la IA del iPhone, ya sea porque tu iPhone no es compatible o porque alcanzaste el límite del día, Gemini escribe las explicaciones de las frases.
 
 ## Cómo obtener una clave de Gemini (opcional)
 
@@ -47,7 +47,7 @@ Es opcional. Si conectas una, cambian dos cosas.
 3. Copia la clave.
 4. En iScript, ve a **Configuración** → **Clave de Gemini (opcional)**, pégala y guárdala.
 
-La clave se guarda únicamente en el llavero (Keychain) de tu iPhone. No se incluye en los archivos de respaldo ni en los correos de soporte, y nunca llega al desarrollador. Si eliminas la clave, ya no se envía nada a Google.
+La clave se guarda únicamente en el llavero (Keychain) de tu iPhone. No se incluye en los archivos de respaldo ni en los correos de soporte, y nunca llega al desarrollador. Si eliminas la clave, tus frases dejan de enviarse a Google.
 
 ## Preguntas
 

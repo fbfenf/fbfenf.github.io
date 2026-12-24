@@ -7,17 +7,17 @@ locale: es_LA
 page_id: guide
 ---
 
-> Una frase se vuelve tuya cuando tu boca la recuerda. De tres a cinco frases al día, quince minutos.
+> Una frase se vuelve tuya cuando te sale sin pensar. Bastan de tres a cinco frases y quince minutos al día.
 
 ## Antes de empezar: agrega un guion
 
-En la pestaña **Biblioteca**, toca **+**. Hay tres formas:
+En la pestaña **Biblioteca**, toca **+**. Hay tres formas de agregar un guion:
 
 - **Elegir un guion incluido**: ¿todavía no tienes nada preparado? Empieza con uno de los 20 guiones que vienen con la app.
 - **Pegar texto**: pega un texto que copiaste o que escribiste. La app lo divide en frases.
 - **Importar desde un archivo**: elige un archivo de Excel, CSV, texto o subtítulos (srt).
 
-Si a alguna frase le falta la traducción, puedes completarla antes de importar.
+Si a alguna frase le falta la traducción, la app puede completarla antes de que importes el guion.
 
 ## 1. Primero, escucha las frases de hoy
 
@@ -28,14 +28,14 @@ Escucha las frases de hoy (de tres a cinco) tres veces seguidas, sin mirar el te
 1. Toca una frase para abrirla. Aparecen su traducción y los botones.
 2. Si algo no te queda claro, revisa las palabras y la gramática en **Explicar**.
 3. Escucha solo esa frase con el botón de altavoz que tiene al lado y repítela unas diez veces, hasta que puedas decirla a la misma velocidad.
-4. En **Practicar**, usa “Repetir” para ver cuánto acertaste. Con “Dictado”, “Recordar” y “Completar” puedes practicarla una vez más.
+4. En **Practicar**, usa “Repetir” para ver qué tan bien te salió. Con “Dictado”, “Recordar” y “Completar” puedes practicarla una vez más.
 5. Cuando te salga con naturalidad, toca **Listo** y pasa a la siguiente frase.
 
 ## 3. Dilas todas seguidas
 
 Di las tres, cuatro o cinco frases de corrido, sin mirar. Vuelve a abrir solo aquellas en las que te trabes.
 
-Después de que tocas “Listo”, la frase vuelve en el repaso de la pestaña **Hoy** cuando estás a punto de olvidarla. Haz solo lo que toque ese día.
+Después de que tocas “Listo”, la frase vuelve a aparecer en el repaso de la pestaña **Hoy** cuando estás a punto de olvidarla. Haz solo lo que toque ese día.
 
 ## Los 15 minutos de hoy
 
@@ -48,11 +48,11 @@ Después de que tocas “Listo”, la frase vuelve en el repaso de la pestaña *
 
 ## Si quieres hacer más
 
-Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las últimas. Trabaja en grupos de cinco.
+Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las últimas. Divídelas en grupos de cinco.
 
 1. Termina el primer grupo (frases 1 a 5).
 2. Descansa un momento y haz el segundo grupo (6 a 10) de la misma manera.
-3. Al final, di los dos grupos seguidos.
+3. Al final, di las diez frases seguidas.
 
 <h2 id="ways">Así puedes usar iScript</h2>
 
@@ -73,11 +73,11 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
     <h3>Si empiezas por el hangul</h3>
     <dl class="way-facts">
       <dt>Qué necesitas</dt>
-      <dd>Nada todavía. Empieza por las cuatro lecciones cortas de “Aprender hangul”, en la pestaña Biblioteca. Después viene el guion incluido “Primer encuentro y saludos”.</dd>
+      <dd>Por ahora, nada. Empieza por las cuatro lecciones cortas de “Aprender hangul”, en la pestaña Biblioteca. Después viene el guion incluido “Primer encuentro y saludos”.</dd>
       <dt>Qué hacer</dt>
       <dd>Una lección al día. Después de la cuarta, unas cuantas frases al día con la romanización debajo. Desactiva la romanización cuando ya puedas leer sin ella.</dd>
     </dl>
-    <p class="way-link"><a href="/korean-es/">Intenta leer hangul en la web</a></p>
+    <p class="way-link"><a href="/korean-es/">Empieza a leer hangul en tu navegador</a></p>
   </article>
   <article class="way">
     <h3>Una escena de tu serie o película favorita</h3>
@@ -95,7 +95,7 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
       <dt>Qué necesitas</dt>
       <dd>La lectura o el diálogo de hoy, de tu clase o de tu libro, o tus propios apuntes. Pega el texto y la app lo divide en frases.</dd>
       <dt>Qué hacer</dt>
-      <dd>Trabaja el texto una vez más con “Dictado” y “Completar”. Las frases que marcas con “Listo” vuelven en el repaso a partir del día siguiente.</dd>
+      <dd>Trabaja el texto una vez más con “Dictado” y “Completar”. Las frases que marcas con “Listo” vuelven a aparecer en el repaso a partir del día siguiente.</dd>
     </dl>
   </article>
   <article class="way">
@@ -104,7 +104,7 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
       <dt>Qué necesitas</dt>
       <dd>El guion que escribiste tú. Completa las traducciones al importarlo, para poder usar “Recordar”.</dd>
       <dt>Qué hacer</dt>
-      <dd>Usa “Repetir” para ver cuánto acertaste en cada frase y cuáles se te traban. Después dilas en “Recordar”, viendo solo el significado.</dd>
+      <dd>Usa “Repetir” para ver qué tan bien te sale cada frase y en cuáles te trabas. Después dilas en “Recordar”, viendo solo el significado.</dd>
     </dl>
   </article>
   <article class="way">
