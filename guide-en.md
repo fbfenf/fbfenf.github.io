@@ -111,11 +111,11 @@ Ten sentences at once is too many: it’s hard to stay focused on the later ones
     <h3>Teachers and language partners</h3>
     <dl class="way-facts">
       <dt>What you add</dt>
-      <dd>One Excel file: the sentences to learn in Column A, their translations in Column B.</dd>
+      <dd>The same script for everyone: one of the app’s built-in scripts, or a travel phrase pack from this site.</dd>
       <dt>Each day</dt>
-      <dd>Send the file to your students or partner by email or in a messaging app. Everyone saves it to the Files app, then imports it: in the Library, tap + and choose “Import from a file.” Agree on the day’s sentences, and you’ll all be studying the same ones. Each person’s progress stays on their own device.</dd>
+      <dd>Everyone adds the script on their own iPhone, and you agree on the day’s sentences. Practice them on your own first, then say them to each other when you meet. Each person’s progress stays on their own device.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-en/#format-title">How to make the file</a></p>
+    <p class="way-link"><a href="/resources-en/">Get the phrase packs</a></p>
   </article>
   <article class="way">
     <h3>Just listening on your commute</h3>

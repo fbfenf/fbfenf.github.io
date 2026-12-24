@@ -110,11 +110,10 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
     <h3>Professores e parceiros de estudo</h3>
     <dl class="way-facts">
       <dt>Material</dt>
-      <dd>Um arquivo do Excel: as frases para aprender na coluna A e as traduções na coluna B.</dd>
+      <dd>O mesmo roteiro para todos, escolhido entre os que já vêm no app.</dd>
       <dt>No dia a dia</dt>
-      <dd>Envie o arquivo por e-mail ou mensagem. Cada pessoa salva o arquivo no app Arquivos e depois o importa no iScript: na Biblioteca, basta tocar em + e escolher “Importar de um arquivo”. Assim, todos estudam exatamente as mesmas frases. O progresso fica só no dispositivo de cada um.</dd>
+      <dd>Cada pessoa adiciona o roteiro no próprio iPhone, e vocês combinam as frases do dia. Primeiro, cada um ouve e repete por conta própria; depois, quando se encontrarem, digam as frases uns para os outros. O progresso fica só no dispositivo de cada um.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-pt-br/#format-title">Como montar o arquivo</a></p>
   </article>
   <article class="way">
     <h3>No trajeto, só ouvindo</h3>

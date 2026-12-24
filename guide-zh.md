@@ -111,11 +111,11 @@ page_id: guide
     <h3>和学生、语伴一起学</h3>
     <dl class="way-facts">
       <dt>准备什么</dt>
-      <dd>一个 Excel 文件：A 列是要学的句子，B 列是译文。</dd>
+      <dd>大家选同一个脚本：App 里的内置脚本，或本网站的旅行示例脚本。</dd>
       <dt>每天怎么做</dt>
-      <dd>用邮件或聊天软件把文件发给大家。收到后先存到“文件”App，再打开 iScript，在“资料库”中轻点 +，选择“从文件导入”，这样大家学的就是同一批句子。学习记录只保存在各自的设备上。</dd>
+      <dd>每个人在自己的 iPhone 上添加这个脚本，再一起定好当天要学的句子。先各自听、跟读，见面时再互相说给对方听。学习记录只保存在各自的设备上。</dd>
     </dl>
-    <p class="way-link"><a href="/resources-zh/#format-title">文件怎么准备</a></p>
+    <p class="way-link"><a href="/resources-zh/">下载示例脚本</a></p>
   </article>
   <article class="way">
     <h3>通勤路上用耳朵学</h3>

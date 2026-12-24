@@ -111,11 +111,11 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
     <h3>Professeurs et partenaires linguistiques</h3>
     <dl class="way-facts">
       <dt>Ce que vous ajoutez</dt>
-      <dd>Un seul fichier Excel : les phrases à apprendre dans la colonne A, leurs traductions dans la colonne B.</dd>
+      <dd>Le même script pour tout le monde : l’un des scripts inclus dans l’app ou une liste de phrases de voyage de ce site.</dd>
       <dt>En pratique</dt>
-      <dd>Envoyez le fichier à vos élèves ou à votre partenaire, par e-mail ou par messagerie instantanée. Chacun l’enregistre dans l’app Fichiers, puis, dans l’onglet Bibliothèque, touche + et choisit « Importer depuis un fichier ». Mettez-vous d’accord sur les phrases du jour : tout le monde étudie alors les mêmes. La progression de chacun reste sur son propre appareil.</dd>
+      <dd>Chacun ajoute le script sur son propre iPhone, et vous choisissez ensemble les phrases du jour. Travaillez-les d’abord chacun de votre côté, puis dites-les-vous à voix haute quand vous vous retrouvez. La progression de chacun reste sur son propre appareil.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-fr/#format-title">Comment préparer le fichier</a></p>
+    <p class="way-link"><a href="/resources-fr/">Télécharger les listes de phrases</a></p>
   </article>
   <article class="way">
     <h3>Dans les transports, rien qu’en écoutant</h3>

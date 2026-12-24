@@ -111,11 +111,11 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
     <h3>Profesores y compañeros de estudio</h3>
     <dl class="way-facts">
       <dt>Qué necesitas</dt>
-      <dd>Un archivo de Excel: las frases para aprender en la columna A y sus traducciones en la columna B.</dd>
+      <dd>El mismo guion para todos: uno de los incluidos en la app o un paquete de frases de viaje de este sitio.</dd>
       <dt>Qué hacer</dt>
-      <dd>Envía el archivo a tus alumnos o a tu compañero por correo o por mensaje. Cada uno lo guarda en la app Archivos y luego lo importa: en la Biblioteca, toca + y elige “Importar desde un archivo”. Acuerden las frases del día y todos estudiarán las mismas. El progreso de cada persona se queda en su propio dispositivo.</dd>
+      <dd>Cada quien agrega el guion en su propio iPhone y entre todos eligen las frases del día. Primero practiquen por su cuenta y, cuando se reúnan, díganselas unos a otros. El progreso de cada persona se queda en su propio dispositivo.</dd>
     </dl>
-    <p class="way-link"><a href="/resources-es/#format-title">Cómo preparar el archivo</a></p>
+    <p class="way-link"><a href="/resources-es/">Descargar los paquetes de frases</a></p>
   </article>
   <article class="way">
     <h3>De camino al trabajo o a clases, solo escuchando</h3>
