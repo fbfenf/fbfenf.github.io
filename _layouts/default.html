@@ -211,6 +211,7 @@
 </head>
 <body class="page-{{ page.page_id | default: 'content' }} lang-{{ lang_key }}">
   <a class="skip-link" href="#main-content">{{ skip_label }}</a>
+  <div class="language-hint" id="language-hint" data-nosnippet hidden></div>
 
   <header class="site-header">
     <div class="site-shell header-inner">
@@ -230,12 +231,6 @@
         <a href="{{ '/api' | append: sfx | append: '/' | relative_url }}"{% if page.page_id == 'api' %} class="is-active" aria-current="page"{% elsif nav_korean %} class="nav-optional"{% endif %}>{{ nav_api }}</a>
         <a href="{{ '/resources' | append: sfx | append: '/' | relative_url }}"{% if page.page_id == 'resources' %} class="is-active" aria-current="page"{% endif %}>{{ nav_resources }}</a>
         <a href="{{ '/support' | append: sfx | append: '/' | relative_url }}"{% if page.page_id == 'support' %} class="is-active" aria-current="page"{% endif %}>{{ nav_support }}</a>
-        <div class="mobile-language">
-          <p class="mobile-language-label" id="mobile-language-label">{{ language_menu_label }}</p>
-          <div class="mobile-language-links" role="group" aria-labelledby="mobile-language-label">
-            {% include language-links.html %}
-          </div>
-        </div>
         <a class="mobile-store-link" href="{{ store_url }}" target="_blank" rel="noopener">{{ store_label }}</a>
       </nav>
 
@@ -243,7 +238,7 @@
         <details class="language-switcher">
           <summary aria-label="{{ language_menu_label }}{% if lang_key == 'fr' %}&#160;{% endif %}: {{ language_name }}">
             <svg class="language-globe" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.1 3.3 4.6 3.3 7.5s-1.1 5.4-3.3 7.5c-2.2-2.1-3.3-4.6-3.3-7.5S7.8 4.6 10 2.5z"/></svg>
-            <span>{{ language_name }}</span>
+            <span class="language-name">{{ language_name }}</span>
             <svg class="language-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
           </summary>
           <div class="language-menu">
@@ -254,6 +249,9 @@
       </div>
     </div>
   </header>
+  {%- if page.page_id %}
+  {% include language-hint.html %}
+  {%- endif %}
 
   <main id="main-content" class="site-main">
     {% if page.page_id == 'home' %}
@@ -317,6 +315,9 @@
       });
       window.addEventListener('resize', function () {
         if (window.innerWidth > 860) setMenu(false);
+      });
+      if (languages) languages.addEventListener('toggle', function () {
+        if (languages.open) setMenu(false);
       });
       // The language list closes when something else is clicked; Escape closes it and the menu.
       document.addEventListener('click', function (event) {

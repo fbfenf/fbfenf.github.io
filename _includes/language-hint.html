@@ -1,0 +1,64 @@
+{%- comment -%}
+  One line at the top of the page, in the reader's own language, for someone whose browser
+  does not list the language of this page (most visitors of the Korean front page). It only
+  offers the link: nobody is sent to another page. Runs right after the header, so the line
+  is there before the page is drawn. The addresses come from the language menu.
+{%- endcomment -%}
+<script>
+  (function () {
+    var KEY = 'iscript-site-language';
+    var TEXT = {
+      ko: ['이 페이지를 한국어로 보기', '닫기'],
+      en: ['Read this page in English', 'Close'],
+      ja: ['このページを日本語で読む', '閉じる'],
+      zh: ['阅读本页的中文版', '关闭'],
+      'zh-Hant': ['閱讀本頁的簡體中文版', '關閉'],
+      'pt-BR': ['Ler esta página em português', 'Fechar'],
+      es: ['Leer esta página en español', 'Cerrar'],
+      fr: ['Lire cette page en français', 'Fermer']
+    };
+    var hint = document.getElementById('language-hint');
+    var links = document.querySelectorAll('.language-menu a');
+    if (!hint || !links.length) return;
+
+    // A language chosen in the menu, or the page's own when the line is closed.
+    var read = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+    var save = function (key) { try { localStorage.setItem(KEY, key); } catch (e) { /* asked again next time */ } };
+    links.forEach(function (link) {
+      link.addEventListener('click', function () { save(link.lang); });
+    });
+
+    var pageOf = function (tag) {
+      var primary = String(tag).toLowerCase().split('-')[0];
+      if (primary === 'pt') return 'pt-BR';
+      return TEXT[primary] ? primary : null;
+    };
+    var here = document.documentElement.lang;
+    var tags = [read()].concat(navigator.languages || [navigator.language]).filter(Boolean);
+    var known = tags.filter(pageOf);
+    if (known.some(function (tag) { return pageOf(tag) === here; })) return;
+
+    var tag = known[0] || 'en';
+    var target = pageOf(tag);
+    var menuLink = Array.prototype.filter.call(links, function (link) { return link.lang === target; })[0];
+    if (target === here || !menuLink || menuLink.hasAttribute('data-other-page')) return;
+
+    // The Chinese pages are in simplified characters: readers of traditional ones are told so.
+    var written = target === 'zh' && /hant|-tw|-hk|-mo/i.test(tag) ? 'zh-Hant' : target;
+    var link = document.createElement('a');
+    link.href = menuLink.href;
+    link.textContent = TEXT[written][0];
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', TEXT[written][1]);
+    close.innerHTML = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 3l10 10M13 3 3 13"/></svg>';
+    close.addEventListener('click', function () {
+      save(here);
+      hint.hidden = true;
+    });
+    hint.lang = written;
+    hint.appendChild(link);
+    hint.appendChild(close);
+    hint.hidden = false;
+  }());
+</script>
