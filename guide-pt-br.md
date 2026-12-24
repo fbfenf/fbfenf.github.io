@@ -112,7 +112,7 @@ Dez frases de uma vez é demais: você deixa de prestar atenção nas últimas. 
       <dt>Material</dt>
       <dd>O mesmo roteiro para todos, escolhido entre os que já vêm no app.</dd>
       <dt>No dia a dia</dt>
-      <dd>Cada pessoa adiciona o roteiro no próprio iPhone, e vocês combinam as frases do dia. Primeiro, cada um ouve e repete por conta própria; depois, quando se encontrarem, digam as frases uns para os outros. O progresso fica só no dispositivo de cada um.</dd>
+      <dd>Cada pessoa adiciona o roteiro no próprio iPhone, e vocês combinam quais serão as frases do dia. Primeiro, cada um ouve e repete por conta própria; depois, quando se encontram, vocês dizem as frases uns para os outros. O progresso fica só no dispositivo de cada um.</dd>
     </dl>
   </article>
   <article class="way">

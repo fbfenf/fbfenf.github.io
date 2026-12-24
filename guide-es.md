@@ -111,9 +111,9 @@ Diez frases de una sola vez son demasiadas: dejas de prestarles atención a las 
     <h3>Profesores y compañeros de estudio</h3>
     <dl class="way-facts">
       <dt>Qué necesitas</dt>
-      <dd>El mismo guion para todos: uno de los incluidos en la app o un paquete de frases de viaje de este sitio.</dd>
+      <dd>El mismo guion para todos: uno de los incluidos en la app o un paquete de frases de viaje disponible en este sitio.</dd>
       <dt>Qué hacer</dt>
-      <dd>Cada quien agrega el guion en su propio iPhone y entre todos eligen las frases del día. Primero practiquen por su cuenta y, cuando se reúnan, díganselas unos a otros. El progreso de cada persona se queda en su propio dispositivo.</dd>
+      <dd>Cada uno agrega el guion en su propio iPhone y entre todos eligen las frases del día. Primero practíquenlas por su cuenta y, cuando se reúnan, díganselas unos a otros. El progreso de cada persona se queda en su propio dispositivo.</dd>
     </dl>
     <p class="way-link"><a href="/resources-es/">Descargar los paquetes de frases</a></p>
   </article>

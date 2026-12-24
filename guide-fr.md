@@ -111,9 +111,9 @@ Dix phrases d’un coup, c’est trop : on ne fait plus attention aux dernière
     <h3>Professeurs et partenaires linguistiques</h3>
     <dl class="way-facts">
       <dt>Ce que vous ajoutez</dt>
-      <dd>Le même script pour tout le monde : l’un des scripts inclus dans l’app ou une liste de phrases de voyage de ce site.</dd>
+      <dd>Le même script pour tout le monde : l’un des scripts inclus dans l’app ou une liste de phrases de voyage proposée sur ce site.</dd>
       <dt>En pratique</dt>
-      <dd>Chacun ajoute le script sur son propre iPhone, et vous choisissez ensemble les phrases du jour. Travaillez-les d’abord chacun de votre côté, puis dites-les-vous à voix haute quand vous vous retrouvez. La progression de chacun reste sur son propre appareil.</dd>
+      <dd>Chacun ajoute le script sur son propre iPhone, et vous choisissez ensemble les phrases du jour. Travaillez-les d’abord chacun de votre côté, puis, une fois réunis, dites-les à voix haute à tour de rôle. La progression de chacun reste sur son propre appareil.</dd>
     </dl>
     <p class="way-link"><a href="/resources-fr/">Télécharger les listes de phrases</a></p>
   </article>
