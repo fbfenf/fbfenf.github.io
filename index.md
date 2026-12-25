@@ -20,7 +20,7 @@ page_id: home
         <li>무료</li>
         <li>가입 없이 바로 시작</li>
         <li>iPhone · iPad</li>
-        <li>영어 · 일본어 · 중국어 · 스페인어 · 프랑스어 · 포르투갈어 · 한국어</li>
+        <li>영어&nbsp;· 일본어&nbsp;· 중국어&nbsp;· 스페인어&nbsp;· 프랑스어&nbsp;· 포르투갈어&nbsp;· 한국어</li>
       </ul>
     </div>
     <figure class="phone">

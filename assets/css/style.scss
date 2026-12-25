@@ -347,7 +347,8 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
   clip-path: inset(0 0 0 13px);
 }
 
-.facts li { position: relative; padding: 0 12px 0 13px; }
+// The language list wraps after a dot and never inside a name (Japanese and Chinese would).
+.facts li { position: relative; padding: 0 12px 0 13px; word-break: keep-all; }
 
 .facts li::before {
   position: absolute;

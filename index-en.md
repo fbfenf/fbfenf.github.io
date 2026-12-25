@@ -20,7 +20,7 @@ page_id: home
         <li>Free</li>
         <li>No sign-up</li>
         <li>iPhone · iPad</li>
-        <li>Korean · English · Japanese · Chinese · Portuguese · Spanish · French</li>
+        <li>Korean&nbsp;· English&nbsp;· Japanese&nbsp;· Chinese&nbsp;· Portuguese&nbsp;· Spanish&nbsp;· French</li>
       </ul>
     </div>
     <figure class="phone">
